@@ -12,9 +12,9 @@ import time
 import json
 
 import sys
-sys.path.append('.')
-sys.path.append('./transformers')
-sys.path.append('./transformers/')
+# sys.path.append('.')
+# sys.path.append('./transformers')
+# sys.path.append('./transformers/')
 
 import numpy as np
 import torch

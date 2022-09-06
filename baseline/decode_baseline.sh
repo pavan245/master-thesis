@@ -5,18 +5,18 @@
 # Check whether the required environment vars are set
 if [[ -z "${SAVED_MODELS_BASELINE}" ]]; then
     echo "SAVED_MODELS_BASELINE Environment variable not set. Run set_env_var.sh bash script"
-    return
+    exit 1
 fi
 
 # Check whether the MODEL_CHECKPOINT env var set
 if [[ -z "${MODEL_CHECKPOINT}" ]]; then
     echo "MODEL_CHECKPOINT Environment variable not set. Run \"export MODEL_CHECKPOINT=<path>\""
-    return
+    exit 1
 fi
 
 if [ ! -d "${SAVED_MODELS_BASELINE}/${MODEL_CHECKPOINT}" ]; then
     echo "Directory ${MODEL_CHECKPOINT} doesn't exist! Provide a valid Saved Model Checkpoint dir."
-    return
+    exit 1
 fi
 
 NS=5
