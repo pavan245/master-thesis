@@ -18,7 +18,7 @@ MultiWOZ 2.1 [dataset](https://github.com/budzianowski/multiwoz/blob/master/data
 
 In the above table, term "*dpd*" refers to "*dialogues per domain*". For example, *50-dpd* means *50 dialogues per each domain*. 
 
-All the training and testing data can be found under [/data/baseline/](data/baseline/) folder.
+All the training and testing data can be found under [/data/baseline/](data/baseline) folder.
 
 ## Environment Setup
 Python 3.6 is required for training the baseline model. `conda` is used for creating environments.
@@ -140,3 +140,12 @@ Edit the [evaluate.py](baseline/evaluate.py) to set the predictions output file 
 ```shell
 python evaluate.py
 ```
+#### Preliminary results of baseline evaluation
+|data-split| JGA |
+|--|:--:|
+| 50-dpd | 28.64 |
+| 100-dpd | 33.11 |
+| 125-dpd | 35.79 |
+| 250-dpd | 40.38 |
+
+> Note: The above results might change based on further experiments  

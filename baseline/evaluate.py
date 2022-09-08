@@ -101,20 +101,25 @@ class BaselineDSTEvaluator:
 
         correctly_predicted, total_turns = 0, 0
         for truth, prediction in zip(true_states, prediction_states):
+            # print("Truth :: ", truth)
+            # print("Prediction :: ", prediction)
             total_turns += 1
 
             if set(truth.keys()) != set(prediction.keys()):
                 continue
 
+            has_wrong_slot_value = False
             for slot in truth:
                 if truth[slot] != prediction[slot]:
+                    has_wrong_slot_value = True
                     break
-            correctly_predicted += 1
+            if not has_wrong_slot_value:
+                correctly_predicted += 1
 
         print('Evaluation :: Joint Goal Accuracy = ', (correctly_predicted / total_turns) * 100)
 
 
-evaluator = BaselineDSTEvaluator('../data/outputs/experiment-20220831/125-dpd/checkpoint-90000/output_test.json',
+evaluator = BaselineDSTEvaluator('../outputs/baseline/experiment-20220829/50-dpd/checkpoint-55000/output_test.json',
                                  '../data/baseline/test/test.soloist.json')
 predicted_belief_states = evaluator.parse_prediction_belief_states()
 true_belief_states = evaluator.parse_true_belief_states()
