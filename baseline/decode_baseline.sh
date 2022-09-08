@@ -4,7 +4,7 @@
 
 # Check whether the required environment vars are set
 if [[ -z "${SAVED_MODELS_BASELINE}" ]]; then
-    echo "SAVED_MODELS_BASELINE Environment variable not set. Run set_env_var.sh bash script"
+    echo "SAVED_MODELS_BASELINE Environment variable not set. Run set_env.sh bash script"
     exit 1
 fi
 
