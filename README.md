@@ -148,4 +148,4 @@ python evaluate.py
 | 125-dpd | 35.79 |
 | 250-dpd | 40.38 |
 
-> Note: The above results might change based on further experiments  
+> Note: The above preliminary results will change based on further experiments  

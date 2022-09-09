@@ -11,11 +11,6 @@ import shutil
 import time
 import json
 
-import sys
-# sys.path.append('.')
-# sys.path.append('./transformers')
-# sys.path.append('./transformers/')
-
 import numpy as np
 import torch
 from torch.utils.data import DataLoader, Dataset, SequentialSampler, RandomSampler

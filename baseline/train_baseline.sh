@@ -34,7 +34,7 @@ SAVE_DIR="${SAVED_MODELS_BASELINE}"/"${experiment_folder}"
 mkdir -p "${SAVE_DIR}"
 
 echo "Trained Model checkpoints are saved in ${SAVE_DIR}"
-echo "Cleaning the directory (${experiment_folder}) to make sure it's empty!"
+echo "Cleaning the experiment directory (${experiment_folder}) to make sure it's empty!"
 
 # delete the contents of the dir (where model checkpoints will be saved!)
 rm -rf "${SAVE_DIR}"
