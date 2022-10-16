@@ -21,7 +21,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 17:15",
+      "leave = 17:15",
       "destination = pizza hut fenditton",
       "departure = saint johns college"
     ]
@@ -38,7 +38,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 17:15",
+      "leave = 17:15",
       "destination = pizza hut fenditton",
       "departure = saint johns college"
     ]
@@ -57,7 +57,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 17:15",
+      "leave = 17:15",
       "destination = pizza hut fenditton",
       "departure = saint johns college"
     ]
@@ -70,7 +70,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = moderate",
+      "price = moderate",
       "type = guesthouse"
     ]
   },
@@ -84,7 +84,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 3",
       "type = guesthouse"
     ]
@@ -102,7 +102,7 @@
     ],
     "belief_states": [
       "name = bridge guest house",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 3",
       "type = guesthouse",
       "people = 4"
@@ -123,7 +123,7 @@
     ],
     "belief_states": [
       "name = bridge guest house",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 3",
       "type = guesthouse",
       "day = saturday",
@@ -148,7 +148,7 @@
     ],
     "belief_states": [
       "name = bridge guest house",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 3",
       "type = guesthouse",
       "day = saturday",
@@ -175,7 +175,7 @@
     ],
     "belief_states": [
       "name = bridge guest house",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 3",
       "type = guesthouse",
       "day = saturday",
@@ -311,7 +311,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 08:30",
+      "leave = 08:30",
       "destination = birmingham new street",
       "day = friday",
       "departure = cambridge"
@@ -329,7 +329,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 08:30",
+      "leave = 08:30",
       "destination = birmingham new street",
       "day = friday",
       "departure = cambridge"
@@ -349,7 +349,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 08:30",
+      "leave = 08:30",
       "destination = birmingham new street",
       "day = friday",
       "departure = cambridge"
@@ -371,7 +371,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 08:30",
+      "leave = 08:30",
       "destination = birmingham new street",
       "day = friday",
       "departure = cambridge"
@@ -385,7 +385,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "pricerange = cheap",
+      "price = cheap",
       "area = centre"
     ]
   },
@@ -399,7 +399,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "pricerange = cheap",
+      "price = cheap",
       "name = golden house",
       "area = centre"
     ]
@@ -416,7 +416,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "pricerange = cheap",
+      "price = cheap",
       "name = golden house",
       "area = centre"
     ]
@@ -483,7 +483,7 @@
     ],
     "belief_states": [
       "parking = yes",
-      "pricerange = expensive",
+      "price = expensive",
       "type = guesthouse"
     ]
   },
@@ -500,7 +500,7 @@
     ],
     "belief_states": [
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "type = hotel"
     ]
   },
@@ -519,7 +519,7 @@
     ],
     "belief_states": [
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "type = guesthouse"
     ]
@@ -542,7 +542,7 @@
     "belief_states": [
       "name = alexander bed and breakfast",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "type = guesthouse",
       "day = friday",
@@ -570,7 +570,7 @@
     "belief_states": [
       "name = alexander bed and breakfast",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "type = guesthouse",
       "day = friday",
@@ -586,7 +586,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "pricerange = moderate",
+      "price = moderate",
       "area = centre"
     ]
   },
@@ -600,7 +600,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "pricerange = moderate",
+      "price = moderate",
       "area = centre",
       "day = saturday",
       "people = 5",
@@ -619,7 +619,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "pricerange = moderate",
+      "price = moderate",
       "area = centre",
       "day = saturday",
       "people = 5",
@@ -640,7 +640,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "pricerange = moderate",
+      "price = moderate",
       "area = centre",
       "day = saturday",
       "people = 5",
@@ -655,7 +655,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "pricerange = expensive",
+      "price = expensive",
       "area = west"
     ]
   },
@@ -670,7 +670,7 @@
     ],
     "belief_states": [
       "food = indian",
-      "pricerange = expensive",
+      "price = expensive",
       "area = west"
     ]
   },
@@ -687,7 +687,7 @@
     ],
     "belief_states": [
       "food = indian",
-      "pricerange = expensive",
+      "price = expensive",
       "name = rice boat",
       "area = west",
       "day = monday",
@@ -710,7 +710,7 @@
     ],
     "belief_states": [
       "food = indian",
-      "pricerange = expensive",
+      "price = expensive",
       "name = rice boat",
       "area = west",
       "day = monday",
@@ -726,8 +726,8 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = none",
-      "arriveby = 09:00"
+      "leave = none",
+      "arrive = 09:00"
     ]
   },
   {
@@ -742,7 +742,7 @@
     "belief_states": [
       "destination = mumford theatre",
       "departure = wagamama",
-      "arriveby = 09:00"
+      "arrive = 09:00"
     ]
   },
   {
@@ -768,7 +768,7 @@
     ],
     "belief_states": [
       "food = indian",
-      "pricerange = moderate",
+      "price = moderate",
       "area = north"
     ]
   },
@@ -813,7 +813,7 @@
     "belief_states": [
       "destination = don pasquale pizzeria",
       "departure = regency gallery",
-      "arriveby = 20:00"
+      "arrive = 20:00"
     ]
   },
   {
@@ -830,7 +830,7 @@
     "belief_states": [
       "destination = don pasquale pizzeria",
       "departure = regency gallery",
-      "arriveby = 20:00"
+      "arrive = 20:00"
     ]
   },
   {
@@ -841,7 +841,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 14:45",
+      "leave = 14:45",
       "departure = lan hong house"
     ]
   },
@@ -855,7 +855,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 14:45",
+      "leave = 14:45",
       "destination = leicester train station",
       "departure = lan hong house"
     ]
@@ -872,7 +872,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 14:45",
+      "leave = 14:45",
       "destination = leicester train station",
       "departure = lan hong house"
     ]
@@ -885,7 +885,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 01:45",
+      "leave = 01:45",
       "destination = pipasha restaurant"
     ]
   },
@@ -899,7 +899,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 01:45",
+      "leave = 01:45",
       "destination = pipasha restaurant",
       "departure = ballare"
     ]
@@ -913,7 +913,7 @@
     ],
     "belief_states": [
       "departure = yu garden",
-      "arriveby = 14:30"
+      "arrive = 14:30"
     ]
   },
   {
@@ -928,7 +928,7 @@
     "belief_states": [
       "destination = holy trinity church",
       "departure = yu garden",
-      "arriveby = 14:30"
+      "arrive = 14:30"
     ]
   },
   {
@@ -945,7 +945,7 @@
     "belief_states": [
       "destination = holy trinity church",
       "departure = yu garden",
-      "arriveby = 14:30"
+      "arrive = 14:30"
     ]
   },
   {
@@ -956,7 +956,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "pricerange = moderate",
+      "price = moderate",
       "area = centre"
     ]
   },
@@ -971,7 +971,7 @@
     ],
     "belief_states": [
       "food = lebanese",
-      "pricerange = moderate",
+      "price = moderate",
       "area = centre"
     ]
   },
@@ -988,7 +988,7 @@
     ],
     "belief_states": [
       "food = lebanese",
-      "pricerange = moderate",
+      "price = moderate",
       "name = ali baba",
       "area = centre"
     ]
@@ -1008,7 +1008,7 @@
     ],
     "belief_states": [
       "food = lebanese",
-      "pricerange = moderate",
+      "price = moderate",
       "name = ali baba",
       "area = centre"
     ]
@@ -1030,7 +1030,7 @@
     ],
     "belief_states": [
       "food = lebanese",
-      "pricerange = moderate",
+      "price = moderate",
       "name = ali baba",
       "area = centre"
     ]
@@ -1043,7 +1043,7 @@
       "train"
     ],
     "belief_states": [
-      "arriveby = 13:30",
+      "arrive = 13:30",
       "departure = cambridge"
     ]
   },
@@ -1059,7 +1059,7 @@
     "belief_states": [
       "destination = ely",
       "day = sunday",
-      "arriveby = 13:30",
+      "arrive = 13:30",
       "departure = cambridge"
     ]
   },
@@ -1077,7 +1077,7 @@
     "belief_states": [
       "destination = ely",
       "day = sunday",
-      "arriveby = 13:30",
+      "arrive = 13:30",
       "departure = cambridge",
       "people = 8"
     ]
@@ -1098,7 +1098,7 @@
     "belief_states": [
       "destination = ely",
       "day = sunday",
-      "arriveby = 13:30",
+      "arrive = 13:30",
       "departure = cambridge",
       "people = 8"
     ]
@@ -1121,7 +1121,7 @@
     "belief_states": [
       "destination = ely",
       "day = sunday",
-      "arriveby = 13:30",
+      "arrive = 13:30",
       "departure = cambridge",
       "people = 8"
     ]
@@ -1135,7 +1135,7 @@
     ],
     "belief_states": [
       "parking = yes",
-      "pricerange = expensive",
+      "price = expensive",
       "type = hotel"
     ]
   },
@@ -1150,7 +1150,7 @@
     ],
     "belief_states": [
       "parking = yes",
-      "pricerange = expensive",
+      "price = expensive",
       "stars = dont care",
       "type = guesthouse"
     ]
@@ -1168,7 +1168,7 @@
     ],
     "belief_states": [
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = dont care",
       "type = guesthouse"
     ]
@@ -1189,7 +1189,7 @@
     "belief_states": [
       "name = allenbell",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = dont care",
       "type = guesthouse",
       "day = wednesday",
@@ -1215,7 +1215,7 @@
     "belief_states": [
       "name = allenbell",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = dont care",
       "type = guesthouse",
       "day = wednesday",
@@ -1232,7 +1232,7 @@
     ],
     "belief_states": [
       "destination = michaelhouse cafe",
-      "arriveby = 12:45"
+      "arrive = 12:45"
     ]
   },
   {
@@ -1247,7 +1247,7 @@
     "belief_states": [
       "destination = michaelhouse cafe",
       "departure = williams art and antiques",
-      "arriveby = 12:45"
+      "arrive = 12:45"
     ]
   },
   {
@@ -1264,7 +1264,7 @@
     "belief_states": [
       "destination = michaelhouse cafe",
       "departure = williams art and antiques",
-      "arriveby = 12:45"
+      "arrive = 12:45"
     ]
   },
   {
@@ -1283,7 +1283,7 @@
     "belief_states": [
       "destination = michaelhouse cafe",
       "departure = williams art and antiques",
-      "arriveby = 12:45"
+      "arrive = 12:45"
     ]
   },
   {
@@ -1369,7 +1369,7 @@
     ],
     "belief_states": [
       "food = eastern european",
-      "pricerange = expensive",
+      "price = expensive",
       "area = south"
     ]
   },
@@ -1386,7 +1386,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = expensive",
+      "price = expensive",
       "area = south"
     ]
   },
@@ -1405,7 +1405,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = expensive",
+      "price = expensive",
       "area = south",
       "people = 2"
     ]
@@ -1427,7 +1427,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = expensive",
+      "price = expensive",
       "area = south",
       "day = saturday",
       "people = 1",
@@ -1453,7 +1453,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = expensive",
+      "price = expensive",
       "area = south",
       "day = saturday",
       "people = 1",
@@ -1481,7 +1481,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = expensive",
+      "price = expensive",
       "area = south",
       "day = saturday",
       "people = 1",
@@ -1497,7 +1497,7 @@
     ],
     "belief_states": [
       "area = north",
-      "pricerange = cheap"
+      "price = cheap"
     ]
   },
   {
@@ -1511,7 +1511,7 @@
     ],
     "belief_states": [
       "area = north",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = dont care"
     ]
   },
@@ -1529,7 +1529,7 @@
     "belief_states": [
       "name = worth house",
       "area = north",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = dont care"
     ]
   },
@@ -1549,7 +1549,7 @@
     "belief_states": [
       "name = worth house",
       "area = north",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = dont care",
       "day = sunday",
       "people = 1",
@@ -1573,7 +1573,7 @@
     ],
     "belief_states": [
       "area = north",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = dont care",
       "internet = yes",
       "type = guesthouse",
@@ -1601,7 +1601,7 @@
     ],
     "belief_states": [
       "area = north",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = dont care",
       "internet = yes",
       "type = guesthouse",
@@ -1631,7 +1631,7 @@
     ],
     "belief_states": [
       "area = north",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = dont care",
       "internet = yes",
       "type = guesthouse",
@@ -1649,7 +1649,7 @@
     ],
     "belief_states": [
       "area = north",
-      "pricerange = expensive",
+      "price = expensive",
       "type = hotel"
     ]
   },
@@ -1664,7 +1664,7 @@
     ],
     "belief_states": [
       "area = north",
-      "pricerange = expensive",
+      "price = expensive",
       "stars = 4",
       "type = hotel"
     ]
@@ -1682,7 +1682,7 @@
     ],
     "belief_states": [
       "area = north",
-      "pricerange = expensive",
+      "price = expensive",
       "stars = 4",
       "type = guesthouse"
     ]
@@ -1702,7 +1702,7 @@
     ],
     "belief_states": [
       "area = north",
-      "pricerange = dont care",
+      "price = dont care",
       "stars = 4",
       "type = guesthouse"
     ]
@@ -1725,7 +1725,7 @@
     "belief_states": [
       "name = worth house",
       "area = north",
-      "pricerange = dont care",
+      "price = dont care",
       "stars = 4",
       "type = guesthouse",
       "day = sunday",
@@ -1753,7 +1753,7 @@
     "belief_states": [
       "name = worth house",
       "area = north",
-      "pricerange = dont care",
+      "price = dont care",
       "stars = 4",
       "type = guesthouse",
       "day = sunday",
@@ -1783,7 +1783,7 @@
     "belief_states": [
       "name = worth house",
       "area = north",
-      "pricerange = dont care",
+      "price = dont care",
       "stars = 4",
       "type = guesthouse",
       "day = sunday",
@@ -1815,7 +1815,7 @@
     "belief_states": [
       "destination = cineworld cinema",
       "departure = gonville hotel",
-      "arriveby = 15:45"
+      "arrive = 15:45"
     ]
   },
   {
@@ -1832,7 +1832,7 @@
     "belief_states": [
       "destination = cineworld cinema",
       "departure = gonville hotel",
-      "arriveby = 15:45"
+      "arrive = 15:45"
     ]
   },
   {
@@ -1851,7 +1851,7 @@
     "belief_states": [
       "destination = cineworld cinema",
       "departure = gonville hotel",
-      "arriveby = 15:45"
+      "arrive = 15:45"
     ]
   },
   {
@@ -1974,7 +1974,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 21:15",
+      "leave = 21:15",
       "destination = cambridge",
       "day = friday",
       "departure = kings lynn"
@@ -1992,7 +1992,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 21:15",
+      "leave = 21:15",
       "destination = cambridge",
       "day = friday",
       "departure = kings lynn",
@@ -2013,7 +2013,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 21:15",
+      "leave = 21:15",
       "destination = cambridge",
       "day = friday",
       "departure = kings lynn",
@@ -2042,7 +2042,7 @@
     ],
     "belief_states": [
       "area = centre",
-      "pricerange = expensive",
+      "price = expensive",
       "stars = 4"
     ]
   },
@@ -2060,7 +2060,7 @@
     "belief_states": [
       "name = university arms hotel",
       "area = centre",
-      "pricerange = expensive",
+      "price = expensive",
       "stars = 4",
       "day = wednesday",
       "people = 5",
@@ -2083,7 +2083,7 @@
     "belief_states": [
       "name = university arms hotel",
       "area = centre",
-      "pricerange = expensive",
+      "price = expensive",
       "stars = 4",
       "day = wednesday",
       "people = 5",
@@ -2108,7 +2108,7 @@
     "belief_states": [
       "name = university arms hotel",
       "area = centre",
-      "pricerange = expensive",
+      "price = expensive",
       "stars = 4",
       "day = wednesday",
       "people = 5",
@@ -2135,7 +2135,7 @@
     "belief_states": [
       "name = university arms hotel",
       "area = centre",
-      "pricerange = expensive",
+      "price = expensive",
       "stars = 4",
       "day = wednesday",
       "people = 5",
@@ -2165,7 +2165,7 @@
     ],
     "belief_states": [
       "food = british",
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre",
       "day = thursday",
       "people = 5",
@@ -2185,7 +2185,7 @@
     ],
     "belief_states": [
       "food = italian",
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre",
       "day = thursday",
       "people = 5",
@@ -2207,7 +2207,7 @@
     ],
     "belief_states": [
       "food = british",
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre",
       "day = thursday",
       "people = 5",
@@ -2231,7 +2231,7 @@
     ],
     "belief_states": [
       "food = british",
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre",
       "day = thursday",
       "people = 5",
@@ -2257,7 +2257,7 @@
     ],
     "belief_states": [
       "food = british",
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre",
       "day = thursday",
       "people = 5",
@@ -2285,7 +2285,7 @@
     ],
     "belief_states": [
       "food = british",
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre",
       "day = thursday",
       "people = 5",
@@ -2314,7 +2314,7 @@
     ],
     "belief_states": [
       "departure = dojo noodle bar",
-      "arriveby = 12:15"
+      "arrive = 12:15"
     ]
   },
   {
@@ -2331,7 +2331,7 @@
     "belief_states": [
       "destination = rosas bed and breakfast",
       "departure = dojo noodle bar",
-      "arriveby = 12:15"
+      "arrive = 12:15"
     ]
   },
   {
@@ -2350,7 +2350,7 @@
     "belief_states": [
       "destination = rosas bed and breakfast",
       "departure = dojo noodle bar",
-      "arriveby = 12:15"
+      "arrive = 12:15"
     ]
   },
   {
@@ -2371,7 +2371,7 @@
     ],
     "belief_states": [
       "destination = birmingham new street",
-      "arriveby = 17:30"
+      "arrive = 17:30"
     ]
   },
   {
@@ -2388,7 +2388,7 @@
     "belief_states": [
       "destination = birmingham new street",
       "day = sunday",
-      "arriveby = 17:30",
+      "arrive = 17:30",
       "departure = cambridge"
     ]
   },
@@ -2408,7 +2408,7 @@
     "belief_states": [
       "destination = birmingham new street",
       "day = sunday",
-      "arriveby = 17:30",
+      "arrive = 17:30",
       "departure = cambridge"
     ]
   },
@@ -2430,7 +2430,7 @@
     "belief_states": [
       "destination = birmingham new street",
       "day = sunday",
-      "arriveby = 17:30",
+      "arrive = 17:30",
       "departure = cambridge"
     ]
   },
@@ -2471,7 +2471,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 09:45",
+      "leave = 09:45",
       "destination = nandos",
       "departure = riverboat georgina"
     ]
@@ -2490,7 +2490,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 09:45",
+      "leave = 09:45",
       "destination = nandos",
       "departure = riverboat georgina"
     ]
@@ -2503,7 +2503,7 @@
       "taxi"
     ],
     "belief_states": [
-      "arriveby = 20:00"
+      "arrive = 20:00"
     ]
   },
   {
@@ -2517,7 +2517,7 @@
     ],
     "belief_states": [
       "departure = clare college",
-      "arriveby = 20:00"
+      "arrive = 20:00"
     ]
   },
   {
@@ -2534,7 +2534,7 @@
     "belief_states": [
       "destination = parkside police station",
       "departure = clare college",
-      "arriveby = 20:00"
+      "arrive = 20:00"
     ]
   },
   {
@@ -2553,7 +2553,7 @@
     "belief_states": [
       "destination = parkside police station",
       "departure = clare college",
-      "arriveby = 20:00"
+      "arrive = 20:00"
     ]
   },
   {
@@ -2564,7 +2564,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 22:45",
+      "leave = 22:45",
       "destination = zizzi cambridge",
       "departure = new england"
     ]
@@ -2579,7 +2579,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 22:45",
+      "leave = 22:45",
       "destination = zizzi cambridge",
       "departure = saint johns chop house"
     ]
@@ -2596,7 +2596,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 22:45",
+      "leave = 22:45",
       "destination = zizzi cambridge",
       "departure = saint johns chop house"
     ]
@@ -2615,7 +2615,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 22:45",
+      "leave = 22:45",
       "destination = zizzi cambridge",
       "departure = saint johns chop house"
     ]
@@ -2636,7 +2636,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 22:45",
+      "leave = 22:45",
       "destination = zizzi cambridge",
       "departure = saint johns chop house"
     ]
@@ -2649,7 +2649,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 10:15",
+      "leave = 10:15",
       "day = saturday"
     ]
   },
@@ -2663,7 +2663,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 10:15",
+      "leave = 10:15",
       "destination = cambridge",
       "day = saturday",
       "departure = stansted airport"
@@ -2681,7 +2681,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 10:15",
+      "leave = 10:15",
       "destination = cambridge",
       "day = saturday",
       "departure = stansted airport"
@@ -2701,7 +2701,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 10:15",
+      "leave = 10:15",
       "destination = cambridge",
       "day = saturday",
       "departure = stansted airport"
@@ -2723,7 +2723,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 10:15",
+      "leave = 10:15",
       "destination = cambridge",
       "day = saturday",
       "departure = stansted airport"
@@ -2747,7 +2747,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 10:15",
+      "leave = 10:15",
       "destination = cambridge",
       "day = saturday",
       "departure = stansted airport"
@@ -2773,7 +2773,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 10:15",
+      "leave = 10:15",
       "destination = cambridge",
       "day = saturday",
       "departure = stansted airport"
@@ -2800,7 +2800,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 02:30",
+      "leave = 02:30",
       "destination = mahal of cambridge"
     ]
   },
@@ -2816,7 +2816,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 02:30",
+      "leave = 02:30",
       "destination = mahal of cambridge",
       "departure = jesus green outdoor pool"
     ]
@@ -2835,7 +2835,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 02:30",
+      "leave = 02:30",
       "destination = mahal of cambridge",
       "departure = jesus green outdoor pool"
     ]
@@ -2856,7 +2856,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 02:30",
+      "leave = 02:30",
       "destination = mahal of cambridge",
       "departure = jesus green outdoor pool"
     ]
@@ -2915,7 +2915,7 @@
     "belief_states": [
       "destination = norwich",
       "day = friday",
-      "arriveby = 15:15",
+      "arrive = 15:15",
       "departure = cambridge"
     ]
   },
@@ -2937,7 +2937,7 @@
     "belief_states": [
       "destination = norwich",
       "day = friday",
-      "arriveby = 15:15",
+      "arrive = 15:15",
       "departure = cambridge",
       "people = 1"
     ]
@@ -2962,7 +2962,7 @@
     "belief_states": [
       "destination = norwich",
       "day = friday",
-      "arriveby = 15:15",
+      "arrive = 15:15",
       "departure = cambridge",
       "people = 1"
     ]
@@ -3107,7 +3107,7 @@
     ],
     "belief_states": [
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes"
     ]
   },
@@ -3125,7 +3125,7 @@
     "belief_states": [
       "area = dont care",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "day = monday"
     ]
@@ -3146,7 +3146,7 @@
     "belief_states": [
       "area = dont care",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "day = monday"
     ]
@@ -3169,7 +3169,7 @@
     "belief_states": [
       "area = dont care",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "day = monday",
       "people = 2",
@@ -3197,7 +3197,7 @@
       "name = alexander bed and breakfast",
       "area = dont care",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "day = monday",
       "people = 2",
@@ -3226,7 +3226,7 @@
     "belief_states": [
       "area = dont care",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "day = monday",
       "people = 2",
@@ -3242,7 +3242,7 @@
     ],
     "belief_states": [
       "food = indian",
-      "pricerange = expensive"
+      "price = expensive"
     ]
   },
   {
@@ -3256,7 +3256,7 @@
     ],
     "belief_states": [
       "food = indian",
-      "pricerange = expensive",
+      "price = expensive",
       "area = west"
     ]
   },
@@ -3273,7 +3273,7 @@
     ],
     "belief_states": [
       "food = indian",
-      "pricerange = expensive",
+      "price = expensive",
       "name = tandoori palace",
       "area = west",
       "day = saturday",
@@ -3296,7 +3296,7 @@
     ],
     "belief_states": [
       "food = indian",
-      "pricerange = expensive",
+      "price = expensive",
       "name = tandoori palace",
       "area = west",
       "day = saturday",
@@ -3339,7 +3339,7 @@
     "belief_states": [
       "destination = the oak bistro",
       "departure = sheeps green and lammas land park fen causeway",
-      "arriveby = 16:45"
+      "arrive = 16:45"
     ]
   },
   {
@@ -3358,7 +3358,7 @@
     "belief_states": [
       "destination = the oak bistro",
       "departure = sheeps green and lammas land park fen causeway",
-      "arriveby = 16:45"
+      "arrive = 16:45"
     ]
   },
   {
@@ -3369,7 +3369,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 17:00",
+      "leave = 17:00",
       "destination = norwich"
     ]
   },
@@ -3383,7 +3383,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 17:00",
+      "leave = 17:00",
       "destination = norwich",
       "day = friday"
     ]
@@ -3400,7 +3400,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 17:00",
+      "leave = 17:00",
       "destination = norwich",
       "day = friday"
     ]
@@ -3419,7 +3419,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 17:00",
+      "leave = 17:00",
       "destination = norwich",
       "day = friday",
       "people = 7"
@@ -3441,7 +3441,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 17:00",
+      "leave = 17:00",
       "destination = norwich",
       "day = friday",
       "people = 7"
@@ -3465,7 +3465,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 17:00",
+      "leave = 17:00",
       "destination = norwich",
       "day = friday",
       "people = 7"
@@ -3479,7 +3479,7 @@
       "train"
     ],
     "belief_states": [
-      "arriveby = 09:15",
+      "arrive = 09:15",
       "departure = stansted airport"
     ]
   },
@@ -3494,7 +3494,7 @@
     ],
     "belief_states": [
       "day = thursday",
-      "arriveby = 09:15",
+      "arrive = 09:15",
       "departure = stansted airport"
     ]
   },
@@ -3512,7 +3512,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = thursday",
-      "arriveby = 09:15",
+      "arrive = 09:15",
       "departure = stansted airport",
       "people = 7"
     ]
@@ -3533,7 +3533,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = thursday",
-      "arriveby = 09:15",
+      "arrive = 09:15",
       "departure = stansted airport",
       "people = 7"
     ]
@@ -3556,7 +3556,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = thursday",
-      "arriveby = 09:15",
+      "arrive = 09:15",
       "departure = stansted airport",
       "people = 7"
     ]
@@ -3584,7 +3584,7 @@
     ],
     "belief_states": [
       "parking = yes",
-      "pricerange = dont care",
+      "price = dont care",
       "stars = 4",
       "internet = yes"
     ]
@@ -3602,7 +3602,7 @@
     ],
     "belief_states": [
       "parking = yes",
-      "pricerange = dont care",
+      "price = dont care",
       "stars = 4",
       "internet = yes",
       "type = dont care"
@@ -3624,7 +3624,7 @@
     "belief_states": [
       "name = archway house",
       "parking = yes",
-      "pricerange = dont care",
+      "price = dont care",
       "stars = 4",
       "internet = yes",
       "type = dont care"
@@ -3648,7 +3648,7 @@
     "belief_states": [
       "name = archway house",
       "parking = yes",
-      "pricerange = dont care",
+      "price = dont care",
       "stars = 4",
       "internet = yes",
       "type = dont care"
@@ -3674,7 +3674,7 @@
     "belief_states": [
       "name = archway house",
       "parking = yes",
-      "pricerange = dont care",
+      "price = dont care",
       "stars = 4",
       "internet = yes",
       "type = dont care"
@@ -3767,7 +3767,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = after 13:45",
+      "leave = after 13:45",
       "destination = cambridge museum of technology",
       "departure = rice boat"
     ]
@@ -3781,7 +3781,7 @@
     ],
     "belief_states": [
       "destination = saigon city",
-      "arriveby = 11:00"
+      "arrive = 11:00"
     ]
   },
   {
@@ -3796,7 +3796,7 @@
     "belief_states": [
       "destination = saigon city",
       "departure = lovell lodge",
-      "arriveby = 11:00"
+      "arrive = 11:00"
     ]
   },
   {
@@ -3822,7 +3822,7 @@
     ],
     "belief_states": [
       "food = international",
-      "pricerange = moderate",
+      "price = moderate",
       "area = centre"
     ]
   },
@@ -3839,7 +3839,7 @@
     ],
     "belief_states": [
       "food = international",
-      "pricerange = moderate",
+      "price = moderate",
       "name = the varsity restaurant",
       "area = centre",
       "day = tuesday",
@@ -3862,7 +3862,7 @@
     ],
     "belief_states": [
       "food = international",
-      "pricerange = moderate",
+      "price = moderate",
       "name = the varsity restaurant",
       "area = centre",
       "day = tuesday",
@@ -3887,7 +3887,7 @@
     ],
     "belief_states": [
       "food = international",
-      "pricerange = moderate",
+      "price = moderate",
       "name = the varsity restaurant",
       "area = centre",
       "day = tuesday",
@@ -3935,7 +3935,7 @@
     "belief_states": [
       "destination = london liverpool street",
       "day = saturday",
-      "arriveby = 15:00",
+      "arrive = 15:00",
       "departure = cambridge"
     ]
   },
@@ -3955,7 +3955,7 @@
     "belief_states": [
       "destination = london liverpool street",
       "day = saturday",
-      "arriveby = 15:00",
+      "arrive = 15:00",
       "departure = cambridge"
     ]
   },
@@ -3980,7 +3980,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 17:30",
+      "leave = 17:30",
       "departure = golden wok"
     ]
   },
@@ -3996,7 +3996,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 17:30",
+      "leave = 17:30",
       "destination = holy trinity church",
       "departure = golden wok"
     ]
@@ -4015,7 +4015,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 17:30",
+      "leave = 17:30",
       "destination = holy trinity church",
       "departure = golden wok"
     ]
@@ -4036,7 +4036,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 17:30",
+      "leave = 17:30",
       "destination = holy trinity church",
       "departure = golden wok"
     ]
@@ -4049,7 +4049,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = expensive",
+      "price = expensive",
       "internet = yes"
     ]
   },
@@ -4064,7 +4064,7 @@
     ],
     "belief_states": [
       "area = dont care",
-      "pricerange = expensive",
+      "price = expensive",
       "internet = yes",
       "type = guesthouse"
     ]
@@ -4082,7 +4082,7 @@
     ],
     "belief_states": [
       "area = dont care",
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "type = guesthouse"
     ]
@@ -4102,7 +4102,7 @@
     ],
     "belief_states": [
       "area = dont care",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = dont care",
       "internet = yes",
       "type = guesthouse"
@@ -4126,7 +4126,7 @@
     "belief_states": [
       "name = el shaddia guesthouse",
       "area = dont care",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = dont care",
       "internet = yes",
       "type = guesthouse"
@@ -4152,7 +4152,7 @@
     "belief_states": [
       "name = el shaddia guesthouse",
       "area = dont care",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = dont care",
       "internet = yes",
       "type = guesthouse"
@@ -4180,7 +4180,7 @@
     "belief_states": [
       "name = el shaddia guesthouse",
       "area = dont care",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = dont care",
       "internet = yes",
       "type = guesthouse"
@@ -4194,7 +4194,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "pricerange = expensive",
+      "price = expensive",
       "area = east"
     ]
   },
@@ -4209,7 +4209,7 @@
     ],
     "belief_states": [
       "food = british",
-      "pricerange = expensive",
+      "price = expensive",
       "area = east",
       "day = wednesday"
     ]
@@ -4227,7 +4227,7 @@
     ],
     "belief_states": [
       "food = british",
-      "pricerange = expensive",
+      "price = expensive",
       "name = grafton hotel restaurant",
       "area = east",
       "day = wednesday",
@@ -4250,7 +4250,7 @@
     ],
     "belief_states": [
       "food = british",
-      "pricerange = expensive",
+      "price = expensive",
       "name = grafton hotel restaurant",
       "area = east",
       "day = wednesday",
@@ -4275,7 +4275,7 @@
     ],
     "belief_states": [
       "food = british",
-      "pricerange = expensive",
+      "price = expensive",
       "name = grafton hotel restaurant",
       "area = east",
       "day = wednesday",
@@ -4292,7 +4292,7 @@
     ],
     "belief_states": [
       "day = sunday",
-      "arriveby = 18:00"
+      "arrive = 18:00"
     ]
   },
   {
@@ -4307,7 +4307,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = sunday",
-      "arriveby = 18:00",
+      "arrive = 18:00",
       "departure = leicester"
     ]
   },
@@ -4325,7 +4325,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = sunday",
-      "arriveby = 18:00",
+      "arrive = 18:00",
       "departure = leicester",
       "people = 7"
     ]
@@ -4346,7 +4346,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = sunday",
-      "arriveby = 18:00",
+      "arrive = 18:00",
       "departure = leicester",
       "people = 7"
     ]
@@ -4369,7 +4369,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = sunday",
-      "arriveby = 18:00",
+      "arrive = 18:00",
       "departure = leicester",
       "people = 7"
     ]
@@ -4394,7 +4394,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = sunday",
-      "arriveby = 18:00",
+      "arrive = 18:00",
       "departure = leicester",
       "people = 7"
     ]
@@ -4422,7 +4422,7 @@
     ],
     "belief_states": [
       "area = centre",
-      "pricerange = expensive",
+      "price = expensive",
       "type = hotel"
     ]
   },
@@ -4440,7 +4440,7 @@
     "belief_states": [
       "name = gonville hotel",
       "area = centre",
-      "pricerange = expensive",
+      "price = expensive",
       "type = hotel"
     ]
   },
@@ -4460,7 +4460,7 @@
     "belief_states": [
       "name = gonville hotel",
       "area = centre",
-      "pricerange = expensive",
+      "price = expensive",
       "type = hotel"
     ]
   },
@@ -4482,7 +4482,7 @@
     "belief_states": [
       "name = gonville hotel",
       "area = centre",
-      "pricerange = expensive",
+      "price = expensive",
       "type = hotel",
       "day = sunday",
       "people = 2",
@@ -4509,7 +4509,7 @@
     "belief_states": [
       "name = gonville hotel",
       "area = centre",
-      "pricerange = expensive",
+      "price = expensive",
       "type = hotel",
       "day = sunday",
       "people = 2",
@@ -4540,7 +4540,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = friday",
-      "arriveby = 14:45",
+      "arrive = 14:45",
       "departure = ely"
     ]
   },
@@ -4556,10 +4556,10 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = dont care",
+      "leave = dont care",
       "destination = cambridge",
       "day = friday",
-      "arriveby = 14:45",
+      "arrive = 14:45",
       "departure = ely",
       "people = 3"
     ]
@@ -4578,10 +4578,10 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = dont care",
+      "leave = dont care",
       "destination = cambridge",
       "day = friday",
-      "arriveby = 14:45",
+      "arrive = 14:45",
       "departure = ely",
       "people = 3"
     ]
@@ -4603,7 +4603,7 @@
       "taxi"
     ],
     "belief_states": [
-      "arriveby = 12:45"
+      "arrive = 12:45"
     ]
   },
   {
@@ -4619,7 +4619,7 @@
     ],
     "belief_states": [
       "departure = cambridge and county folk museum",
-      "arriveby = 12:45"
+      "arrive = 12:45"
     ]
   },
   {
@@ -4638,7 +4638,7 @@
     "belief_states": [
       "destination = trinity college",
       "departure = cambridge and county folk museum",
-      "arriveby = 12:45"
+      "arrive = 12:45"
     ]
   },
   {
@@ -4690,7 +4690,7 @@
     ],
     "belief_states": [
       "departure = the missing sock",
-      "arriveby = 08:30"
+      "arrive = 08:30"
     ]
   },
   {
@@ -4705,7 +4705,7 @@
     "belief_states": [
       "destination = el shaddia guesthouse",
       "departure = the missing sock",
-      "arriveby = 08:30"
+      "arrive = 08:30"
     ]
   },
   {
@@ -4722,7 +4722,7 @@
     "belief_states": [
       "destination = el shaddia guesthouse",
       "departure = the missing sock",
-      "arriveby = 08:30"
+      "arrive = 08:30"
     ]
   },
   {
@@ -4741,7 +4741,7 @@
     "belief_states": [
       "destination = el shaddia guesthouse",
       "departure = the missing sock",
-      "arriveby = 08:30"
+      "arrive = 08:30"
     ]
   },
   {
@@ -4791,7 +4791,7 @@
     ],
     "belief_states": [
       "food = british",
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre"
     ]
   },
@@ -4808,7 +4808,7 @@
     ],
     "belief_states": [
       "food = british",
-      "pricerange = expensive",
+      "price = expensive",
       "name = fitzbillies restaurant",
       "area = centre",
       "day = friday",
@@ -4831,7 +4831,7 @@
     ],
     "belief_states": [
       "food = british",
-      "pricerange = expensive",
+      "price = expensive",
       "name = fitzbillies restaurant",
       "area = centre",
       "day = friday",
@@ -4856,7 +4856,7 @@
     ],
     "belief_states": [
       "food = british",
-      "pricerange = expensive",
+      "price = expensive",
       "name = fitzbillies restaurant",
       "area = centre",
       "day = friday",
@@ -4872,7 +4872,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre"
     ]
   },
@@ -4887,7 +4887,7 @@
     ],
     "belief_states": [
       "food = vegetarian",
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre"
     ]
   },
@@ -4904,7 +4904,7 @@
     ],
     "belief_states": [
       "food = turkish",
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre"
     ]
   },
@@ -4923,7 +4923,7 @@
     ],
     "belief_states": [
       "food = turkish",
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre",
       "day = monday",
       "people = 4",
@@ -4947,7 +4947,7 @@
     ],
     "belief_states": [
       "food = turkish",
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre",
       "day = saturday",
       "people = 4",
@@ -4973,7 +4973,7 @@
     ],
     "belief_states": [
       "food = turkish",
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre",
       "day = saturday",
       "people = 4",
@@ -5001,7 +5001,7 @@
     ],
     "belief_states": [
       "food = turkish",
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre",
       "day = monday",
       "people = 4",
@@ -5031,7 +5031,7 @@
     ],
     "belief_states": [
       "food = turkish",
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre",
       "day = saturday",
       "people = 4",
@@ -5063,7 +5063,7 @@
     ],
     "belief_states": [
       "food = turkish",
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre",
       "day = saturday",
       "people = 4",
@@ -5402,7 +5402,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = dont care",
+      "price = dont care",
       "area = centre",
       "day = sunday",
       "people = 2",
@@ -5426,7 +5426,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = dont care",
+      "price = dont care",
       "name = lan hong house",
       "area = centre",
       "day = sunday",
@@ -5453,7 +5453,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = dont care",
+      "price = dont care",
       "name = lan hong house",
       "area = centre",
       "day = sunday",
@@ -5482,7 +5482,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = dont care",
+      "price = dont care",
       "name = lan hong house",
       "area = centre",
       "day = sunday",
@@ -5514,7 +5514,7 @@
     "belief_states": [
       "destination = hobsons house",
       "departure = ballare",
-      "arriveby = 17:45"
+      "arrive = 17:45"
     ]
   },
   {
@@ -5531,7 +5531,7 @@
     "belief_states": [
       "destination = hobsons house",
       "departure = ballare",
-      "arriveby = 17:45"
+      "arrive = 17:45"
     ]
   },
   {
@@ -5576,7 +5576,7 @@
     "belief_states": [
       "area = east",
       "parking = yes",
-      "pricerange = dont care",
+      "price = dont care",
       "stars = 4",
       "internet = yes",
       "day = wednesday",
@@ -5600,7 +5600,7 @@
     "belief_states": [
       "area = east",
       "parking = yes",
-      "pricerange = dont care",
+      "price = dont care",
       "stars = 4",
       "internet = yes",
       "day = wednesday",
@@ -5629,7 +5629,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 07:15",
+      "leave = 07:15",
       "destination = ruskin gallery",
       "departure = saffron brasserie"
     ]
@@ -5646,7 +5646,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 07:15",
+      "leave = 07:15",
       "destination = ruskin gallery",
       "departure = saffron brasserie"
     ]
@@ -5659,7 +5659,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "pricerange = moderate",
+      "price = moderate",
       "area = centre"
     ]
   },
@@ -5673,7 +5673,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "pricerange = moderate",
+      "price = moderate",
       "name = yipee noodle bar",
       "area = centre",
       "day = wednesday",
@@ -5693,7 +5693,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "pricerange = moderate",
+      "price = moderate",
       "name = yipee noodle bar",
       "area = centre",
       "day = wednesday",
@@ -5715,7 +5715,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "pricerange = moderate",
+      "price = moderate",
       "name = yipee noodle bar",
       "area = centre",
       "day = wednesday",
@@ -5739,7 +5739,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "pricerange = moderate",
+      "price = moderate",
       "name = yipee noodle bar",
       "area = centre",
       "day = wednesday",
@@ -5755,7 +5755,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = expensive",
+      "price = expensive",
       "type = guesthouse"
     ]
   },
@@ -5770,7 +5770,7 @@
     ],
     "belief_states": [
       "parking = yes",
-      "pricerange = expensive",
+      "price = expensive",
       "type = guesthouse"
     ]
   },
@@ -5787,7 +5787,7 @@
     ],
     "belief_states": [
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "type = guesthouse"
     ]
   },
@@ -5806,7 +5806,7 @@
     ],
     "belief_states": [
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "type = guesthouse"
     ]
   },
@@ -5827,7 +5827,7 @@
     ],
     "belief_states": [
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "type = guesthouse"
     ]
   },
@@ -5850,7 +5850,7 @@
     ],
     "belief_states": [
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "type = guesthouse"
     ]
   },
@@ -5876,7 +5876,7 @@
     ],
     "belief_states": [
       "parking = yes",
-      "pricerange = moderate"
+      "price = moderate"
     ]
   },
   {
@@ -5893,7 +5893,7 @@
     "belief_states": [
       "name = acorn guest house",
       "parking = yes",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 4",
       "internet = yes"
     ]
@@ -5914,7 +5914,7 @@
     "belief_states": [
       "name = acorn guest house",
       "parking = yes",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 4",
       "internet = yes"
     ]
@@ -5937,7 +5937,7 @@
     "belief_states": [
       "name = acorn guest house",
       "parking = yes",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 4",
       "internet = yes"
     ]
@@ -5965,7 +5965,7 @@
     ],
     "belief_states": [
       "food = italian",
-      "pricerange = cheap",
+      "price = cheap",
       "area = north"
     ]
   },
@@ -5982,7 +5982,7 @@
     ],
     "belief_states": [
       "food = italian",
-      "pricerange = cheap",
+      "price = cheap",
       "name = da vinci pizzeria",
       "area = north"
     ]
@@ -6002,7 +6002,7 @@
     ],
     "belief_states": [
       "food = italian",
-      "pricerange = cheap",
+      "price = cheap",
       "name = da vinci pizzeria",
       "area = north"
     ]
@@ -6024,7 +6024,7 @@
     ],
     "belief_states": [
       "food = italian",
-      "pricerange = cheap",
+      "price = cheap",
       "name = da vinci pizzeria",
       "area = north"
     ]
@@ -6051,7 +6051,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 09:15",
+      "leave = 09:15",
       "destination = huntingdon marriott hotel",
       "departure = funky fun house"
     ]
@@ -6068,7 +6068,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 09:15",
+      "leave = 09:15",
       "destination = huntingdon marriott hotel",
       "departure = funky fun house"
     ]
@@ -6087,7 +6087,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 09:15",
+      "leave = 09:15",
       "destination = huntingdon marriott hotel",
       "departure = funky fun house"
     ]
@@ -6188,7 +6188,7 @@
     ],
     "belief_states": [
       "destination = cambridge punter",
-      "arriveby = 17:30"
+      "arrive = 17:30"
     ]
   },
   {
@@ -6202,7 +6202,7 @@
     ],
     "belief_states": [
       "destination = cambridge punter",
-      "arriveby = 17:30"
+      "arrive = 17:30"
     ]
   },
   {
@@ -6219,7 +6219,7 @@
     "belief_states": [
       "destination = cambridge punter",
       "departure = city stop restaurant",
-      "arriveby = 17:30"
+      "arrive = 17:30"
     ]
   },
   {
@@ -6238,7 +6238,7 @@
     "belief_states": [
       "destination = cambridge punter",
       "departure = city stop restaurant",
-      "arriveby = 17:30"
+      "arrive = 17:30"
     ]
   },
   {
@@ -6259,7 +6259,7 @@
     "belief_states": [
       "destination = cambridge punter",
       "departure = city stop restaurant",
-      "arriveby = 17:30"
+      "arrive = 17:30"
     ]
   },
   {
@@ -6475,7 +6475,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre"
     ]
   },
@@ -6492,7 +6492,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = expensive",
+      "price = expensive",
       "name = hk fusion",
       "area = centre",
       "day = friday",
@@ -6515,7 +6515,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = expensive",
+      "price = expensive",
       "name = hk fusion",
       "area = centre",
       "day = friday",
@@ -6532,7 +6532,7 @@
     ],
     "belief_states": [
       "area = centre",
-      "pricerange = cheap"
+      "price = cheap"
     ]
   },
   {
@@ -6547,7 +6547,7 @@
     "belief_states": [
       "area = centre",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = 0"
     ]
   },
@@ -6565,7 +6565,7 @@
     "belief_states": [
       "name = el shaddia guesthouse",
       "area = centre",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = 0"
     ]
   },
@@ -6585,7 +6585,7 @@
     "belief_states": [
       "name = el shaddia guesthouse",
       "area = centre",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = 0"
     ]
   },
@@ -6607,7 +6607,7 @@
     "belief_states": [
       "area = centre",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = 0"
     ]
   },
@@ -6631,7 +6631,7 @@
     "belief_states": [
       "area = centre",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = 0"
     ]
   },
@@ -6657,7 +6657,7 @@
     "belief_states": [
       "area = centre",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = 0"
     ]
   },
@@ -6670,7 +6670,7 @@
     ],
     "belief_states": [
       "destination = cambridge",
-      "arriveby = 03:00"
+      "arrive = 03:00"
     ]
   },
   {
@@ -6685,7 +6685,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = wednesday",
-      "arriveby = 03:00"
+      "arrive = 03:00"
     ]
   },
   {
@@ -6702,7 +6702,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = wednesday",
-      "arriveby = 03:00",
+      "arrive = 03:00",
       "departure = london kings cross"
     ]
   },
@@ -6722,7 +6722,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = wednesday",
-      "arriveby = 14:00",
+      "arrive = 14:00",
       "departure = london kings cross"
     ]
   },
@@ -6742,10 +6742,10 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 11:17",
+      "leave = 11:17",
       "destination = cambridge",
       "day = wednesday",
-      "arriveby = 14:00",
+      "arrive = 14:00",
       "departure = london kings cross",
       "people = 1"
     ]
@@ -6768,10 +6768,10 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 11:17",
+      "leave = 11:17",
       "destination = cambridge",
       "day = wednesday",
-      "arriveby = 14:00",
+      "arrive = 14:00",
       "departure = london kings cross",
       "people = 1"
     ]
@@ -6785,7 +6785,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = expensive"
+      "price = expensive"
     ]
   },
   {
@@ -6799,7 +6799,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = expensive",
+      "price = expensive",
       "area = dont care",
       "day = saturday",
       "people = 3",
@@ -6819,7 +6819,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = expensive",
+      "price = expensive",
       "area = dont care",
       "day = saturday",
       "people = 3",
@@ -6841,7 +6841,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = expensive",
+      "price = expensive",
       "area = dont care",
       "day = saturday",
       "people = 3",
@@ -6865,7 +6865,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = expensive",
+      "price = expensive",
       "area = dont care",
       "day = saturday",
       "people = 3",
@@ -6880,7 +6880,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre"
     ]
   },
@@ -6895,7 +6895,7 @@
     ],
     "belief_states": [
       "food = dont care",
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre"
     ]
   },
@@ -6912,7 +6912,7 @@
     ],
     "belief_states": [
       "food = african",
-      "pricerange = expensive",
+      "price = expensive",
       "name = bedouin",
       "area = centre",
       "day = wednesday",
@@ -6935,7 +6935,7 @@
     ],
     "belief_states": [
       "food = african",
-      "pricerange = expensive",
+      "price = expensive",
       "name = bedouin",
       "area = centre",
       "day = wednesday",
@@ -6960,7 +6960,7 @@
     ],
     "belief_states": [
       "food = african",
-      "pricerange = expensive",
+      "price = expensive",
       "name = bedouin",
       "area = centre",
       "day = wednesday",
@@ -6987,7 +6987,7 @@
     ],
     "belief_states": [
       "food = african",
-      "pricerange = expensive",
+      "price = expensive",
       "name = bedouin",
       "area = centre",
       "day = wednesday",
@@ -7087,7 +7087,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 2",
       "type = hotel"
     ]
@@ -7103,7 +7103,7 @@
     ],
     "belief_states": [
       "name = dont care",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 2",
       "type = hotel"
     ]
@@ -7121,7 +7121,7 @@
     ],
     "belief_states": [
       "name = ashley hotel",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 2",
       "type = hotel"
     ]
@@ -7141,7 +7141,7 @@
     ],
     "belief_states": [
       "name = ashley hotel",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 2",
       "type = hotel"
     ]
@@ -7163,7 +7163,7 @@
     ],
     "belief_states": [
       "name = ashley hotel",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 2",
       "type = hotel"
     ]
@@ -7176,7 +7176,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 18:30",
+      "leave = 18:30",
       "day = friday"
     ]
   },
@@ -7190,7 +7190,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 18:30",
+      "leave = 18:30",
       "destination = cambridge",
       "day = friday",
       "departure = stevenage"
@@ -7208,7 +7208,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 18:30",
+      "leave = 18:30",
       "destination = cambridge",
       "day = friday",
       "departure = stevenage",
@@ -7229,7 +7229,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 18:30",
+      "leave = 18:30",
       "destination = cambridge",
       "day = friday",
       "departure = stevenage",
@@ -7245,7 +7245,7 @@
     ],
     "belief_states": [
       "food = indian",
-      "pricerange = moderate"
+      "price = moderate"
     ]
   },
   {
@@ -7259,7 +7259,7 @@
     ],
     "belief_states": [
       "food = indian",
-      "pricerange = moderate",
+      "price = moderate",
       "name = curry prince",
       "day = tuesday",
       "people = 7",
@@ -7279,7 +7279,7 @@
     ],
     "belief_states": [
       "food = indian",
-      "pricerange = moderate",
+      "price = moderate",
       "name = curry prince",
       "day = tuesday",
       "people = 7",
@@ -7326,7 +7326,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = saturday",
-      "arriveby = 12:30",
+      "arrive = 12:30",
       "departure = stevenage"
     ]
   },
@@ -7346,7 +7346,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = saturday",
-      "arriveby = 12:30",
+      "arrive = 12:30",
       "departure = stevenage"
     ]
   },
@@ -7368,7 +7368,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = saturday",
-      "arriveby = 12:30",
+      "arrive = 12:30",
       "departure = stevenage",
       "people = 1"
     ]
@@ -7393,7 +7393,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = saturday",
-      "arriveby = 12:30",
+      "arrive = 12:30",
       "departure = stevenage",
       "people = 1"
     ]
@@ -7435,7 +7435,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 14:15",
+      "leave = 14:15",
       "destination = cambridge",
       "day = tuesday",
       "departure = kings lynn"
@@ -7455,7 +7455,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 14:15",
+      "leave = 14:15",
       "destination = cambridge",
       "day = tuesday",
       "departure = kings lynn"
@@ -7477,7 +7477,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 14:15",
+      "leave = 14:15",
       "destination = cambridge",
       "day = tuesday",
       "departure = kings lynn"
@@ -7491,7 +7491,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = expensive",
+      "price = expensive",
       "internet = yes",
       "type = hotel"
     ]
@@ -7506,7 +7506,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = expensive",
+      "price = expensive",
       "internet = yes",
       "type = guesthouse"
     ]
@@ -7523,7 +7523,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "type = guesthouse"
     ]
@@ -7542,7 +7542,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "type = guesthouse"
     ]
@@ -7563,7 +7563,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "type = guesthouse"
     ]
@@ -7586,7 +7586,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "type = guesthouse",
       "day = tuesday",
@@ -7614,7 +7614,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "type = guesthouse",
       "day = tuesday",
@@ -7644,7 +7644,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "type = guesthouse",
       "day = tuesday",
@@ -7676,7 +7676,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "type = guesthouse",
       "day = tuesday",
@@ -7710,7 +7710,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "type = guesthouse",
       "day = tuesday",
@@ -7726,7 +7726,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = moderate",
+      "price = moderate",
       "internet = yes",
       "type = hotel"
     ]
@@ -7743,7 +7743,7 @@
     "belief_states": [
       "area = dont care",
       "parking = yes",
-      "pricerange = moderate",
+      "price = moderate",
       "internet = yes",
       "type = hotel"
     ]
@@ -7763,7 +7763,7 @@
       "name = lovell lodge",
       "area = dont care",
       "parking = yes",
-      "pricerange = moderate",
+      "price = moderate",
       "internet = yes",
       "type = hotel",
       "day = friday",
@@ -7788,7 +7788,7 @@
       "name = lovell lodge",
       "area = dont care",
       "parking = yes",
-      "pricerange = moderate",
+      "price = moderate",
       "internet = yes",
       "type = hotel",
       "day = wednesday",
@@ -7815,7 +7815,7 @@
       "name = lovell lodge",
       "area = dont care",
       "parking = yes",
-      "pricerange = moderate",
+      "price = moderate",
       "internet = yes",
       "type = hotel",
       "day = wednesday",
@@ -7844,7 +7844,7 @@
       "name = lovell lodge",
       "area = dont care",
       "parking = yes",
-      "pricerange = moderate",
+      "price = moderate",
       "internet = yes",
       "type = hotel",
       "day = wednesday",
@@ -7861,7 +7861,7 @@
     ],
     "belief_states": [
       "parking = yes",
-      "pricerange = expensive",
+      "price = expensive",
       "type = hotel"
     ]
   },
@@ -7877,7 +7877,7 @@
     "belief_states": [
       "area = dont care",
       "parking = yes",
-      "pricerange = expensive",
+      "price = expensive",
       "type = hotel"
     ]
   },
@@ -7895,7 +7895,7 @@
     "belief_states": [
       "area = dont care",
       "parking = yes",
-      "pricerange = expensive",
+      "price = expensive",
       "type = hotel"
     ]
   },
@@ -7915,7 +7915,7 @@
     "belief_states": [
       "area = dont care",
       "parking = yes",
-      "pricerange = expensive",
+      "price = expensive",
       "type = hotel"
     ]
   },
@@ -7965,7 +7965,7 @@
     ],
     "belief_states": [
       "food = gastropub",
-      "pricerange = moderate"
+      "price = moderate"
     ]
   },
   {
@@ -7981,7 +7981,7 @@
     ],
     "belief_states": [
       "food = gastropub",
-      "pricerange = moderate",
+      "price = moderate",
       "area = centre"
     ]
   },
@@ -8000,7 +8000,7 @@
     ],
     "belief_states": [
       "food = gastropub",
-      "pricerange = moderate",
+      "price = moderate",
       "area = centre"
     ]
   },
@@ -8021,7 +8021,7 @@
     ],
     "belief_states": [
       "food = gastropub",
-      "pricerange = moderate",
+      "price = moderate",
       "area = centre"
     ]
   },
@@ -8048,7 +8048,7 @@
     ],
     "belief_states": [
       "food = indian",
-      "pricerange = cheap",
+      "price = cheap",
       "area = centre"
     ]
   },
@@ -8065,7 +8065,7 @@
     ],
     "belief_states": [
       "food = indian",
-      "pricerange = cheap",
+      "price = cheap",
       "name = the gandhi",
       "area = centre",
       "day = saturday",
@@ -8088,7 +8088,7 @@
     ],
     "belief_states": [
       "food = indian",
-      "pricerange = cheap",
+      "price = cheap",
       "name = the gandhi",
       "area = centre",
       "day = saturday",
@@ -8159,7 +8159,7 @@
     "belief_states": [
       "area = north",
       "parking = yes",
-      "pricerange = dont care",
+      "price = dont care",
       "stars = dont care",
       "internet = yes",
       "type = guesthouse",
@@ -8187,7 +8187,7 @@
       "name = acorn guest house",
       "area = north",
       "parking = yes",
-      "pricerange = dont care",
+      "price = dont care",
       "stars = dont care",
       "internet = yes",
       "type = guesthouse",
@@ -8217,7 +8217,7 @@
       "name = dont care",
       "area = north",
       "parking = yes",
-      "pricerange = dont care",
+      "price = dont care",
       "stars = dont care",
       "internet = yes",
       "type = guesthouse",
@@ -8249,7 +8249,7 @@
       "name = arbury lodge guesthouse",
       "area = north",
       "parking = yes",
-      "pricerange = dont care",
+      "price = dont care",
       "stars = dont care",
       "internet = yes",
       "type = guesthouse",
@@ -8283,7 +8283,7 @@
       "name = arbury lodge guesthouse",
       "area = north",
       "parking = yes",
-      "pricerange = dont care",
+      "price = dont care",
       "stars = dont care",
       "internet = yes",
       "type = guesthouse",
@@ -8314,7 +8314,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 12:15",
+      "leave = 12:15",
       "day = friday",
       "departure = leicester"
     ]
@@ -8331,7 +8331,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 12:15",
+      "leave = 12:15",
       "destination = cambridge",
       "day = friday",
       "departure = leicester"
@@ -8351,7 +8351,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 12:15",
+      "leave = 12:15",
       "destination = cambridge",
       "day = friday",
       "departure = leicester",
@@ -8374,7 +8374,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 12:15",
+      "leave = 12:15",
       "destination = cambridge",
       "day = friday",
       "departure = leicester",
@@ -8403,7 +8403,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 22:15",
+      "leave = 22:15",
       "destination = da vinci pizzeria",
       "departure = tandoori palace"
     ]
@@ -8420,7 +8420,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 22:15",
+      "leave = 22:15",
       "destination = da vinci pizzeria",
       "departure = tandoori palace"
     ]
@@ -8439,7 +8439,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 22:15",
+      "leave = 22:15",
       "destination = da vinci pizzeria",
       "departure = tandoori palace"
     ]
@@ -8453,7 +8453,7 @@
     ],
     "belief_states": [
       "food = african",
-      "pricerange = moderate"
+      "price = moderate"
     ]
   },
   {
@@ -8467,7 +8467,7 @@
     ],
     "belief_states": [
       "food = asian oriental",
-      "pricerange = moderate"
+      "price = moderate"
     ]
   },
   {
@@ -8483,7 +8483,7 @@
     ],
     "belief_states": [
       "food = asian oriental",
-      "pricerange = moderate",
+      "price = moderate",
       "area = centre",
       "day = friday",
       "people = 6",
@@ -8505,7 +8505,7 @@
     ],
     "belief_states": [
       "food = asian oriental",
-      "pricerange = moderate",
+      "price = moderate",
       "area = centre",
       "day = friday",
       "people = 6",
@@ -8529,7 +8529,7 @@
     ],
     "belief_states": [
       "food = asian oriental",
-      "pricerange = moderate",
+      "price = moderate",
       "area = centre",
       "day = friday",
       "people = 6",
@@ -8544,7 +8544,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 03:30",
+      "leave = 03:30",
       "destination = royal standard"
     ]
   },
@@ -8558,7 +8558,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 03:30",
+      "leave = 03:30",
       "destination = royal standard",
       "departure = tenpin"
     ]
@@ -8575,7 +8575,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 03:30",
+      "leave = 03:30",
       "destination = royal standard",
       "departure = tenpin"
     ]
@@ -8588,7 +8588,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 13:45",
+      "leave = 13:45",
       "departure = royal spice"
     ]
   },
@@ -8602,7 +8602,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 13:45",
+      "leave = 13:45",
       "destination = kirkwood house",
       "departure = royal spice"
     ]
@@ -8619,7 +8619,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 13:45",
+      "leave = 13:45",
       "destination = kirkwood house",
       "departure = royal spice"
     ]
@@ -8647,7 +8647,7 @@
     ],
     "belief_states": [
       "food = asian oriental",
-      "pricerange = moderate",
+      "price = moderate",
       "area = centre"
     ]
   },
@@ -8664,7 +8664,7 @@
     ],
     "belief_states": [
       "food = asian oriental",
-      "pricerange = moderate",
+      "price = moderate",
       "name = yippee noodle bar",
       "area = centre"
     ]
@@ -8684,7 +8684,7 @@
     ],
     "belief_states": [
       "food = asian oriental",
-      "pricerange = moderate",
+      "price = moderate",
       "name = yippee noodle bar",
       "area = centre",
       "day = saturday",
@@ -8709,7 +8709,7 @@
     ],
     "belief_states": [
       "food = asian oriental",
-      "pricerange = moderate",
+      "price = moderate",
       "name = yippee noodle bar",
       "area = centre",
       "day = saturday",
@@ -8725,7 +8725,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "pricerange = expensive",
+      "price = expensive",
       "area = south"
     ]
   },
@@ -8740,7 +8740,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = expensive",
+      "price = expensive",
       "area = south"
     ]
   },
@@ -8757,7 +8757,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = expensive",
+      "price = expensive",
       "area = south"
     ]
   },
@@ -8785,7 +8785,7 @@
     "belief_states": [
       "area = dont care",
       "parking = yes",
-      "pricerange = dont care",
+      "price = dont care",
       "internet = yes",
       "type = hotel"
     ]
@@ -8805,7 +8805,7 @@
       "name = gonville hotel",
       "area = dont care",
       "parking = yes",
-      "pricerange = dont care",
+      "price = dont care",
       "internet = yes",
       "type = hotel"
     ]
@@ -8827,7 +8827,7 @@
       "name = gonville hotel",
       "area = dont care",
       "parking = yes",
-      "pricerange = dont care",
+      "price = dont care",
       "internet = yes",
       "type = hotel",
       "day = saturday",
@@ -8853,7 +8853,7 @@
       "name = gonville hotel",
       "area = dont care",
       "parking = yes",
-      "pricerange = dont care",
+      "price = dont care",
       "internet = yes",
       "type = hotel",
       "day = saturday",
@@ -8882,7 +8882,7 @@
       "name = gonville hotel",
       "area = dont care",
       "parking = yes",
-      "pricerange = dont care",
+      "price = dont care",
       "internet = yes",
       "type = hotel",
       "day = saturday",
@@ -8913,7 +8913,7 @@
       "name = gonville hotel",
       "area = dont care",
       "parking = yes",
-      "pricerange = dont care",
+      "price = dont care",
       "internet = yes",
       "type = hotel",
       "day = saturday",
@@ -8930,7 +8930,7 @@
     ],
     "belief_states": [
       "food = italian",
-      "pricerange = expensive"
+      "price = expensive"
     ]
   },
   {
@@ -8944,7 +8944,7 @@
     ],
     "belief_states": [
       "food = italian",
-      "pricerange = expensive"
+      "price = expensive"
     ]
   },
   {
@@ -8960,7 +8960,7 @@
     ],
     "belief_states": [
       "food = italian",
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre"
     ]
   },
@@ -8979,7 +8979,7 @@
     ],
     "belief_states": [
       "food = italian",
-      "pricerange = expensive",
+      "price = expensive",
       "name = don pasquale pizzeria",
       "area = centre"
     ]
@@ -9001,7 +9001,7 @@
     ],
     "belief_states": [
       "food = italian",
-      "pricerange = expensive",
+      "price = expensive",
       "name = don pasquale pizzeria",
       "area = centre"
     ]
@@ -9014,7 +9014,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 09:30",
+      "leave = 09:30",
       "departure = cambridge arts theatre"
     ]
   },
@@ -9028,7 +9028,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 09:30",
+      "leave = 09:30",
       "destination = restaurant one seven",
       "departure = cambridge arts theatre"
     ]
@@ -9045,7 +9045,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 09:30",
+      "leave = 09:30",
       "destination = restaurant one seven",
       "departure = cambridge arts theatre"
     ]
@@ -9058,7 +9058,7 @@
       "train"
     ],
     "belief_states": [
-      "arriveby = 20:45",
+      "arrive = 20:45",
       "departure = peterborough"
     ]
   },
@@ -9072,8 +9072,8 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = dont care",
-      "arriveby = 20:45",
+      "leave = dont care",
+      "arrive = 20:45",
       "departure = peterborough"
     ]
   },
@@ -9089,10 +9089,10 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = dont care",
+      "leave = dont care",
       "destination = cambridge",
       "day = saturday",
-      "arriveby = 20:45",
+      "arrive = 20:45",
       "departure = peterborough"
     ]
   },
@@ -9110,10 +9110,10 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 19:48",
+      "leave = 19:48",
       "destination = cambridge",
       "day = saturday",
-      "arriveby = 20:38",
+      "arrive = 20:38",
       "departure = peterborough",
       "people = 1"
     ]
@@ -9134,10 +9134,10 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 19:48",
+      "leave = 19:48",
       "destination = cambridge",
       "day = saturday",
-      "arriveby = 20:38",
+      "arrive = 20:38",
       "departure = peterborough",
       "people = 1"
     ]
@@ -9164,10 +9164,10 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = dont care",
+      "leave = dont care",
       "destination = stevenage train station",
       "departure = gourmet burger kitchen",
-      "arriveby = 02:15"
+      "arrive = 02:15"
     ]
   },
   {
@@ -9182,10 +9182,10 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = dont care",
+      "leave = dont care",
       "destination = stevenage train station",
       "departure = gourmet burger kitchen",
-      "arriveby = 02:15"
+      "arrive = 02:15"
     ]
   },
   {
@@ -9209,7 +9209,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 16:45",
+      "leave = 16:45",
       "departure = grafton hotel restaurant"
     ]
   },
@@ -9225,7 +9225,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 16:45",
+      "leave = 16:45",
       "destination = jinling noodle bar",
       "departure = grafton hotel restaurant"
     ]
@@ -9244,7 +9244,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 16:45",
+      "leave = 16:45",
       "destination = jinling noodle bar",
       "departure = grafton hotel restaurant"
     ]
@@ -9316,7 +9316,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 13:00",
+      "leave = 13:00",
       "destination = whale of a time",
       "departure = arbury lodge guesthouse"
     ]
@@ -9333,7 +9333,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 13:00",
+      "leave = 13:00",
       "destination = whale of a time",
       "departure = arbury lodge guesthouse"
     ]
@@ -9352,7 +9352,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 13:00",
+      "leave = 13:00",
       "destination = whale of a time",
       "departure = arbury lodge guesthouse"
     ]
@@ -9431,7 +9431,7 @@
     ],
     "belief_states": [
       "food = spanish",
-      "pricerange = cheap"
+      "price = cheap"
     ]
   },
   {
@@ -9445,7 +9445,7 @@
     ],
     "belief_states": [
       "food = spanish",
-      "pricerange = cheap",
+      "price = cheap",
       "area = centre"
     ]
   },
@@ -9462,7 +9462,7 @@
     ],
     "belief_states": [
       "food = spanish",
-      "pricerange = cheap",
+      "price = cheap",
       "name = la raza",
       "area = centre",
       "day = tuesday",
@@ -9485,7 +9485,7 @@
     ],
     "belief_states": [
       "food = spanish",
-      "pricerange = cheap",
+      "price = cheap",
       "name = la raza",
       "area = centre",
       "day = tuesday",
@@ -9510,7 +9510,7 @@
     ],
     "belief_states": [
       "food = spanish",
-      "pricerange = cheap",
+      "price = cheap",
       "name = la raza",
       "area = centre",
       "day = tuesday",
@@ -9542,7 +9542,7 @@
     "belief_states": [
       "area = centre",
       "parking = yes",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 4"
     ]
   },
@@ -9560,7 +9560,7 @@
     "belief_states": [
       "area = north",
       "parking = yes",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 4"
     ]
   },
@@ -9580,7 +9580,7 @@
     "belief_states": [
       "area = north",
       "parking = yes",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 4"
     ]
   },
@@ -9602,7 +9602,7 @@
     "belief_states": [
       "area = north",
       "parking = yes",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 4"
     ]
   },
@@ -9627,7 +9627,7 @@
       "name = kirkwood house",
       "area = north",
       "parking = yes",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 4"
     ]
   },
@@ -9654,7 +9654,7 @@
       "name = kirkwood house",
       "area = north",
       "parking = yes",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 4"
     ]
   },
@@ -9667,7 +9667,7 @@
     ],
     "belief_states": [
       "day = friday",
-      "arriveby = 19:00"
+      "arrive = 19:00"
     ]
   },
   {
@@ -9681,7 +9681,7 @@
     ],
     "belief_states": [
       "day = friday",
-      "arriveby = 19:00",
+      "arrive = 19:00",
       "departure = cambridge"
     ]
   },
@@ -9699,7 +9699,7 @@
     "belief_states": [
       "destination = stansted airport",
       "day = friday",
-      "arriveby = 19:00",
+      "arrive = 19:00",
       "departure = cambridge"
     ]
   },
@@ -9719,7 +9719,7 @@
     "belief_states": [
       "destination = stansted airport",
       "day = friday",
-      "arriveby = 19:00",
+      "arrive = 19:00",
       "departure = cambridge"
     ]
   },
@@ -9741,7 +9741,7 @@
     "belief_states": [
       "destination = stansted airport",
       "day = friday",
-      "arriveby = 19:00",
+      "arrive = 19:00",
       "departure = cambridge",
       "people = 5"
     ]
@@ -9766,7 +9766,7 @@
     "belief_states": [
       "destination = stansted airport",
       "day = friday",
-      "arriveby = 19:00",
+      "arrive = 19:00",
       "departure = cambridge",
       "people = 5"
     ]
@@ -9779,7 +9779,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 16:45",
+      "leave = 16:45",
       "destination = parkside police station"
     ]
   },
@@ -9793,7 +9793,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 16:45",
+      "leave = 16:45",
       "departure = parkside police station"
     ]
   },
@@ -9809,7 +9809,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 16:45",
+      "leave = 16:45",
       "destination = stansted airport train station",
       "departure = parkside police station"
     ]
@@ -9828,7 +9828,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 16:45",
+      "leave = 16:45",
       "destination = stansted airport train station",
       "departure = parkside police station"
     ]
@@ -9849,7 +9849,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 16:45",
+      "leave = 16:45",
       "destination = stansted airport train station",
       "departure = parkside police station"
     ]
@@ -9936,7 +9936,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 17:15",
+      "leave = 17:15",
       "destination = the lucky star",
       "departure = the missing sock"
     ]
@@ -9955,7 +9955,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 17:15",
+      "leave = 17:15",
       "destination = the lucky star",
       "departure = the missing sock"
     ]
@@ -9976,7 +9976,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 17:15",
+      "leave = 17:15",
       "destination = the lucky star",
       "departure = the missing sock"
     ]
@@ -9990,7 +9990,7 @@
     ],
     "belief_states": [
       "destination = stevenage",
-      "arriveby = 19:15"
+      "arrive = 19:15"
     ]
   },
   {
@@ -10005,7 +10005,7 @@
     "belief_states": [
       "destination = stevenage",
       "day = thursday",
-      "arriveby = 19:15",
+      "arrive = 19:15",
       "departure = cambridge"
     ]
   },
@@ -10021,10 +10021,10 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 17:21",
+      "leave = 17:21",
       "destination = stevenage",
       "day = thursday",
-      "arriveby = 18:10",
+      "arrive = 18:10",
       "departure = cambridge"
     ]
   },
@@ -10042,10 +10042,10 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 17:21",
+      "leave = 17:21",
       "destination = stevenage",
       "day = thursday",
-      "arriveby = 18:10",
+      "arrive = 18:10",
       "departure = cambridge"
     ]
   },
@@ -10073,7 +10073,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = saturday",
-      "arriveby = 20:20",
+      "arrive = 20:20",
       "departure = london kings cross"
     ]
   },
@@ -10089,10 +10089,10 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 19:17",
+      "leave = 19:17",
       "destination = cambridge",
       "day = saturday",
-      "arriveby = 20:08",
+      "arrive = 20:08",
       "departure = london kings cross",
       "people = 7"
     ]
@@ -10111,7 +10111,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 19:17",
+      "leave = 19:17",
       "destination = cambridge",
       "day = saturday",
       "departure = london kings cross",
@@ -10273,7 +10273,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 20:30",
+      "leave = 20:30",
       "destination = broxbourne",
       "day = sunday",
       "departure = cambridge"
@@ -10291,7 +10291,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 20:30",
+      "leave = 20:30",
       "destination = broxbourne",
       "day = sunday",
       "departure = cambridge",
@@ -10312,7 +10312,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 20:30",
+      "leave = 20:30",
       "destination = broxbourne",
       "day = sunday",
       "departure = cambridge",
@@ -10328,7 +10328,7 @@
     ],
     "belief_states": [
       "food = british",
-      "pricerange = moderate"
+      "price = moderate"
     ]
   },
   {
@@ -10342,7 +10342,7 @@
     ],
     "belief_states": [
       "food = british",
-      "pricerange = moderate",
+      "price = moderate",
       "name = the oak bistro",
       "area = centre",
       "day = sunday",
@@ -10363,7 +10363,7 @@
     ],
     "belief_states": [
       "food = british",
-      "pricerange = moderate",
+      "price = moderate",
       "name = the oak bistro",
       "area = centre",
       "day = sunday",
@@ -10379,7 +10379,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = cheap",
+      "price = cheap",
       "stars = 4"
     ]
   },
@@ -10393,7 +10393,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = cheap",
+      "price = cheap",
       "stars = 4",
       "type = guesthouse"
     ]
@@ -10410,7 +10410,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = cheap",
+      "price = cheap",
       "stars = 4",
       "type = guesthouse",
       "day = thursday",
@@ -10433,7 +10433,7 @@
     ],
     "belief_states": [
       "name = autumn house",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = 4",
       "type = guesthouse",
       "day = thursday",
@@ -10458,7 +10458,7 @@
     ],
     "belief_states": [
       "name = autumn house",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = 4",
       "type = guesthouse",
       "day = thursday",
@@ -10485,7 +10485,7 @@
     ],
     "belief_states": [
       "name = autumn house",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = 4",
       "type = guesthouse",
       "day = thursday",
@@ -10514,7 +10514,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 15:15",
+      "leave = 15:15",
       "destination = hughes hall"
     ]
   },
@@ -10530,7 +10530,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 15:15",
+      "leave = 15:15",
       "destination = hughes hall",
       "departure = arbury lodge guesthouse"
     ]
@@ -10549,7 +10549,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 15:15",
+      "leave = 15:15",
       "destination = hughes hall",
       "departure = arbury lodge guesthouse"
     ]
@@ -10562,7 +10562,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 13:30",
+      "leave = 13:30",
       "day = tuesday"
     ]
   },
@@ -10576,7 +10576,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 13:30",
+      "leave = 13:30",
       "destination = cambridge",
       "day = tuesday",
       "departure = london liverpool street"
@@ -10594,7 +10594,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 13:30",
+      "leave = 13:30",
       "destination = cambridge",
       "day = tuesday",
       "departure = london liverpool street",
@@ -10615,7 +10615,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 13:30",
+      "leave = 13:30",
       "destination = cambridge",
       "day = tuesday",
       "departure = london liverpool street",
@@ -10749,7 +10749,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 12:30",
+      "leave = 12:30",
       "departure = cafe jello gallery"
     ]
   },
@@ -10765,7 +10765,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 12:30",
+      "leave = 12:30",
       "destination = the junction",
       "departure = cafe jello gallery"
     ]
@@ -10784,7 +10784,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 12:30",
+      "leave = 12:30",
       "destination = the junction",
       "departure = cafe jello gallery"
     ]
@@ -11143,7 +11143,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 12:00",
+      "leave = 12:00",
       "destination = stansted airport",
       "day = sunday"
     ]
@@ -11160,7 +11160,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 12:00",
+      "leave = 12:00",
       "destination = stansted airport",
       "day = sunday"
     ]
@@ -11173,7 +11173,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 4"
     ]
   },
@@ -11189,7 +11189,7 @@
     "belief_states": [
       "area = north",
       "parking = yes",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 4"
     ]
   },
@@ -11207,7 +11207,7 @@
     "belief_states": [
       "area = north",
       "parking = yes",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 4"
     ]
   },
@@ -11228,7 +11228,7 @@
       "name = acorn guest house",
       "area = north",
       "parking = yes",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 4",
       "day = friday",
       "people = 3",
@@ -11254,7 +11254,7 @@
       "name = acorn guest house",
       "area = north",
       "parking = yes",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 4",
       "day = friday",
       "people = 3",
@@ -11282,7 +11282,7 @@
       "name = acorn guest house",
       "area = north",
       "parking = yes",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 4",
       "day = friday",
       "people = 3",
@@ -11297,7 +11297,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "pricerange = moderate",
+      "price = moderate",
       "area = east"
     ]
   },
@@ -11312,7 +11312,7 @@
     ],
     "belief_states": [
       "food = italian",
-      "pricerange = moderate",
+      "price = moderate",
       "area = east"
     ]
   },
@@ -11329,7 +11329,7 @@
     ],
     "belief_states": [
       "food = italian",
-      "pricerange = moderate",
+      "price = moderate",
       "area = east"
     ]
   },
@@ -11348,7 +11348,7 @@
     ],
     "belief_states": [
       "food = italian",
-      "pricerange = moderate",
+      "price = moderate",
       "name = pizza hut fenditton",
       "area = east",
       "day = monday"
@@ -11371,7 +11371,7 @@
     ],
     "belief_states": [
       "food = italian",
-      "pricerange = moderate",
+      "price = moderate",
       "name = pizza hut fenditton",
       "day = monday",
       "people = 5",
@@ -11397,7 +11397,7 @@
     ],
     "belief_states": [
       "food = italian",
-      "pricerange = moderate",
+      "price = moderate",
       "name = pizza hut fenditton",
       "day = monday",
       "people = 5",
@@ -11428,7 +11428,7 @@
     "belief_states": [
       "area = centre",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "type = guesthouse"
     ]
   },
@@ -11446,7 +11446,7 @@
     "belief_states": [
       "area = centre",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "type = guesthouse",
       "day = tuesday",
       "people = 2",
@@ -11469,7 +11469,7 @@
     "belief_states": [
       "area = centre",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "type = guesthouse",
       "day = tuesday",
       "people = 2",
@@ -11485,7 +11485,7 @@
     ],
     "belief_states": [
       "destination = yippee noodle bar",
-      "arriveby = 09:45"
+      "arrive = 09:45"
     ]
   },
   {
@@ -11500,7 +11500,7 @@
     "belief_states": [
       "destination = yippee noodle bar",
       "departure = rajmahal",
-      "arriveby = 09:45"
+      "arrive = 09:45"
     ]
   },
   {
@@ -11517,7 +11517,7 @@
     "belief_states": [
       "destination = yippee noodle bar",
       "departure = rajmahal",
-      "arriveby = 09:45"
+      "arrive = 09:45"
     ]
   },
   {
@@ -11543,7 +11543,7 @@
     ],
     "belief_states": [
       "destination = broxbourne",
-      "arriveby = 08:15",
+      "arrive = 08:15",
       "departure = cambridge"
     ]
   },
@@ -11561,7 +11561,7 @@
     "belief_states": [
       "destination = broxbourne",
       "day = monday",
-      "arriveby = 08:15",
+      "arrive = 08:15",
       "departure = cambridge"
     ]
   },
@@ -11581,7 +11581,7 @@
     "belief_states": [
       "destination = broxbourne",
       "day = monday",
-      "arriveby = 08:15",
+      "arrive = 08:15",
       "departure = cambridge"
     ]
   },
@@ -11601,10 +11601,10 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 07:01",
+      "leave = 07:01",
       "destination = broxbourne",
       "day = monday",
-      "arriveby = 08:15",
+      "arrive = 08:15",
       "departure = cambridge"
     ]
   },
@@ -11626,10 +11626,10 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 07:01",
+      "leave = 07:01",
       "destination = broxbourne",
       "day = monday",
-      "arriveby = 08:15",
+      "arrive = 08:15",
       "departure = cambridge",
       "people = 1"
     ]
@@ -11654,10 +11654,10 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 07:01",
+      "leave = 07:01",
       "destination = broxbourne",
       "day = monday",
-      "arriveby = 08:15",
+      "arrive = 08:15",
       "departure = cambridge",
       "people = 1"
     ]
@@ -11877,7 +11877,7 @@
     "belief_states": [
       "destination = sidney sussex college",
       "departure = pizza hut fenditton",
-      "arriveby = 12:45"
+      "arrive = 12:45"
     ]
   },
   {
@@ -11896,7 +11896,7 @@
     "belief_states": [
       "destination = sidney sussex college",
       "departure = pizza hut fenditton",
-      "arriveby = 12:45"
+      "arrive = 12:45"
     ]
   },
   {
@@ -11908,7 +11908,7 @@
     ],
     "belief_states": [
       "food = italian",
-      "pricerange = expensive"
+      "price = expensive"
     ]
   },
   {
@@ -11922,7 +11922,7 @@
     ],
     "belief_states": [
       "food = italian",
-      "pricerange = expensive",
+      "price = expensive",
       "area = south"
     ]
   },
@@ -11939,7 +11939,7 @@
     ],
     "belief_states": [
       "food = italian",
-      "pricerange = expensive",
+      "price = expensive",
       "name = frankie and bennys",
       "area = south",
       "day = sunday",
@@ -11962,7 +11962,7 @@
     ],
     "belief_states": [
       "food = italian",
-      "pricerange = expensive",
+      "price = expensive",
       "name = frankie and bennys",
       "area = south",
       "day = sunday",
@@ -11978,7 +11978,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre"
     ]
   },
@@ -11993,7 +11993,7 @@
     ],
     "belief_states": [
       "food = dont care",
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre"
     ]
   },
@@ -12010,7 +12010,7 @@
     ],
     "belief_states": [
       "food = dont care",
-      "pricerange = expensive",
+      "price = expensive",
       "name = kymmoy",
       "area = centre"
     ]
@@ -12030,7 +12030,7 @@
     ],
     "belief_states": [
       "food = dont care",
-      "pricerange = expensive",
+      "price = expensive",
       "name = kymmoy",
       "area = centre"
     ]
@@ -12057,7 +12057,7 @@
     ],
     "belief_states": [
       "parking = no",
-      "pricerange = moderate",
+      "price = moderate",
       "type = dont care"
     ]
   },
@@ -12074,7 +12074,7 @@
     ],
     "belief_states": [
       "parking = no",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = dont care",
       "type = dont care"
     ]
@@ -12095,7 +12095,7 @@
     "belief_states": [
       "area = north",
       "parking = no",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = dont care",
       "type = guesthouse"
     ]
@@ -12119,7 +12119,7 @@
       "name = alpha-milton guest house",
       "area = north",
       "parking = no",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = dont care",
       "type = guesthouse"
     ]
@@ -12145,7 +12145,7 @@
       "name = alpha-milton guest house",
       "area = north",
       "parking = no",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = dont care",
       "type = guesthouse",
       "day = thursday",
@@ -12176,7 +12176,7 @@
       "name = alpha-milton guest house",
       "area = north",
       "parking = no",
-      "pricerange = moderate",
+      "price = moderate",
       "stars = dont care",
       "type = guesthouse",
       "day = thursday",
@@ -12205,7 +12205,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 11:45",
+      "leave = 11:45",
       "departure = la raza"
     ]
   },
@@ -12221,7 +12221,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 11:45",
+      "leave = 11:45",
       "destination = restaurant one seven",
       "departure = la raza"
     ]
@@ -12240,7 +12240,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 11:45",
+      "leave = 11:45",
       "destination = restaurant one seven",
       "departure = la raza"
     ]
@@ -12450,7 +12450,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 19:30",
+      "leave = 19:30",
       "destination = cambridge",
       "day = saturday"
     ]
@@ -12467,7 +12467,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 19:30",
+      "leave = 19:30",
       "destination = cambridge",
       "day = saturday",
       "departure = broxbourne",
@@ -12488,7 +12488,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 19:30",
+      "leave = 19:30",
       "destination = cambridge",
       "day = saturday",
       "departure = broxbourne",
@@ -12517,7 +12517,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 20:15",
+      "leave = 20:15",
       "destination = bishops stortford",
       "day = thursday",
       "departure = cambridge"
@@ -12535,7 +12535,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 20:15",
+      "leave = 20:15",
       "destination = bishops stortford",
       "day = thursday",
       "departure = cambridge"
@@ -12555,7 +12555,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 20:15",
+      "leave = 20:15",
       "destination = bishops stortford",
       "day = thursday",
       "departure = cambridge",
@@ -12578,7 +12578,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 20:15",
+      "leave = 20:15",
       "destination = bishops stortford",
       "day = thursday",
       "departure = cambridge",
@@ -12635,7 +12635,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "pricerange = cheap",
+      "price = cheap",
       "area = centre"
     ]
   },
@@ -12650,7 +12650,7 @@
     ],
     "belief_states": [
       "food = creative",
-      "pricerange = cheap",
+      "price = cheap",
       "area = centre"
     ]
   },
@@ -12667,7 +12667,7 @@
     ],
     "belief_states": [
       "food = indian",
-      "pricerange = cheap",
+      "price = cheap",
       "area = centre"
     ]
   },
@@ -12686,7 +12686,7 @@
     ],
     "belief_states": [
       "food = indian",
-      "pricerange = cheap",
+      "price = cheap",
       "name = kohinoor",
       "area = centre",
       "day = wednesday",
@@ -12711,7 +12711,7 @@
     ],
     "belief_states": [
       "food = indian",
-      "pricerange = cheap",
+      "price = cheap",
       "name = kohinoor",
       "area = centre",
       "day = wednesday",
@@ -12760,7 +12760,7 @@
     "belief_states": [
       "area = east",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "type = guesthouse"
     ]
   },
@@ -12781,7 +12781,7 @@
       "name = none",
       "area = east",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "type = guesthouse"
     ]
   },
@@ -12803,7 +12803,7 @@
     "belief_states": [
       "area = east",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "type = guesthouse"
     ]
   },
@@ -12827,7 +12827,7 @@
     "belief_states": [
       "area = east",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "type = guesthouse"
     ]
   },
@@ -12852,7 +12852,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 07:15",
+      "leave = 07:15",
       "destination = meghna",
       "departure = yippee noodle bar"
     ]
@@ -12869,7 +12869,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 07:15",
+      "leave = 07:15",
       "destination = meghna",
       "departure = yippee noodle bar"
     ]
@@ -12996,7 +12996,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 3",
       "type = guesthouse"
     ]
@@ -13013,7 +13013,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 3",
       "type = guesthouse"
     ]
@@ -13032,7 +13032,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = moderate",
+      "price = moderate",
       "stars = 3",
       "type = guesthouse"
     ]
@@ -13160,7 +13160,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = saturday",
-      "arriveby = 20:54"
+      "arrive = 20:54"
     ]
   },
   {
@@ -13175,7 +13175,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = saturday",
-      "arriveby = 11:30",
+      "arrive = 11:30",
       "departure = birmingham new street"
     ]
   },
@@ -13188,7 +13188,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = cheap"
+      "price = cheap"
     ]
   },
   {
@@ -13202,7 +13202,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = cheap"
+      "price = cheap"
     ]
   },
   {
@@ -13218,7 +13218,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = cheap"
+      "price = cheap"
     ]
   },
   {
@@ -13236,7 +13236,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = cheap"
+      "price = cheap"
     ]
   },
   {
@@ -13280,7 +13280,7 @@
     "belief_states": [
       "destination = leicester",
       "day = saturday",
-      "arriveby = 13:45",
+      "arrive = 13:45",
       "departure = cambridge"
     ]
   },
@@ -13300,7 +13300,7 @@
     "belief_states": [
       "destination = leicester",
       "day = saturday",
-      "arriveby = 13:06",
+      "arrive = 13:06",
       "departure = cambridge"
     ]
   },
@@ -13322,7 +13322,7 @@
     "belief_states": [
       "destination = leicester",
       "day = saturday",
-      "arriveby = 13:06",
+      "arrive = 13:06",
       "departure = cambridge"
     ]
   },
@@ -13346,7 +13346,7 @@
     "belief_states": [
       "destination = leicester",
       "day = saturday",
-      "arriveby = 13:06",
+      "arrive = 13:06",
       "departure = cambridge"
     ]
   },
@@ -13359,7 +13359,7 @@
     ],
     "belief_states": [
       "food = african",
-      "pricerange = expensive"
+      "price = expensive"
     ]
   },
   {
@@ -13373,7 +13373,7 @@
     ],
     "belief_states": [
       "food = african",
-      "pricerange = expensive",
+      "price = expensive",
       "name = bedouin",
       "area = centre"
     ]
@@ -13391,7 +13391,7 @@
     ],
     "belief_states": [
       "food = african",
-      "pricerange = expensive",
+      "price = expensive",
       "name = bedouin",
       "area = centre"
     ]
@@ -13530,7 +13530,7 @@
     ],
     "belief_states": [
       "food = modern european",
-      "pricerange = moderate"
+      "price = moderate"
     ]
   },
   {
@@ -13544,7 +13544,7 @@
     ],
     "belief_states": [
       "food = modern european",
-      "pricerange = moderate",
+      "price = moderate",
       "area = centre"
     ]
   },
@@ -13561,7 +13561,7 @@
     ],
     "belief_states": [
       "food = modern european",
-      "pricerange = moderate",
+      "price = moderate",
       "name = de luca cucina and bar",
       "area = centre",
       "day = saturday",
@@ -13584,7 +13584,7 @@
     ],
     "belief_states": [
       "food = modern european",
-      "pricerange = moderate",
+      "price = moderate",
       "name = de luca cucina and bar",
       "area = centre",
       "day = saturday",
@@ -13630,7 +13630,7 @@
     ],
     "belief_states": [
       "food = british",
-      "pricerange = dont care",
+      "price = dont care",
       "area = centre"
     ]
   },
@@ -13649,7 +13649,7 @@
     ],
     "belief_states": [
       "food = british",
-      "pricerange = dont care",
+      "price = dont care",
       "name = restaurant one seven",
       "area = centre",
       "day = friday",
@@ -13674,7 +13674,7 @@
     ],
     "belief_states": [
       "food = british",
-      "pricerange = dont care",
+      "price = dont care",
       "name = restaurant one seven",
       "area = centre",
       "day = friday",
@@ -13701,7 +13701,7 @@
     ],
     "belief_states": [
       "food = british",
-      "pricerange = dont care",
+      "price = dont care",
       "area = centre",
       "day = friday",
       "people = 6",
@@ -13732,7 +13732,7 @@
       "name = el shaddia guesthouse",
       "area = centre",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = 0",
       "internet = yes",
       "type = guesthouse",
@@ -13756,7 +13756,7 @@
       "name = el shaddia guesthouse",
       "area = centre",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = 0",
       "internet = yes",
       "type = guesthouse",
@@ -13782,7 +13782,7 @@
       "name = el shaddia guesthouse",
       "area = centre",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = 0",
       "internet = yes",
       "type = guesthouse",
@@ -13800,7 +13800,7 @@
     ],
     "belief_states": [
       "area = east",
-      "pricerange = cheap"
+      "price = cheap"
     ]
   },
   {
@@ -13815,7 +13815,7 @@
     "belief_states": [
       "area = east",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "type = guesthouse"
     ]
   },
@@ -13834,7 +13834,7 @@
       "name = allenbell",
       "area = east",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "type = guesthouse",
       "day = thursday",
       "people = 1",
@@ -13858,7 +13858,7 @@
       "name = allenbell",
       "area = east",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "type = guesthouse",
       "day = friday",
       "people = 1",
@@ -13884,7 +13884,7 @@
       "name = allenbell",
       "area = east",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "type = guesthouse",
       "day = friday",
       "people = 1",
@@ -13900,7 +13900,7 @@
     ],
     "belief_states": [
       "day = wednesday",
-      "arriveby = 12:30"
+      "arrive = 12:30"
     ]
   },
   {
@@ -13915,7 +13915,7 @@
     "belief_states": [
       "destination = london liverpool street",
       "day = wednesday",
-      "arriveby = 12:30",
+      "arrive = 12:30",
       "departure = cambridge"
     ]
   },
@@ -13933,7 +13933,7 @@
     "belief_states": [
       "destination = london liverpool street",
       "day = wednesday",
-      "arriveby = 12:30",
+      "arrive = 12:30",
       "departure = cambridge",
       "people = 7"
     ]
@@ -13954,7 +13954,7 @@
     "belief_states": [
       "destination = london liverpool street",
       "day = wednesday",
-      "arriveby = 12:30",
+      "arrive = 12:30",
       "departure = cambridge",
       "people = 7"
     ]
@@ -13980,7 +13980,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes"
     ]
   },
@@ -13998,7 +13998,7 @@
     "belief_states": [
       "area = dont care",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "type = hotel"
     ]
@@ -14020,7 +14020,7 @@
       "name = cambridge belfry",
       "area = west",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "type = hotel",
       "day = sunday",
@@ -14047,7 +14047,7 @@
       "name = cambridge belfry",
       "area = west",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "type = hotel",
       "day = sunday",
@@ -14075,7 +14075,7 @@
     "belief_states": [
       "area = west",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "type = hotel",
       "day = sunday",
@@ -14105,7 +14105,7 @@
     "belief_states": [
       "area = dont care",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "type = hotel",
       "day = sunday",
@@ -14136,7 +14136,7 @@
     "belief_states": [
       "area = dont care",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "type = hotel",
       "day = sunday",
@@ -14170,7 +14170,7 @@
     "belief_states": [
       "area = dont care",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "type = hotel",
       "day = sunday",
@@ -14206,7 +14206,7 @@
     "belief_states": [
       "area = dont care",
       "parking = yes",
-      "pricerange = cheap",
+      "price = cheap",
       "internet = yes",
       "type = hotel",
       "day = sunday",
@@ -14246,9 +14246,9 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = dont care",
+      "leave = dont care",
       "departure = riverside brasserie",
-      "arriveby = 18:15"
+      "arrive = 18:15"
     ]
   },
   {
@@ -14265,10 +14265,10 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = dont care",
+      "leave = dont care",
       "destination = shanghai family restaurant",
       "departure = riverside brasserie",
-      "arriveby = 18:15"
+      "arrive = 18:15"
     ]
   },
   {
@@ -14287,10 +14287,10 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = dont care",
+      "leave = dont care",
       "destination = shanghai family restaurant",
       "departure = riverside brasserie",
-      "arriveby = 18:15"
+      "arrive = 18:15"
     ]
   },
   {
@@ -14301,7 +14301,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 12:15",
+      "leave = 12:15",
       "departure = golden house"
     ]
   },
@@ -14315,7 +14315,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 12:15",
+      "leave = 12:15",
       "destination = soul tree nightclub",
       "departure = golden house"
     ]
@@ -14332,7 +14332,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 12:15",
+      "leave = 12:15",
       "destination = soul tree nightclub",
       "departure = golden house"
     ]
@@ -14355,7 +14355,7 @@
     ],
     "belief_states": [
       "destination = restaurant two two",
-      "arriveby = 05:15"
+      "arrive = 05:15"
     ]
   },
   {
@@ -14372,7 +14372,7 @@
     "belief_states": [
       "destination = restaurant two two",
       "departure = williams art and antiques",
-      "arriveby = 05:15"
+      "arrive = 05:15"
     ]
   },
   {
@@ -14391,7 +14391,7 @@
     "belief_states": [
       "destination = restaurant two two",
       "departure = williams art and antiques",
-      "arriveby = 05:15"
+      "arrive = 05:15"
     ]
   },
   {
@@ -14412,7 +14412,7 @@
     "belief_states": [
       "destination = restaurant two two",
       "departure = williams art and antiques",
-      "arriveby = 05:15"
+      "arrive = 05:15"
     ]
   },
   {
@@ -14439,7 +14439,7 @@
     "belief_states": [
       "destination = saint catharines college",
       "departure = a and b guest house",
-      "arriveby = 06:00"
+      "arrive = 06:00"
     ]
   },
   {
@@ -14456,7 +14456,7 @@
     "belief_states": [
       "destination = saint catharines college",
       "departure = a and b guest house",
-      "arriveby = 06:00"
+      "arrive = 06:00"
     ]
   },
   {
@@ -14467,7 +14467,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "pricerange = cheap",
+      "price = cheap",
       "area = centre"
     ]
   },
@@ -14482,7 +14482,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = cheap",
+      "price = cheap",
       "area = centre"
     ]
   },
@@ -14499,7 +14499,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = cheap",
+      "price = cheap",
       "area = centre"
     ]
   },
@@ -14518,7 +14518,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = cheap",
+      "price = cheap",
       "name = the golden house",
       "area = centre"
     ]
@@ -14540,7 +14540,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = cheap",
+      "price = cheap",
       "name = the golden house",
       "area = centre"
     ]
@@ -14686,7 +14686,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 10:45",
+      "leave = 10:45",
       "departure = ashley hotel"
     ]
   },
@@ -14700,7 +14700,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 10:45",
+      "leave = 10:45",
       "destination = restaurant two two",
       "departure = ashley hotel"
     ]
@@ -14717,7 +14717,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 10:45",
+      "leave = 10:45",
       "destination = restaurant two two",
       "departure = ashley hotel"
     ]
@@ -14736,7 +14736,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 10:45",
+      "leave = 10:45",
       "destination = restaurant two two",
       "departure = ashley hotel"
     ]
@@ -14749,7 +14749,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 16:15",
+      "leave = 16:15",
       "destination = avalon"
     ]
   },
@@ -14763,7 +14763,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 16:15",
+      "leave = 16:15",
       "destination = avalon",
       "departure = parkside pools"
     ]
@@ -14780,7 +14780,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 16:15",
+      "leave = 16:15",
       "destination = avalon",
       "departure = parkside pools"
     ]
@@ -14832,7 +14832,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = none",
+      "leave = none",
       "destination = christ college",
       "departure = city stop restaurant"
     ]
@@ -14847,7 +14847,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 14:15",
+      "leave = 14:15",
       "destination = christ college",
       "departure = city stop restaurant"
     ]
@@ -14864,7 +14864,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 14:15",
+      "leave = 14:15",
       "destination = christ college",
       "departure = city stop restaurant"
     ]
@@ -14883,7 +14883,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 14:15",
+      "leave = 14:15",
       "destination = christ college",
       "departure = city stop restaurant"
     ]
@@ -14938,7 +14938,7 @@
     ],
     "belief_states": [
       "food = indian",
-      "pricerange = expensive"
+      "price = expensive"
     ]
   },
   {
@@ -14952,7 +14952,7 @@
     ],
     "belief_states": [
       "food = indian",
-      "pricerange = expensive",
+      "price = expensive",
       "name = curry garden"
     ]
   },
@@ -14969,7 +14969,7 @@
     ],
     "belief_states": [
       "food = indian",
-      "pricerange = expensive",
+      "price = expensive",
       "name = curry garden"
     ]
   },
@@ -14988,7 +14988,7 @@
     ],
     "belief_states": [
       "food = indian",
-      "pricerange = expensive",
+      "price = expensive",
       "name = curry garden"
     ]
   },
@@ -15046,7 +15046,7 @@
     ],
     "belief_states": [
       "food = asian oriental",
-      "pricerange = cheap"
+      "price = cheap"
     ]
   },
   {
@@ -15060,7 +15060,7 @@
     ],
     "belief_states": [
       "food = asian oriental",
-      "pricerange = cheap"
+      "price = cheap"
     ]
   },
   {
@@ -15076,7 +15076,7 @@
     ],
     "belief_states": [
       "food = asian oriental",
-      "pricerange = cheap"
+      "price = cheap"
     ]
   },
   {
@@ -15209,7 +15209,7 @@
     ],
     "belief_states": [
       "food = mediterranean",
-      "pricerange = expensive",
+      "price = expensive",
       "area = centre"
     ]
   },
@@ -15230,7 +15230,7 @@
     ],
     "belief_states": [
       "food = mediterranean",
-      "pricerange = expensive",
+      "price = expensive",
       "name = none",
       "area = centre"
     ]
@@ -15254,7 +15254,7 @@
     ],
     "belief_states": [
       "food = mediterranean",
-      "pricerange = expensive",
+      "price = expensive",
       "name = la mimosa",
       "area = centre",
       "day = saturday",
@@ -15282,7 +15282,7 @@
     ],
     "belief_states": [
       "food = mediterranean",
-      "pricerange = expensive",
+      "price = expensive",
       "name = la mimosa",
       "area = centre",
       "day = saturday",
@@ -15312,7 +15312,7 @@
     ],
     "belief_states": [
       "food = mediterranean",
-      "pricerange = expensive",
+      "price = expensive",
       "name = la mimosa",
       "area = centre",
       "day = saturday",
@@ -15341,10 +15341,10 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = dont care",
+      "leave = dont care",
       "destination = de luca cucina and bar",
       "departure = avalon",
-      "arriveby = 07:30"
+      "arrive = 07:30"
     ]
   },
   {
@@ -15359,10 +15359,10 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = dont care",
+      "leave = dont care",
       "destination = de luca cucina and bar",
       "departure = avalon",
-      "arriveby = 07:30"
+      "arrive = 07:30"
     ]
   },
   {
@@ -15373,7 +15373,7 @@
       "train"
     ],
     "belief_states": [
-      "arriveby = 09:30",
+      "arrive = 09:30",
       "departure = london liverpool street"
     ]
   },
@@ -15388,7 +15388,7 @@
     ],
     "belief_states": [
       "day = thursday",
-      "arriveby = 09:30",
+      "arrive = 09:30",
       "departure = london liverpool street",
       "people = 2"
     ]
@@ -15407,7 +15407,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = thursday",
-      "arriveby = 09:30",
+      "arrive = 09:30",
       "departure = london liverpool street",
       "people = 2"
     ]
@@ -15428,7 +15428,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = thursday",
-      "arriveby = 09:30",
+      "arrive = 09:30",
       "departure = london liverpool street",
       "people = 2"
     ]
@@ -15451,7 +15451,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = thursday",
-      "arriveby = 09:30",
+      "arrive = 09:30",
       "departure = london liverpool street",
       "people = 2"
     ]
@@ -15476,7 +15476,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = thursday",
-      "arriveby = 09:30",
+      "arrive = 09:30",
       "departure = london liverpool street",
       "people = 2"
     ]
@@ -15518,7 +15518,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 15:00",
+      "leave = 15:00",
       "destination = birmingham new street",
       "day = sunday",
       "departure = cambridge"
@@ -15538,7 +15538,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 15:00",
+      "leave = 15:00",
       "destination = birmingham new street",
       "day = sunday",
       "departure = cambridge"
@@ -15560,7 +15560,7 @@
       "train"
     ],
     "belief_states": [
-      "leaveat = 15:00",
+      "leave = 15:00",
       "destination = birmingham new street",
       "day = sunday",
       "departure = cambridge"
@@ -15589,7 +15589,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = moderate",
+      "price = moderate",
       "area = centre"
     ]
   },
@@ -15606,7 +15606,7 @@
     ],
     "belief_states": [
       "food = chinese",
-      "pricerange = moderate",
+      "price = moderate",
       "area = centre"
     ]
   },
@@ -15618,7 +15618,7 @@
       "hotel"
     ],
     "belief_states": [
-      "pricerange = cheap"
+      "price = cheap"
     ]
   },
   {
@@ -15632,7 +15632,7 @@
     ],
     "belief_states": [
       "area = centre",
-      "pricerange = cheap"
+      "price = cheap"
     ]
   },
   {
@@ -15648,7 +15648,7 @@
     ],
     "belief_states": [
       "area = centre",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = dont care"
     ]
   },
@@ -15667,7 +15667,7 @@
     ],
     "belief_states": [
       "area = centre",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = dont care"
     ]
   },
@@ -15688,7 +15688,7 @@
     ],
     "belief_states": [
       "area = centre",
-      "pricerange = cheap",
+      "price = cheap",
       "stars = dont care"
     ]
   },
@@ -15700,7 +15700,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 04:30",
+      "leave = 04:30",
       "departure = pizza hut city centre"
     ]
   },
@@ -15714,7 +15714,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 04:30",
+      "leave = 04:30",
       "destination = gonville hotel",
       "departure = pizza hut city centre"
     ]
@@ -15731,7 +15731,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 04:30",
+      "leave = 04:30",
       "destination = gonville hotel",
       "departure = pizza hut city centre"
     ]
@@ -15759,7 +15759,7 @@
     "belief_states": [
       "destination = broxbourne train station",
       "departure = the gandhi",
-      "arriveby = 02:00"
+      "arrive = 02:00"
     ]
   },
   {
@@ -15776,7 +15776,7 @@
     "belief_states": [
       "destination = broxbourne train station",
       "departure = the gandhi",
-      "arriveby = 02:00"
+      "arrive = 02:00"
     ]
   },
   {
@@ -15795,7 +15795,7 @@
     "belief_states": [
       "destination = broxbourne train station",
       "departure = the gandhi",
-      "arriveby = 02:00"
+      "arrive = 02:00"
     ]
   },
   {
@@ -15821,7 +15821,7 @@
     ],
     "belief_states": [
       "parking = yes",
-      "pricerange = expensive",
+      "price = expensive",
       "internet = yes",
       "type = guesthouse"
     ]
@@ -15839,7 +15839,7 @@
     ],
     "belief_states": [
       "parking = yes",
-      "pricerange = moderate",
+      "price = moderate",
       "internet = yes",
       "type = guesthouse"
     ]
@@ -15859,7 +15859,7 @@
     ],
     "belief_states": [
       "parking = yes",
-      "pricerange = moderate",
+      "price = moderate",
       "internet = yes",
       "type = guesthouse"
     ]
@@ -15881,7 +15881,7 @@
     ],
     "belief_states": [
       "parking = yes",
-      "pricerange = moderate",
+      "price = moderate",
       "internet = yes",
       "type = guesthouse"
     ]
@@ -15907,7 +15907,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 03:00",
+      "leave = 03:00",
       "destination = scott polar museum"
     ]
   },
@@ -15923,7 +15923,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 03:00",
+      "leave = 03:00",
       "destination = scott polar museum",
       "departure = london kings cross train station"
     ]
@@ -15942,7 +15942,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 03:00",
+      "leave = 03:00",
       "destination = scott polar museum",
       "departure = london kings cross train station"
     ]
@@ -15963,7 +15963,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 03:00",
+      "leave = 03:00",
       "destination = scott polar museum",
       "departure = london kings cross train station"
     ]
@@ -15976,7 +15976,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 11:00",
+      "leave = 11:00",
       "destination = arbury lodge guesthouse"
     ]
   },
@@ -15990,7 +15990,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 11:00",
+      "leave = 11:00",
       "destination = arbury lodge guesthouse",
       "departure = the gardenia"
     ]
@@ -16007,7 +16007,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 11:00",
+      "leave = 11:00",
       "destination = arbury lodge guesthouse",
       "departure = the gardenia"
     ]
@@ -16026,7 +16026,7 @@
       "taxi"
     ],
     "belief_states": [
-      "leaveat = 11:00",
+      "leave = 11:00",
       "destination = arbury lodge guesthouse",
       "departure = the gardenia"
     ]
