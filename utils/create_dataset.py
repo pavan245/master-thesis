@@ -1,12 +1,13 @@
+import collections
 import json
 import os
 from pathlib import Path
+from stanfordcorenlp import StanfordCoreNLP
+from corenlp import get_value_candidates_from_history
+from collections import Counter
 
 BELIEF_PREFIX = 'belief :'
-
-ALL_SLOTS = ['area', 'arriveby', 'day', 'departure', 'destination',
-             'food', 'internet', 'leaveat', 'name', 'parking',
-             'people', 'pricerange', 'stars', 'time', 'type']
+CORENLP_PATH = "../utils/stanford-corenlp"
 
 MODIFIED_SLOTS = {
     'area': 'area',
@@ -27,6 +28,8 @@ MODIFIED_SLOTS = {
     'type': 'type'
 }
 
+max_len = 0
+
 
 def convert_slot_for_prompting(slot_value_item):
     # check if the 'slot = value' item is valid
@@ -37,6 +40,10 @@ def convert_slot_for_prompting(slot_value_item):
     # split by '=' sign and strip() the whitespaces to get slots
     slot = slot_value_item.split('=')[0].strip()
     value = slot_value_item.split('=')[1].strip()
+
+    # skip invalid slot values
+    if value.lower() == 'none':
+        return ''
 
     # modify the slot for prompting
     modified_slot = MODIFIED_SLOTS[slot]
@@ -57,6 +64,12 @@ def create_belief_states_data_for_prompt_learning(data_tuple):
     if len(data) <= 0:
         return
 
+    nlp = None
+    # start the CoreNLP server for Value Extraction
+    # Only required for test/valid dataset
+    if data_tuple[1] in ['test', 'valid']:
+        nlp = StanfordCoreNLP(CORENLP_PATH, memory='8g')
+
     # data to be saved for prompt learning
     belief_states_dataset = []
 
@@ -66,6 +79,10 @@ def create_belief_states_data_for_prompt_learning(data_tuple):
         # add the history & domains of dialog to the data item
         belief_states_data_item['history'] = item['history']
         belief_states_data_item['domains'] = item['domains']
+
+        # extract value candidates using stanford CoreNLP & add to test/valid dataset
+        if data_tuple[1] in ['test', 'valid']:
+            belief_states_data_item['values'] = get_value_candidates_from_history(nlp, item['history'])
 
         # extract belief states
         belief_states = item['belief']
@@ -113,6 +130,8 @@ def create_belief_states_data_for_prompt_learning(data_tuple):
         # add to the dataset (to be saved!)
         belief_states_dataset.append(belief_states_data_item)
 
+    if data_tuple[1] in ['test', 'valid'] and nlp is not None:
+        nlp.close()
     # save the dataset file
     save_file_path = '../data/prompt-learning/' + data_tuple[2] + '/'
     save_file_name = data_tuple[1] + '.soloist.json'

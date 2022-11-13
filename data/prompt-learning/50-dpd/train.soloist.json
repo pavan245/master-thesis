@@ -1087,10 +1087,7 @@
       "hotel"
     ],
     "belief_states": [
-      "name = none",
-      "area = none",
       "parking = yes",
-      "price = none",
       "type = guesthouse"
     ]
   },
@@ -1105,9 +1102,7 @@
     ],
     "belief_states": [
       "name = acorn guest house",
-      "area = none",
       "parking = yes",
-      "price = none",
       "type = guesthouse"
     ]
   },
@@ -1124,9 +1119,7 @@
     ],
     "belief_states": [
       "name = acorn guest house",
-      "area = none",
       "parking = yes",
-      "price = none",
       "type = guesthouse"
     ]
   },
@@ -1145,9 +1138,7 @@
     ],
     "belief_states": [
       "name = acorn guest house",
-      "area = none",
       "parking = yes",
-      "price = none",
       "type = guesthouse",
       "day = friday",
       "people = 5",
@@ -1171,9 +1162,7 @@
     ],
     "belief_states": [
       "name = acorn guest house",
-      "area = none",
       "parking = yes",
-      "price = none",
       "type = guesthouse",
       "day = friday",
       "people = 5",
@@ -1466,8 +1455,7 @@
     ],
     "belief_states": [
       "destination = cambridge",
-      "arrive = 20:30",
-      "people = none"
+      "arrive = 20:30"
     ]
   },
   {
@@ -1482,8 +1470,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = tuesday",
-      "arrive = 20:30",
-      "people = none"
+      "arrive = 20:30"
     ]
   },
   {
@@ -1501,8 +1488,7 @@
       "destination = cambridge",
       "day = tuesday",
       "arrive = 20:30",
-      "departure = leicester",
-      "people = none"
+      "departure = leicester"
     ]
   },
   {
@@ -1523,8 +1509,7 @@
       "destination = cambridge",
       "day = tuesday",
       "arrive = 20:30",
-      "departure = leicester",
-      "people = none"
+      "departure = leicester"
     ]
   },
   {
@@ -3523,7 +3508,6 @@
       "train"
     ],
     "belief_states": [
-      "leave = none",
       "day = wednesday",
       "arrive = 16:00"
     ]
@@ -5809,7 +5793,6 @@
       "train"
     ],
     "belief_states": [
-      "leave = none",
       "destination = birmingham new street",
       "day = thursday",
       "arrive = 17:15",
@@ -7807,8 +7790,7 @@
       "destination = cambridge",
       "day = saturday",
       "arrive = 21:00",
-      "departure = huntingdon",
-      "people = none"
+      "departure = huntingdon"
     ]
   },
   {
@@ -7828,8 +7810,7 @@
       "destination = cambridge",
       "day = saturday",
       "arrive = 21:00",
-      "departure = huntingdon",
-      "people = none"
+      "departure = huntingdon"
     ]
   },
   {
@@ -7851,8 +7832,7 @@
       "destination = cambridge",
       "day = saturday",
       "arrive = 21:00",
-      "departure = huntingdon",
-      "people = none"
+      "departure = huntingdon"
     ]
   },
   {
@@ -8128,7 +8108,6 @@
       "hotel"
     ],
     "belief_states": [
-      "name = none",
       "area = west",
       "type = guesthouse"
     ]
@@ -8229,12 +8208,7 @@
       "hotel"
     ],
     "belief_states": [
-      "parking = none",
-      "price = cheap",
-      "type = none",
-      "day = none",
-      "people = none",
-      "stay = none"
+      "price = cheap"
     ]
   },
   {
@@ -8260,11 +8234,7 @@
       "name = worth house",
       "parking = yes",
       "price = cheap",
-      "stars = dont care",
-      "type = none",
-      "day = none",
-      "people = none",
-      "stay = none"
+      "stars = dont care"
     ]
   },
   {
@@ -8292,8 +8262,7 @@
       "name = worth house",
       "parking = yes",
       "price = cheap",
-      "stars = dont care",
-      "type = none"
+      "stars = dont care"
     ]
   },
   {
@@ -8323,8 +8292,7 @@
       "name = worth house",
       "parking = yes",
       "price = cheap",
-      "stars = dont care",
-      "type = none"
+      "stars = dont care"
     ]
   },
   {
@@ -8488,9 +8456,7 @@
       "attraction"
     ],
     "belief_states": [
-      "type = none",
-      "name = kambar",
-      "area = none"
+      "name = kambar"
     ]
   },
   {
@@ -8503,9 +8469,7 @@
       "attraction"
     ],
     "belief_states": [
-      "type = none",
-      "name = kambar",
-      "area = none"
+      "name = kambar"
     ]
   },
   {
@@ -8520,9 +8484,7 @@
       "attraction"
     ],
     "belief_states": [
-      "type = none",
-      "name = kambar",
-      "area = none"
+      "name = kambar"
     ]
   },
   {
@@ -10883,7 +10845,6 @@
     ],
     "belief_states": [
       "leave = 14:00",
-      "destination = none",
       "departure = la margherita"
     ]
   },
@@ -10898,9 +10859,7 @@
     ],
     "belief_states": [
       "leave = 14:00",
-      "destination = none",
-      "departure = la margherita",
-      "arrive = none"
+      "departure = la margherita"
     ]
   },
   {
@@ -10916,9 +10875,7 @@
     ],
     "belief_states": [
       "leave = 14:00",
-      "destination = none",
-      "departure = la margherita",
-      "arrive = none"
+      "departure = la margherita"
     ]
   },
   {
@@ -10937,8 +10894,7 @@
     "belief_states": [
       "leave = 14:00",
       "destination = la margherita",
-      "departure = avalon",
-      "arrive = none"
+      "departure = avalon"
     ]
   },
   {
@@ -12636,7 +12592,6 @@
       "train"
     ],
     "belief_states": [
-      "leave = none",
       "arrive = 18:00",
       "departure = cambridge"
     ]
@@ -13141,7 +13096,6 @@
     "belief_states": [
       "food = indian",
       "price = cheap",
-      "name = none",
       "area = centre",
       "day = friday",
       "people = 8",
@@ -13192,7 +13146,6 @@
     "belief_states": [
       "food = indian",
       "price = cheap",
-      "name = none",
       "area = centre",
       "day = friday",
       "people = 8",
@@ -13221,7 +13174,6 @@
     "belief_states": [
       "food = indian",
       "price = cheap",
-      "name = none",
       "area = centre",
       "day = friday",
       "people = 8",
@@ -13328,7 +13280,6 @@
       "train"
     ],
     "belief_states": [
-      "destination = none",
       "day = monday",
       "departure = ely"
     ]
@@ -15244,8 +15195,7 @@
     ],
     "belief_states": [
       "food = portugese",
-      "price = cheap",
-      "area = none"
+      "price = cheap"
     ]
   },
   {
@@ -18122,15 +18072,7 @@
     "domains": [
       "hotel"
     ],
-    "belief_states": [
-      "parking = none",
-      "price = none",
-      "stars = none",
-      "internet = none",
-      "day = none",
-      "people = none",
-      "stay = none"
-    ]
+    "belief_states": []
   },
   {
     "history": [
@@ -18147,15 +18089,7 @@
     "domains": [
       "hotel"
     ],
-    "belief_states": [
-      "parking = none",
-      "price = none",
-      "stars = none",
-      "internet = none",
-      "day = none",
-      "people = none",
-      "stay = none"
-    ]
+    "belief_states": []
   },
   {
     "history": [

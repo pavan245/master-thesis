@@ -2812,8 +2812,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = saturday",
-      "departure = london kings cross",
-      "people = none"
+      "departure = london kings cross"
     ]
   },
   {
@@ -2831,8 +2830,7 @@
       "destination = cambridge",
       "day = saturday",
       "arrive = 14:00",
-      "departure = london kings cross",
-      "people = none"
+      "departure = london kings cross"
     ]
   },
   {
@@ -4167,8 +4165,7 @@
     ],
     "belief_states": [
       "destination = cambridge",
-      "arrive = 20:30",
-      "people = none"
+      "arrive = 20:30"
     ]
   },
   {
@@ -4183,8 +4180,7 @@
     "belief_states": [
       "destination = cambridge",
       "day = tuesday",
-      "arrive = 20:30",
-      "people = none"
+      "arrive = 20:30"
     ]
   },
   {
@@ -4202,8 +4198,7 @@
       "destination = cambridge",
       "day = tuesday",
       "arrive = 20:30",
-      "departure = leicester",
-      "people = none"
+      "departure = leicester"
     ]
   },
   {
@@ -4224,8 +4219,7 @@
       "destination = cambridge",
       "day = tuesday",
       "arrive = 20:30",
-      "departure = leicester",
-      "people = none"
+      "departure = leicester"
     ]
   },
   {
@@ -4586,9 +4580,7 @@
     "belief_states": [
       "leave = 17:15",
       "destination = london liverpool street",
-      "day = friday",
-      "arrive = none",
-      "departure = none"
+      "day = friday"
     ]
   },
   {
@@ -4606,7 +4598,6 @@
       "leave = 17:15",
       "destination = london liverpool street",
       "day = friday",
-      "departure = none",
       "people = 8"
     ]
   },
@@ -4627,7 +4618,6 @@
       "leave = 17:15",
       "destination = london liverpool street",
       "day = friday",
-      "departure = none",
       "people = 8"
     ]
   },
@@ -5165,8 +5155,7 @@
       "attraction"
     ],
     "belief_states": [
-      "name = kings college",
-      "area = none"
+      "name = kings college"
     ]
   },
   {
@@ -5181,8 +5170,7 @@
       "attraction"
     ],
     "belief_states": [
-      "name = kings college",
-      "area = none"
+      "name = kings college"
     ]
   },
   {
@@ -5972,7 +5960,6 @@
       "hotel"
     ],
     "belief_states": [
-      "name = none",
       "parking = yes",
       "stars = 0",
       "type = dont care"
@@ -5988,7 +5975,6 @@
       "hotel"
     ],
     "belief_states": [
-      "name = none",
       "area = east",
       "parking = yes",
       "stars = 0",
@@ -8069,7 +8055,6 @@
       "train"
     ],
     "belief_states": [
-      "leave = none",
       "day = wednesday",
       "arrive = 16:00"
     ]
@@ -11236,8 +11221,7 @@
       "destination = stevenage",
       "day = sunday",
       "arrive = 09:00",
-      "departure = cambridge",
-      "people = none"
+      "departure = cambridge"
     ]
   },
   {
@@ -13408,8 +13392,7 @@
     ],
     "belief_states": [
       "leave = 08:45",
-      "destination = london kings cross",
-      "departure = none"
+      "destination = london kings cross"
     ]
   },
   {
@@ -13424,8 +13407,7 @@
     "belief_states": [
       "leave = 08:45",
       "destination = london kings cross",
-      "day = friday",
-      "departure = none"
+      "day = friday"
     ]
   },
   {
@@ -13529,8 +13511,7 @@
     "belief_states": [
       "day = thursday",
       "arrive = 09:15",
-      "departure = cambridge",
-      "people = none"
+      "departure = cambridge"
     ]
   },
   {
@@ -13549,8 +13530,7 @@
     "belief_states": [
       "day = thursday",
       "arrive = 09:15",
-      "departure = cambridge",
-      "people = none"
+      "departure = cambridge"
     ]
   },
   {
@@ -14487,9 +14467,7 @@
     "domains": [
       "taxi"
     ],
-    "belief_states": [
-      "destination = none"
-    ]
+    "belief_states": []
   },
   {
     "history": [
@@ -14504,9 +14482,7 @@
     "domains": [
       "taxi"
     ],
-    "belief_states": [
-      "destination = none"
-    ]
+    "belief_states": []
   },
   {
     "history": [
@@ -16637,7 +16613,6 @@
       "hotel"
     ],
     "belief_states": [
-      "name = none",
       "area = west",
       "parking = yes",
       "price = cheap",
@@ -16665,7 +16640,6 @@
       "hotel"
     ],
     "belief_states": [
-      "name = none",
       "area = west",
       "parking = yes",
       "price = cheap",
@@ -16695,7 +16669,6 @@
       "hotel"
     ],
     "belief_states": [
-      "name = none",
       "area = west",
       "parking = yes",
       "price = cheap",
@@ -17318,9 +17291,7 @@
       "attraction"
     ],
     "belief_states": [
-      "type = none",
-      "name = kambar",
-      "area = none"
+      "name = kambar"
     ]
   },
   {
@@ -17333,9 +17304,7 @@
       "attraction"
     ],
     "belief_states": [
-      "type = none",
-      "name = kambar",
-      "area = none"
+      "name = kambar"
     ]
   },
   {
@@ -17350,9 +17319,7 @@
       "attraction"
     ],
     "belief_states": [
-      "type = none",
-      "name = kambar",
-      "area = none"
+      "name = kambar"
     ]
   },
   {
@@ -18976,8 +18943,7 @@
     ],
     "belief_states": [
       "food = bistro",
-      "price = moderate",
-      "name = none"
+      "price = moderate"
     ]
   },
   {
@@ -18991,8 +18957,7 @@
     ],
     "belief_states": [
       "food = british",
-      "price = moderate",
-      "name = none"
+      "price = moderate"
     ]
   },
   {
@@ -19009,7 +18974,6 @@
     "belief_states": [
       "food = british",
       "price = moderate",
-      "name = none",
       "area = dont care",
       "day = thursday",
       "people = 2",
@@ -21311,7 +21275,6 @@
       "hotel"
     ],
     "belief_states": [
-      "name = none",
       "price = expensive",
       "stars = 4",
       "internet = yes",
@@ -25059,7 +25022,6 @@
       "train"
     ],
     "belief_states": [
-      "leave = none",
       "arrive = 18:00",
       "departure = cambridge"
     ]
@@ -28264,7 +28226,6 @@
       "taxi"
     ],
     "belief_states": [
-      "leave = none",
       "destination = london kings cross train station",
       "departure = museum of classical archaeology"
     ]
@@ -28605,8 +28566,7 @@
       "destination = stevenage",
       "day = saturday",
       "arrive = 12:45",
-      "departure = cambridge",
-      "people = none"
+      "departure = cambridge"
     ]
   },
   {
@@ -28626,8 +28586,7 @@
       "destination = stevenage",
       "day = saturday",
       "arrive = 12:45",
-      "departure = cambridge",
-      "people = none"
+      "departure = cambridge"
     ]
   },
   {
@@ -28649,8 +28608,7 @@
       "destination = stevenage",
       "day = saturday",
       "arrive = 12:45",
-      "departure = cambridge",
-      "people = none"
+      "departure = cambridge"
     ]
   },
   {
@@ -28674,8 +28632,7 @@
       "destination = stevenage",
       "day = saturday",
       "arrive = 12:45",
-      "departure = cambridge",
-      "people = none"
+      "departure = cambridge"
     ]
   },
   {
@@ -29573,7 +29530,6 @@
     "belief_states": [
       "price = cheap",
       "internet = yes",
-      "type = none",
       "day = friday",
       "people = 8",
       "stay = 5"
@@ -29598,7 +29554,6 @@
       "area = east",
       "price = cheap",
       "internet = yes",
-      "type = none",
       "day = friday",
       "people = 8",
       "stay = 5"
@@ -29626,7 +29581,6 @@
       "area = east",
       "price = cheap",
       "internet = yes",
-      "type = none",
       "day = friday",
       "people = 8",
       "stay = 5"
@@ -29656,7 +29610,6 @@
       "area = east",
       "price = cheap",
       "internet = yes",
-      "type = none",
       "day = friday",
       "people = 8",
       "stay = 5"
@@ -29688,7 +29641,6 @@
       "area = east",
       "price = cheap",
       "internet = yes",
-      "type = none",
       "day = friday",
       "people = 8",
       "stay = 5"
@@ -29722,7 +29674,6 @@
       "area = east",
       "price = cheap",
       "internet = yes",
-      "type = none",
       "day = friday",
       "people = 8",
       "stay = 5"
@@ -30615,7 +30566,6 @@
     ],
     "belief_states": [
       "name = limehouse",
-      "price = none",
       "day = thursday",
       "people = 6",
       "stay = 2"
@@ -30636,7 +30586,6 @@
     ],
     "belief_states": [
       "area = north",
-      "price = none",
       "day = thursday",
       "people = 6",
       "stay = 2"
@@ -30659,7 +30608,6 @@
     ],
     "belief_states": [
       "area = north",
-      "price = none",
       "day = thursday",
       "people = 6",
       "stay = 2"
@@ -30684,7 +30632,6 @@
     ],
     "belief_states": [
       "area = north",
-      "price = none",
       "day = thursday",
       "people = 6",
       "stay = 2"
@@ -30711,7 +30658,6 @@
     ],
     "belief_states": [
       "area = north",
-      "price = none",
       "day = thursday",
       "people = 6",
       "stay = 2"
@@ -30844,7 +30790,6 @@
     ],
     "belief_states": [
       "destination = la margherita",
-      "departure = none",
       "arrive = 13:45"
     ]
   },
@@ -30861,7 +30806,6 @@
     ],
     "belief_states": [
       "destination = la margherita",
-      "departure = none",
       "arrive = 13:45"
     ]
   },
@@ -30927,7 +30871,6 @@
       "train"
     ],
     "belief_states": [
-      "leave = none",
       "destination = london kings cross",
       "day = wednesday",
       "arrive = 18:00"
@@ -33227,10 +33170,7 @@
       "area = centre",
       "stars = 0",
       "internet = yes",
-      "type = dont care",
-      "day = none",
-      "people = none",
-      "stay = none"
+      "type = dont care"
     ]
   },
   {
@@ -33251,10 +33191,7 @@
       "area = centre",
       "stars = 0",
       "internet = yes",
-      "type = dont care",
-      "day = none",
-      "people = none",
-      "stay = none"
+      "type = dont care"
     ]
   },
   {
@@ -33276,10 +33213,7 @@
       "area = centre",
       "stars = 0",
       "internet = yes",
-      "type = dont care",
-      "day = none",
-      "people = none",
-      "stay = none"
+      "type = dont care"
     ]
   },
   {
@@ -33859,7 +33793,6 @@
     ],
     "belief_states": [
       "leave = 01:45",
-      "destination = none",
       "departure = rice boat"
     ]
   },
@@ -34501,8 +34434,7 @@
     ],
     "belief_states": [
       "day = saturday",
-      "departure = stansted airport",
-      "people = none"
+      "departure = stansted airport"
     ]
   },
   {
@@ -34518,8 +34450,7 @@
       "leave = 17:00",
       "destination = cambridge",
       "day = saturday",
-      "departure = stansted airport",
-      "people = none"
+      "departure = stansted airport"
     ]
   },
   {
@@ -34537,8 +34468,7 @@
       "leave = 17:00",
       "destination = cambridge",
       "day = saturday",
-      "departure = stansted airport",
-      "people = none"
+      "departure = stansted airport"
     ]
   },
   {
@@ -34558,8 +34488,7 @@
       "leave = 17:00",
       "destination = cambridge",
       "day = saturday",
-      "departure = stansted airport",
-      "people = none"
+      "departure = stansted airport"
     ]
   },
   {
@@ -34581,8 +34510,7 @@
       "leave = 17:00",
       "destination = cambridge",
       "day = saturday",
-      "departure = stansted airport",
-      "people = none"
+      "departure = stansted airport"
     ]
   },
   {
@@ -34606,8 +34534,7 @@
       "leave = 17:00",
       "destination = cambridge",
       "day = saturday",
-      "departure = stansted airport",
-      "people = none"
+      "departure = stansted airport"
     ]
   },
   {
@@ -35529,7 +35456,6 @@
     ],
     "belief_states": [
       "price = expensive",
-      "name = none",
       "area = centre"
     ]
   },
@@ -36077,7 +36003,6 @@
       "taxi"
     ],
     "belief_states": [
-      "leave = none",
       "departure = thanh binh"
     ]
   },
@@ -36091,7 +36016,6 @@
       "taxi"
     ],
     "belief_states": [
-      "leave = none",
       "destination = prezzo",
       "departure = thanh binh"
     ]
@@ -36108,7 +36032,6 @@
       "taxi"
     ],
     "belief_states": [
-      "leave = none",
       "destination = prezzo",
       "departure = thanh binh"
     ]
@@ -39313,8 +39236,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "food = european",
-      "price = none"
+      "food = european"
     ]
   },
   {

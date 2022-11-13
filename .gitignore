@@ -181,4 +181,6 @@ ipython_config.py
 
 # runs folder
 baseline/runs/
+.local
+utils/stanford-corenlp
 
