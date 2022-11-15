@@ -2,7 +2,7 @@
 
 usage="$(basename "$0") [-m <fine-tuned-model-path>]
       Argument -m takes the relative path of fine-tuned model from ${SAVED_MODELS_PROMPT}.
-      Example: -m 250-dpd/experiment-20221030T172424/epoch-08"
+      Example: -m 250-dpd/experiment-20221003T172424/epoch-08"
 
 while getopts :m: flag
 do
@@ -39,7 +39,7 @@ if [ ! -f "${TEST_DATA_FILE}" ]; then
 fi
 
 FINE_TUNED_MODEL_PATH=${SAVED_MODELS_PROMPT}/${model_path}
-if [ ! -d ${FINE_TUNED_MODEL_PATH} ]; then
+if [ ! -d "${FINE_TUNED_MODEL_PATH}" ]; then
   echo "Invalid fine-tuned model path - ${model_path}"
 fi
 
