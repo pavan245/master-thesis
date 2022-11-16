@@ -47,5 +47,15 @@ def get_prompt_for_training(typ, slot_value):
 
 
 def get_value_based_prompt(value):
-    template = Template(PROMPT_TEMPLATES["value-based"]["generate"])
+    template = Template(PROMPT_TEMPLATES[TYPE_VALUE_BASED_PROMPT]["generate"])
     return template.substitute(value=value)
+
+
+def get_ensemble_prompts(value):
+    templates = PROMPT_TEMPLATES[TYPE_PROMPT_ENSEMBLE]['generate']
+    template_list = templates.values()
+    prompt_list = []
+    for template_str in template_list:
+        template = Template(template_str)
+        prompt_list.append(template.substitute(value=value))
+    return prompt_list

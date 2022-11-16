@@ -7,6 +7,7 @@ from transformers import AutoModelForCausalLM, GPT2Tokenizer
 from dataset import PromptDstDataset
 from tqdm.auto import tqdm
 from prompt_utils import get_value_based_prompt
+from prompt_utils import get_ensemble_prompts
 from metrics import PromptDSTEvaluator
 from datetime import datetime
 
@@ -18,9 +19,12 @@ def set_seed(args):
         torch.cuda.manual_seed_all(args.seed)
 
 
-# Use this for generating next word (Validation after each epoch)
-def generate_slot_from_prompt(history, value, tokenizer, model, device):
-    # get prompt for training based on "type"
+# Use this for generating next word (Testing)
+def generate_slot_from_prompt(args, history, value, tokenizer, model, device):
+    # check if prompt ensemble is enabled in arguments
+    if args.with_prompt_ensemble:
+        return generate_slot_with_prompt_ensemble(history, value, tokenizer, model, device)
+    # get prompt for generating slots
     prompt = get_value_based_prompt(value)
 
     # combine history and prompt
@@ -32,9 +36,44 @@ def generate_slot_from_prompt(history, value, tokenizer, model, device):
     # generate 1 token
     outputs = model.generate(**encoded_prompt, max_new_tokens=1)
 
-    gen_sequences = outputs[:, encoded_prompt['input_ids'].shape[-1]:]
-    generated_word = tokenizer.decode(gen_sequences.item(), skip_special_tokens=True)
+    gen_token_id = outputs[:, encoded_prompt['input_ids'].shape[-1]:]
+    generated_word = tokenizer.decode(gen_token_id.item(), skip_special_tokens=True)
 
+    return generated_word.strip().lower()
+
+
+def generate_slot_with_prompt_ensemble(history, value, tokenizer, model, device):
+    # get prompts for ensemble generation
+    prompts = get_ensemble_prompts(value)
+
+    gen_probs, gen_words = [], []
+
+    for prompt in prompts:
+        # combine history and prompt
+        prompt = history + prompt
+
+        # encode the history & prompt
+        encoded_prompt = tokenizer(prompt, return_tensors="pt")
+        encoded_prompt.to(device)
+
+        # generate 1 token
+        outputs = model.generate(**encoded_prompt,
+                                 return_dict_in_generate=True,
+                                 output_scores=True,
+                                 max_new_tokens=1)
+
+        gen_token_id = outputs.sequences[:, encoded_prompt['input_ids'].shape[-1]:]
+        gen_word = tokenizer.decode(gen_token_id.item(), skip_special_tokens=True).strip()
+
+        probs = torch.nn.functional.softmax(outputs.scores[0], dim=-1)
+        gen_prob = torch.gather(probs, 1, gen_token_id).squeeze(-1)
+
+        # add the generated word and probs to list
+        gen_probs.append(gen_prob.item())
+        gen_words.append(gen_word)
+
+    # return word with the highest probability
+    generated_word = gen_words[gen_probs.index(max(gen_probs))]
     return generated_word.strip().lower()
 
 
@@ -51,6 +90,8 @@ def main():
 
     # Optional
     parser.add_argument('--seed', type=int, default=42, help="random seed for initialization")
+    parser.add_argument("--with_prompt_ensemble", action="store_true",
+                        help="Flag for enabling/disabling prompt ensembling while generating")
 
     # parse the arguments
     args = parser.parse_args()
@@ -78,6 +119,9 @@ def main():
     # set eval mode
     model.eval()
 
+    tqdm.write(str('Generating Slots...'))
+    tqdm.write(str('Args: [with_prompt_ensemble = '+str(args.with_prompt_ensemble)+']'))
+
     # outputs array -> to be saved to output_dir
     outputs = []
 
@@ -96,9 +140,9 @@ def main():
 
         # iterate through (slot, value) pairs and generate each slot using value
         for value in item['values']:
-
             # generate slot using value-based prompt
-            generated_slot = generate_slot_from_prompt(history=history,
+            generated_slot = generate_slot_from_prompt(args=args,
+                                                       history=history,
                                                        value=value,
                                                        tokenizer=tokenizer,
                                                        model=model,

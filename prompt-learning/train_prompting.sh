@@ -56,4 +56,5 @@ python prompt_train.py \
 --num_epochs 10 \
 --learning_rate 5e-5 \
 --with_inverse_prompt \
---inverse_prompt_weight 0.1
+--inverse_prompt_weight 0.1 \
+--with_prompt_ensemble
