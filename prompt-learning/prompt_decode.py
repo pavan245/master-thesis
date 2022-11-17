@@ -24,7 +24,8 @@ def generate_slot_from_prompt(args, history, value, tokenizer, model, device):
     # check if prompt ensemble is enabled in arguments
     if args.with_prompt_ensemble:
         return generate_slot_with_prompt_ensemble(history, value, tokenizer, model, device)
-    # get prompt for generating slots
+
+    # get value-based prompt for generating slots
     prompt = get_value_based_prompt(value)
 
     # combine history and prompt
@@ -33,7 +34,7 @@ def generate_slot_from_prompt(args, history, value, tokenizer, model, device):
     encoded_prompt = tokenizer(prompt, return_tensors="pt")
     encoded_prompt.to(device)
 
-    # generate 1 token
+    # generate 1 token (max length of slot = 1)
     outputs = model.generate(**encoded_prompt, max_new_tokens=1)
 
     gen_token_id = outputs[:, encoded_prompt['input_ids'].shape[-1]:]
@@ -56,7 +57,7 @@ def generate_slot_with_prompt_ensemble(history, value, tokenizer, model, device)
         encoded_prompt = tokenizer(prompt, return_tensors="pt")
         encoded_prompt.to(device)
 
-        # generate 1 token
+        # generate 1 token (max length of slot = 1)
         outputs = model.generate(**encoded_prompt,
                                  return_dict_in_generate=True,
                                  output_scores=True,
@@ -92,13 +93,26 @@ def main():
     parser.add_argument('--seed', type=int, default=42, help="random seed for initialization")
     parser.add_argument("--with_prompt_ensemble", action="store_true",
                         help="Flag for enabling/disabling prompt ensembling while generating")
+    parser.add_argument("--with_answered_prompts", action="store_true",
+                        help="Flag to enable/disable the use of answered prompts while generating")
 
     # parse the arguments
     args = parser.parse_args()
 
+    # check for args.json file in the saved model path & check if trained with prompt ensemble
+    args_file = os.path.join(args.tuned_model_path, 'args.json')
+    if os.path.isfile(args_file):
+        args_dict = json.load(open(args_file))
+        if 'with_prompt_ensemble' in args_dict:
+            args.with_prompt_ensemble = args_dict['with_prompt_ensemble']
+    else:
+        print("No 'args.json' file found in the saved epoch dir!")
+
     # setup CUDA device for training on GPU (if available)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     args.n_gpu = torch.cuda.device_count()
+
+    print('Generation Config :: ', json.dumps(vars(args), indent=2))
 
     # prepare model & tokenizer -> load pre-trained model
     tokenizer = GPT2Tokenizer.from_pretrained(args.tuned_model_path)
@@ -119,14 +133,13 @@ def main():
     # set eval mode
     model.eval()
 
-    tqdm.write(str('Generating Slots...'))
-    tqdm.write(str('Args: [with_prompt_ensemble = '+str(args.with_prompt_ensemble)+']'))
-
     # outputs array -> to be saved to output_dir
     outputs = []
 
     # JGA metric
     evaluator = PromptDSTEvaluator()
+
+    tqdm.write(str('Generating slots now...'))
 
     # iterate through test dataset and generate slots
     for item in dataset.dataset_items:
@@ -165,12 +178,15 @@ def main():
     # compute JGA & print results
     evaluator.compute_joint_goal_accuracy()
 
+    # output file extension (for prompt ensemble & answered prompts)
+    out_ext = "_pe" if args.with_prompt_ensemble else ""
+    out_ext += "_pa" if args.with_answered_prompts else ""
     # save the outputs to output_dir
     if not os.path.exists(args.output_dir):
         os.makedirs(args.output_dir)
     now = datetime.now()
     datetime_str = now.strftime("%Y%m%dT%H%M%S")
-    output_file = os.path.join(args.output_dir, 'outputs-{}.json'.format(datetime_str))
+    output_file = os.path.join(args.output_dir, 'outputs{}-{}.json'.format(out_ext, datetime_str))
     print('Saving Outputs file :: ', output_file)
     json.dump(outputs, open(output_file, 'w'), indent=2)
 

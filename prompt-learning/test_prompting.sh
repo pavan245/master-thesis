@@ -51,5 +51,4 @@ mkdir -p "${OUTPUTS_DIR}"
 python prompt_decode.py \
 --output_dir="${OUTPUTS_DIR}" \
 --tuned_model_path="${FINE_TUNED_MODEL_PATH}" \
---test_data_file="${TEST_DATA_FILE}" \
---with_prompt_ensemble
+--test_data_file="${TEST_DATA_FILE}"
