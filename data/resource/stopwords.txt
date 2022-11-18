@@ -496,7 +496,7 @@ their
 theirs
 them
 themselves
-t['originalText']hen
+then
 thence
 there
 there's
