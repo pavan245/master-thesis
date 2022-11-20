@@ -4,6 +4,7 @@ yeas
 perfect
 sounds
 long
+dont
 dont'
 nope
 then
@@ -19,6 +20,7 @@ help
 pre
 fine
 ly
+-
 !
 ,
 .
@@ -53,9 +55,12 @@ a's
 able
 about
 above
+absolute
+absolutely
 according
 accordingly
 across
+actual
 actually
 after
 afterwards
@@ -103,6 +108,7 @@ available
 away
 awfully
 b
+bad
 be
 became
 because
@@ -174,6 +180,8 @@ downwards
 during
 e
 each
+ear
+early
 edu
 eg
 eight
@@ -193,6 +201,7 @@ everyone
 everything
 everywhere
 ex
+exact
 exactly
 example
 except
@@ -206,11 +215,14 @@ followed
 following
 follows
 for
+fore
 former
 formerly
 forth
 four
 from
+fun
+funky
 further
 furthermore
 g
@@ -230,6 +242,7 @@ h
 had
 hadn't
 happens
+hard
 hardly
 has
 hasn't
@@ -255,6 +268,8 @@ him
 himself
 his
 hither
+ho
+hopeful
 hopefully
 how
 howbeit
@@ -299,6 +314,7 @@ known
 knows
 l
 last
+late
 lately
 later
 latter
@@ -317,6 +333,7 @@ looking
 looks
 ltd
 m
+main
 mainly
 many
 may
@@ -324,6 +341,7 @@ maybe
 me
 mean
 meanwhile
+mere
 merely
 might
 more
@@ -335,6 +353,7 @@ must
 my
 myself
 n
+n't
 name
 namely
 nd
@@ -351,12 +370,14 @@ next
 night
 nights
 nine
+nt
 no
 nobody
 non
 none
 noone
 nor
+normal
 normally
 not
 nothing
@@ -365,6 +386,7 @@ now
 nowhere
 number
 o
+obvious
 obviously
 of
 off
@@ -402,9 +424,16 @@ placed
 please
 plus
 possible
+postcode
+preferab
+preferably
+presumab
 presumably
 price
+probab
 probably
+proper
+properly
 provides
 q
 que
@@ -417,12 +446,16 @@ ratings
 range
 rd
 re
+real
 really
+reasonab
 reasonably
 regarding
 regardless
 regards
+relative
 relatively
+respective
 respectively
 right
 s
@@ -456,6 +489,7 @@ shouldn't
 since
 six
 so
+social
 some
 somebody
 somehow
@@ -467,6 +501,7 @@ somewhat
 somewhere
 soon
 sorry
+specific
 specified
 specify
 specifying
@@ -532,6 +567,7 @@ toward
 towards
 tried
 tries
+tru
 truly
 try
 trying
@@ -540,8 +576,10 @@ two
 u
 un
 under
+unfortunate
 unfortunately
 unless
+unlike
 unlikely
 until
 unto
@@ -553,6 +591,7 @@ used
 useful
 uses
 using
+usual
 usually
 uucp
 v
@@ -611,6 +650,7 @@ within
 without
 won't
 wonder
+wonderful
 would
 wouldn't
 x
@@ -634,4 +674,3 @@ restaurant
 attraction
 taxi
 book
-

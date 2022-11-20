@@ -1,13 +1,11 @@
-import collections
 import json
 import os
 from pathlib import Path
-from stanfordcorenlp import StanfordCoreNLP
-from corenlp import get_value_candidates_from_history
-from collections import Counter
+from tqdm.auto import tqdm
+from corenlp import ValueExtractor
+
 
 BELIEF_PREFIX = 'belief :'
-CORENLP_PATH = "../utils/stanford-corenlp"
 
 MODIFIED_SLOTS = {
     'area': 'area',
@@ -28,7 +26,20 @@ MODIFIED_SLOTS = {
     'type': 'type'
 }
 
-max_len = 0
+CORRECTIONS = {
+    "pizza hut fenditton": "pizza hut fen ditton",
+    "saint johns chop house": "saint johns chop shop house",
+    "1515": "15:15",
+    "center": "centre",
+    "pizza express fen ditton": "pizza hut fen ditton",
+    "apha-milton": "alpha-milton guest house",
+    "concerthall": "concert hall",
+    "oak bistro": "the oak bistro",
+    "nightclub": "night club",
+    "christs college": "christ college",
+    "museums": "museum",
+    "alexander": "alexander bed and breakfast"
+}
 
 
 def convert_slot_for_prompting(slot_value_item):
@@ -48,6 +59,10 @@ def convert_slot_for_prompting(slot_value_item):
     # modify the slot for prompting
     modified_slot = MODIFIED_SLOTS[slot]
 
+    # correct the value (if required)
+    if value in CORRECTIONS:
+        value = CORRECTIONS[value]
+
     # compose the 'slot = value' string from modified slot and return
     return modified_slot + ' = ' + value
 
@@ -64,11 +79,14 @@ def create_belief_states_data_for_prompt_learning(data_tuple):
     if len(data) <= 0:
         return
 
-    nlp = None
+    progress = tqdm(total=len(data), desc="Creating Dataset ("+data_tuple[2]+")", leave=False)
+
+    extractor = None
     # start the CoreNLP server for Value Extraction
     # Only required for test/valid dataset
     if data_tuple[1] in ['test', 'valid']:
-        nlp = StanfordCoreNLP(CORENLP_PATH, memory='8g')
+        extractor = ValueExtractor()
+        extractor.start()
 
     # data to be saved for prompt learning
     belief_states_dataset = []
@@ -76,13 +94,16 @@ def create_belief_states_data_for_prompt_learning(data_tuple):
     for item in data:
         # map to be added to the list for saving
         belief_states_data_item = {}
+
         # add the history & domains of dialog to the data item
         belief_states_data_item['history'] = item['history']
         belief_states_data_item['domains'] = item['domains']
 
         # extract value candidates using stanford CoreNLP & add to test/valid dataset
         if data_tuple[1] in ['test', 'valid']:
-            belief_states_data_item['values'] = get_value_candidates_from_history(nlp, item['history'])
+            values = extractor.extract_value_candidates(item['history'])
+            correct_values = [CORRECTIONS[value] if value in CORRECTIONS else value for value in values]
+            belief_states_data_item['values'] = correct_values
 
         # extract belief states
         belief_states = item['belief']
@@ -127,11 +148,18 @@ def create_belief_states_data_for_prompt_learning(data_tuple):
         # add belief states list to data item map (will be saved)
         belief_states_data_item['belief_states'] = belief_slot_value_list
 
+        # update tqdm progress
+        progress.update(1)
         # add to the dataset (to be saved!)
         belief_states_dataset.append(belief_states_data_item)
 
-    if data_tuple[1] in ['test', 'valid'] and nlp is not None:
-        nlp.close()
+    # close tqdm progress
+    progress.close()
+
+    # stop CoreNLP server
+    if data_tuple[1] in ['test', 'valid'] and extractor is not None:
+        extractor.stop()
+
     # save the dataset file
     save_file_path = '../data/prompt-learning/' + data_tuple[2] + '/'
     save_file_name = data_tuple[1] + '.soloist.json'
@@ -145,6 +173,8 @@ def create_belief_states_data_for_prompt_learning(data_tuple):
 data_list = [
     ("../data/baseline/test/test.soloist.json", "test", "test"),
     ("../data/baseline/valid/valid.soloist.json", "valid", "valid"),
+    ("../data/baseline/5-dpd/train.soloist.json", "train", "5-dpd"),
+    ("../data/baseline/10-dpd/train.soloist.json", "train", "10-dpd"),
     ("../data/baseline/50-dpd/train.soloist.json", "train", "50-dpd"),
     ("../data/baseline/100-dpd/train.soloist.json", "train", "100-dpd"),
     ("../data/baseline/125-dpd/train.soloist.json", "train", "125-dpd"),

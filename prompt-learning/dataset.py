@@ -1,6 +1,7 @@
 import json
 import os
 import numpy as np
+import collections
 
 
 class PromptDstDataset:
@@ -75,3 +76,24 @@ class PromptDstDataset:
 
     def total_slot_value_pairs(self):
         return self.total_num_slot_value_pairs
+
+    def compute_value_extraction_accuracy(self):
+        # iterate through data items list and extract values
+
+        correct_values, correct_turns = 0, 0
+        for item in self.dataset_items:
+            extracted_values = collections.Counter(item['values'])
+            true_values = collections.Counter([value for _, value in item['belief_states']])
+            if extracted_values == true_values:
+                correct_turns += 1
+            else:
+                print('Extracted: ', extracted_values.keys())
+                print('True Values: ', true_values.keys())
+                print("")
+            for key in true_values:
+                if key in extracted_values \
+                        and true_values[key] == extracted_values[key]:
+                    correct_values += true_values[key]
+
+        print('Accuracy :: ', ((correct_turns/self.len())*100))
+        print('Slot-Value Accuracy :: ', ((correct_values/self.total_slot_value_pairs())*100))

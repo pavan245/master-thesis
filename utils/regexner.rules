@@ -1,0 +1,372 @@
+east	AREA
+west	AREA
+north	AREA
+south	AREA
+centre	AREA
+center	AREA
+london kings cross	PLACE
+london kings cross train station	PLACE
+huntingdon	PLACE
+ely	PLACE
+hamilton lodge	PLACE
+wandlebury country park	PLACE
+stevenage	PLACE
+huntington marriott	PLACE
+brookshite	PLACE
+cineworld	PLACE
+stansted airport	PLACE
+stansted airport train station	PLACE
+bournemouth	PLACE
+norwich	PLACE
+gourmet burger kitchen	PLACE
+aylesbray lodge guest	PLACE
+stratford	PLACE
+london liverpool street	PLACE
+copper kettle	PLACE
+kettles yard	PLACE
+kings lynn	PLACE
+liverpool	PLACE
+leicester	PLACE
+cafe uno	PLACE
+curry prince	PLACE
+london	PLACE
+peterborough	PLACE
+east london	PLACE
+birmingham new street	PLACE
+liverpool street	PLACE
+london liverpool	PLACE
+clare college	PLACE
+camboats	PLACE
+stevenage train station	PLACE
+parkside police station	PLACE
+birmingham new street	PLACE
+jesus green outdoor pool	PLACE
+sheep's green and lammas land park fen causeway	PLACE
+broxbourne	PLACE
+broxbourne train station	PLACE
+duxford	PLACE
+bishops stortford	PLACE
+alpha milton	PLACE
+alpha-milton	PLACE
+alpha-milton guest house	PLACE
+apha-milton	PLACE
+norway	PLACE
+huntingdon marriott hotel	PLACE
+glastonbury	PLACE
+city hall	PLACE
+hughes hall	PLACE
+city centre north	PLACE
+city centre north b and b	PLACE
+cafe jello gallery	PLACE
+the junction	PLACE
+riverboat georgina	PLACE
+pizza hut fen ditton	PLACE
+panahar	PLACE
+hobsons house	PLACE
+funky fun house	PLACE
+avalon	PLACE
+regency gallery	PLACE
+churchills college	PLACE
+christs college	PLACE
+holy trinity church	PLACE
+cineworld cinema	PLACE
+hotel	PLACE_TYPE
+guesthouse	PLACE_TYPE
+architecture	PLACE_TYPE
+boat	PLACE_TYPE
+boating	PLACE_TYPE
+church	PLACE_TYPE
+cinema	PLACE_TYPE
+cinemas	PLACE_TYPE
+college	PLACE_TYPE
+concert hall	PLACE_TYPE
+concerthall	PLACE_TYPE
+entertainment	PLACE_TYPE
+gallery	PLACE_TYPE
+gastropub	PLACE_TYPE
+hiking	PLACE_TYPE
+historical	PLACE_TYPE
+hotel	PLACE_TYPE
+multiple sports	PLACE_TYPE
+museum	PLACE_TYPE
+museums	PLACE_TYPE
+night club	PLACE_TYPE
+nightclub	PLACE_TYPE
+outdoor	PLACE_TYPE
+park	PLACE_TYPE
+pool	PLACE_TYPE
+special	PLACE_TYPE
+sports	PLACE_TYPE
+swimming pool	PLACE_TYPE
+theater	PLACE_TYPE
+theatre	PLACE_TYPE
+theatres	PLACE_TYPE
+copper kettle	PLACE
+taj tandoori	PLACE
+charlie chan	PLACE
+one seven	PLACE
+eraina and michaelhouse cafe	PLACE
+rosas bed and breakfast	PLACE
+mahal of cambridge	PLACE
+restaurant two two	PLACE
+curry prince	PLACE
+golden curry	PLACE
+missing sock	PLACE
+frankie and bennys	PLACE
+kymmoy	PLACE
+dojo noodle bar	PLACE
+the bedouin	PLACE
+restaurant alimentum	PLACE
+gourmet burger kitchen	PLACE
+la margherita	PLACE
+golden house	PLACE
+chiquito	PLACE
+darrys cookhouse and wine shop	PLACE
+scudamores punt	PLACE
+eraina	PLACE
+the varsity restaurant	PLACE
+pizza hut fenditton	PLACE
+saint johns chop house	PLACE
+saint johns chop shop house	PLACE
+curry garden	PLACE
+sala thong	PLACE
+bangkok city	PLACE
+jinling noodle bar	PLACE
+sitar tandoori	PLACE
+pizza hut	PLACE
+the nirala	PLACE
+city stop restaurant	PLACE
+de luca cucina and bar riverside brasserie	PLACE
+rice boat	PLACE
+wise buddha	PLACE
+restaurant one seven	PLACE
+meze bar restaurant	PLACE
+yipee noodle bar	PLACE
+little seoul	PLACE
+rajmahal	PLACE
+ali baba	PLACE
+limehouse	PLACE
+the grafton hotel	PLACE
+barbakan	PLACE
+sesame restaurant and bar	PLACE
+golden wok	PLACE
+pizza hut city centre	PLACE
+binh	PLACE
+hotel du vin and bistro	PLACE
+lan hong house	PLACE
+tandoori palace	PLACE
+meghna	PLACE
+alimentum	PLACE
+the oak bistro	PLACE
+anatolia	PLACE
+ian hong house	PLACE
+two two and cote	PLACE
+curry queen	PLACE
+backstreet bistro	PLACE
+mahal	PLACE
+la mimosa	PLACE
+shanghai family restaurant	PLACE
+molecular gastronomy	PLACE
+efes	PLACE
+cote	PLACE
+good luck	PLACE
+cafe uno	PLACE
+oak bistro	PLACE
+european	PLACE
+saffron brasserie	PLACE
+gardenia	PLACE
+de luca cucina and bar	PLACE
+two two	PLACE
+ashley hotel	PLACE
+the hotpot	PLACE
+michaelhouse cafe	PLACE
+yu garden	PLACE
+gourmet formal kitchen	PLACE
+lovel	PLACE
+efes restaurant	PLACE
+the peking restaurant 	PLACE
+river bar steakhouse and grill	PLACE
+the slug and lettuce	PLACE
+yippee noodle bar	PLACE
+meze bar	PLACE
+rice house	PLACE
+clowns cafe	PLACE
+hobsons house	PLACE
+dojo noodle bar	PLACE
+the kohinoor	PLACE
+royal standard	PLACE
+bloomsbury restaurant	PLACE
+graffiti	PLACE
+el shaddia	PLACE
+el shaddia guesthouse	PLACE
+a and b guest house	PLACE
+gonville hotel	PLACE
+worth house	PLACE
+shiraz	PLACE
+the golden house	PLACE
+shanghai	PLACE
+don pasquale pizzeria	PLACE
+tandoori palace	PLACE
+autumn house	PLACE
+panahar	PLACE
+the peking	PLACE
+wagamama	PLACE
+tandoori	PLACE
+nusha	PLACE
+gandhi	PLACE
+the gandhi	PLACE
+nandos city centre	PLACE
+slug and lettuce	PLACE
+sitar	PLACE
+alex	PLACE
+cambridge chop house	PLACE
+cambridge arts theatre	PLACE
+the missing sock	PLACE
+primavera	PLACE
+the meze bar	PLACE
+travellers rest	PLACE
+curry king	PLACE
+pipasha restaurant	PLACE
+cambridge punter	PLACE
+saigon city	PLACE
+bedouin	PLACE
+pizza express	PLACE
+broughton house gallery	PLACE
+williams art and antiques	PLACE
+tang chinese	PLACE
+curry prince	PLACE
+charlie	PLACE
+nirala	PLACE
+nandos	PLACE
+cotto	PLACE
+parkside pools	PLACE
+galleria	PLACE
+adden	PLACE
+funky	PLACE
+hamilton lodge	PLACE
+maharajah tandoori restaurant	PLACE
+the cow pizza kitchen and bar	PLACE
+grafton hotel	PLACE
+cow pizza kitchen and bar	PLACE
+midsummer house restaurant	PLACE
+the lucky star	PLACE
+prezzo	PLACE
+cambridge lodge restaurant	PLACE
+sala thong	PLACE
+Kohinoor	PLACE
+zizzi cambridge	PLACE
+pizza hut cherry hinton	PLACE
+4 kings parade city centre	PLACE
+golden wok	PLACE
+nus	PLACE
+fitzbillies restaurant	PLACE
+lucky star	PLACE
+la tasca	PLACE
+loch fyne	PLACE
+the gardenia	PLACE
+chiquito restaurant bar	PLACE
+anatolia and efes restaurant	PLACE
+ugly duckling	PLACE
+cocum	PLACE
+hk fusion	PLACE
+stazione restaurant and coffee bar	PLACE
+restaurant 22	PLACE
+grafton hotel restaurant	PLACE
+the maharajah tandoor	PLACE
+the alex	PLACE
+thanh binh	PLACE
+the river bar steakhouse and grill	PLACE
+india house	PLACE
+peking restaurant	PLACE
+hotpot	PLACE
+kohinoor	PLACE
+la raza	PLACE
+da vinci pizzeria	PLACE
+pizza hut cherry hinton	PLACE
+alimentum	PLACE
+royal spice	PLACE
+riverside brasserie	PLACE
+kitchen and bar	PLACE
+whale of a time	PLACE
+afghan	FOOD_TYPE
+african	FOOD_TYPE
+american	FOOD_TYPE
+asian	FOOD_TYPE
+asian oriental	FOOD_TYPE
+australian	FOOD_TYPE
+austrian	FOOD_TYPE
+barbeque	FOOD_TYPE
+basque	FOOD_TYPE
+belgian	FOOD_TYPE
+bistro	FOOD_TYPE
+brazilian	FOOD_TYPE
+british	FOOD_TYPE
+canapes	FOOD_TYPE
+cantonese	FOOD_TYPE
+caribbean	FOOD_TYPE
+catalan	FOOD_TYPE
+chinese	FOOD_TYPE
+corsica	FOOD_TYPE
+crossover	FOOD_TYPE
+cuban	FOOD_TYPE
+danish	FOOD_TYPE
+eastern european	FOOD_TYPE
+english	FOOD_TYPE
+eritrean	FOOD_TYPE
+european	FOOD_TYPE
+french	FOOD_TYPE
+german	FOOD_TYPE
+greek	FOOD_TYPE
+halal	FOOD_TYPE
+hungarian	FOOD_TYPE
+indian	FOOD_TYPE
+indonesian	FOOD_TYPE
+international	FOOD_TYPE
+irish	FOOD_TYPE
+italian	FOOD_TYPE
+jamaican	FOOD_TYPE
+japanese	FOOD_TYPE
+korean	FOOD_TYPE
+kosher	FOOD_TYPE
+latin american	FOOD_TYPE
+lebanese	FOOD_TYPE
+malaysian	FOOD_TYPE
+mediterranean	FOOD_TYPE
+mexican	FOOD_TYPE
+middle eastern	FOOD_TYPE
+modern american	FOOD_TYPE
+modern english	FOOD_TYPE
+moroccan	FOOD_TYPE
+north african	FOOD_TYPE
+north american	FOOD_TYPE
+north indian	FOOD_TYPE
+northern european	FOOD_TYPE
+panasian	FOOD_TYPE
+persian	FOOD_TYPE
+polish	FOOD_TYPE
+polynesian	FOOD_TYPE
+portugese	FOOD_TYPE
+portuguese	FOOD_TYPE
+romanian	FOOD_TYPE
+russian	FOOD_TYPE
+scandinavian	FOOD_TYPE
+scottish	FOOD_TYPE
+seafood	FOOD_TYPE
+singaporean	FOOD_TYPE
+south african	FOOD_TYPE
+south indian	FOOD_TYPE
+spanish	FOOD_TYPE
+sri lankan	FOOD_TYPE
+sushi	FOOD_TYPE
+swedish	FOOD_TYPE
+swiss	FOOD_TYPE
+thai	FOOD_TYPE
+thai and chinese	FOOD_TYPE
+traditional american	FOOD_TYPE
+turkish	FOOD_TYPE
+tuscan	FOOD_TYPE
+vegetarian	FOOD_TYPE
+venetian	FOOD_TYPE
+vietnamese	FOOD_TYPE
+welsh	FOOD_TYPE
+dont care	MISC
