@@ -6127,7 +6127,7 @@
     ],
     "belief_states": [
       "food = italian",
-      "name = pizza hut fenditton",
+      "name = pizza hut fen ditton",
       "area = east"
     ]
   },
@@ -6144,7 +6144,7 @@
     ],
     "belief_states": [
       "food = italian",
-      "name = pizza hut fenditton",
+      "name = pizza hut fen ditton",
       "area = east"
     ]
   },
@@ -14219,7 +14219,7 @@
     "belief_states": [
       "food = british",
       "price = moderate",
-      "name = saint johns chop house",
+      "name = saint johns chop shop house",
       "area = west"
     ]
   },
@@ -14239,7 +14239,7 @@
     "belief_states": [
       "food = british",
       "price = moderate",
-      "name = saint johns chop house",
+      "name = saint johns chop shop house",
       "area = west"
     ]
   },
@@ -16021,7 +16021,7 @@
       "taxi"
     ],
     "belief_states": [
-      "destination = pizza hut fenditton"
+      "destination = pizza hut fen ditton"
     ]
   },
   {
@@ -16036,7 +16036,7 @@
       "taxi"
     ],
     "belief_states": [
-      "destination = pizza hut fenditton",
+      "destination = pizza hut fen ditton",
       "departure = saint catharines college"
     ]
   },
@@ -16055,7 +16055,7 @@
     ],
     "belief_states": [
       "leave = 11:45",
-      "destination = pizza hut fenditton",
+      "destination = pizza hut fen ditton",
       "departure = saint catharines college"
     ]
   },
@@ -16076,7 +16076,7 @@
     ],
     "belief_states": [
       "leave = 11:45",
-      "destination = pizza hut fenditton",
+      "destination = pizza hut fen ditton",
       "departure = saint catharines college"
     ]
   },
@@ -30085,7 +30085,7 @@
     ],
     "belief_states": [
       "leave = 17:15",
-      "destination = pizza hut fenditton",
+      "destination = pizza hut fen ditton",
       "departure = kings college"
     ]
   },
@@ -30100,7 +30100,7 @@
     ],
     "belief_states": [
       "leave = 17:15",
-      "destination = pizza hut fenditton",
+      "destination = pizza hut fen ditton",
       "departure = kings college"
     ]
   },
@@ -32425,7 +32425,7 @@
     "belief_states": [
       "leave = 11:15",
       "destination = riverside brasserie",
-      "departure = saint johns chop house"
+      "departure = saint johns chop shop house"
     ]
   },
   {
@@ -32446,7 +32446,7 @@
     "belief_states": [
       "leave = 11:15",
       "destination = riverside brasserie",
-      "departure = saint johns chop house"
+      "departure = saint johns chop shop house"
     ]
   },
   {
@@ -32469,7 +32469,7 @@
     "belief_states": [
       "leave = 11:15",
       "destination = riverside brasserie",
-      "departure = saint johns chop house"
+      "departure = saint johns chop shop house"
     ]
   },
   {
@@ -33277,7 +33277,7 @@
       "taxi"
     ],
     "belief_states": [
-      "destination = pizza hut fenditton"
+      "destination = pizza hut fen ditton"
     ]
   },
   {
@@ -33290,7 +33290,7 @@
       "taxi"
     ],
     "belief_states": [
-      "destination = pizza hut fenditton",
+      "destination = pizza hut fen ditton",
       "departure = sidney sussex college"
     ]
   },
@@ -33307,7 +33307,7 @@
     ],
     "belief_states": [
       "leave = after 11:45",
-      "destination = pizza hut fenditton",
+      "destination = pizza hut fen ditton",
       "departure = sidney sussex college"
     ]
   },
@@ -33326,7 +33326,7 @@
     ],
     "belief_states": [
       "leave = after 11:45",
-      "destination = pizza hut fenditton",
+      "destination = pizza hut fen ditton",
       "departure = sidney sussex college"
     ]
   },
@@ -55442,7 +55442,7 @@
     "belief_states": [
       "leave = 19:30",
       "destination = adc theatre",
-      "departure = pizza hut fenditton"
+      "departure = pizza hut fen ditton"
     ]
   },
   {
@@ -55459,7 +55459,7 @@
     "belief_states": [
       "leave = 19:30",
       "destination = adc theatre",
-      "departure = pizza hut fenditton"
+      "departure = pizza hut fen ditton"
     ]
   },
   {
@@ -58566,7 +58566,7 @@
     ],
     "belief_states": [
       "leave = 13:00",
-      "departure = pizza hut fenditton"
+      "departure = pizza hut fen ditton"
     ]
   },
   {
@@ -58581,7 +58581,7 @@
     "belief_states": [
       "leave = 13:00",
       "destination = thanh binh",
-      "departure = pizza hut fenditton"
+      "departure = pizza hut fen ditton"
     ]
   },
   {
@@ -58598,7 +58598,7 @@
     "belief_states": [
       "leave = 13:00",
       "destination = thanh binh",
-      "departure = pizza hut fenditton"
+      "departure = pizza hut fen ditton"
     ]
   },
   {
@@ -58617,7 +58617,7 @@
     "belief_states": [
       "leave = 13:00",
       "destination = thanh binh",
-      "departure = pizza hut fenditton"
+      "departure = pizza hut fen ditton"
     ]
   },
   {
@@ -68797,7 +68797,7 @@
       "taxi"
     ],
     "belief_states": [
-      "destination = saint johns chop house",
+      "destination = saint johns chop shop house",
       "departure = holy trinity church"
     ]
   },
@@ -68813,7 +68813,7 @@
       "taxi"
     ],
     "belief_states": [
-      "destination = saint johns chop house",
+      "destination = saint johns chop shop house",
       "departure = holy trinity church",
       "arrive = 22:30"
     ]
@@ -68832,7 +68832,7 @@
       "taxi"
     ],
     "belief_states": [
-      "destination = saint johns chop house",
+      "destination = saint johns chop shop house",
       "departure = holy trinity church",
       "arrive = 22:30"
     ]
@@ -68853,7 +68853,7 @@
       "taxi"
     ],
     "belief_states": [
-      "destination = saint johns chop house",
+      "destination = saint johns chop shop house",
       "departure = holy trinity church",
       "arrive = 22:30"
     ]
@@ -86163,7 +86163,7 @@
     "belief_states": [
       "food = british",
       "price = moderate",
-      "name = saint johns chop house",
+      "name = saint johns chop shop house",
       "area = west"
     ]
   },
@@ -86183,7 +86183,7 @@
     "belief_states": [
       "food = british",
       "price = moderate",
-      "name = saint johns chop house",
+      "name = saint johns chop shop house",
       "area = west"
     ]
   },

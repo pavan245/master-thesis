@@ -1116,7 +1116,7 @@
     ],
     "values": [
       "14:45",
-      "ian hong house"
+      "lan hong house"
     ],
     "belief_states": [
       "leave = 14:45",
@@ -1134,8 +1134,8 @@
     ],
     "values": [
       "14:45",
-      "ian hong house",
-      "leicester"
+      "lan hong house",
+      "leicester train station"
     ],
     "belief_states": [
       "leave = 14:45",
@@ -1156,9 +1156,8 @@
     ],
     "values": [
       "14:45",
-      "quick",
-      "ian hong house",
-      "leicester"
+      "lan hong house",
+      "leicester train station"
     ],
     "belief_states": [
       "leave = 14:45",
@@ -1193,7 +1192,8 @@
     ],
     "values": [
       "01:45",
-      "pipasha restaurant"
+      "pipasha restaurant",
+      "ballare"
     ],
     "belief_states": [
       "leave = 01:45",
@@ -7268,6 +7268,7 @@
       "taxi"
     ],
     "values": [
+      "ballare",
       "hobsons house"
     ],
     "belief_states": [
@@ -7286,6 +7287,7 @@
     ],
     "values": [
       "17:45",
+      "ballare",
       "hobsons house"
     ],
     "belief_states": [
@@ -7307,6 +7309,7 @@
     ],
     "values": [
       "17:45",
+      "ballare",
       "hobsons house"
     ],
     "belief_states": [
@@ -16700,6 +16703,7 @@
       "attraction"
     ],
     "values": [
+      "ballare",
       "night club",
       "centre"
     ],
@@ -16720,6 +16724,7 @@
       "attraction"
     ],
     "values": [
+      "ballare",
       "night club",
       "centre"
     ],
@@ -16755,8 +16760,8 @@
     ],
     "values": [
       "cheap",
-      "creative",
-      "centre"
+      "centre",
+      "creative"
     ],
     "belief_states": [
       "food = creative",
@@ -16777,7 +16782,6 @@
     ],
     "values": [
       "cheap",
-      "creative",
       "1",
       "centre",
       "indian"
@@ -16803,7 +16807,6 @@
     ],
     "values": [
       "cheap",
-      "creative",
       "1",
       "4",
       "wednesday",
@@ -16839,7 +16842,6 @@
     ],
     "values": [
       "cheap",
-      "creative",
       "1",
       "4",
       "wednesday",

@@ -15712,7 +15712,7 @@
     ],
     "belief_states": [
       "leave = 17:15",
-      "destination = pizza hut fenditton",
+      "destination = pizza hut fen ditton",
       "departure = kings college"
     ]
   },
@@ -15727,7 +15727,7 @@
     ],
     "belief_states": [
       "leave = 17:15",
-      "destination = pizza hut fenditton",
+      "destination = pizza hut fen ditton",
       "departure = kings college"
     ]
   },
@@ -17573,7 +17573,7 @@
       "taxi"
     ],
     "belief_states": [
-      "destination = pizza hut fenditton"
+      "destination = pizza hut fen ditton"
     ]
   },
   {
@@ -17586,7 +17586,7 @@
       "taxi"
     ],
     "belief_states": [
-      "destination = pizza hut fenditton",
+      "destination = pizza hut fen ditton",
       "departure = sidney sussex college"
     ]
   },
@@ -17603,7 +17603,7 @@
     ],
     "belief_states": [
       "leave = after 11:45",
-      "destination = pizza hut fenditton",
+      "destination = pizza hut fen ditton",
       "departure = sidney sussex college"
     ]
   },
@@ -17622,7 +17622,7 @@
     ],
     "belief_states": [
       "leave = after 11:45",
-      "destination = pizza hut fenditton",
+      "destination = pizza hut fen ditton",
       "departure = sidney sussex college"
     ]
   },
@@ -29631,7 +29631,7 @@
     "belief_states": [
       "leave = 19:30",
       "destination = adc theatre",
-      "departure = pizza hut fenditton"
+      "departure = pizza hut fen ditton"
     ]
   },
   {
@@ -29648,7 +29648,7 @@
     "belief_states": [
       "leave = 19:30",
       "destination = adc theatre",
-      "departure = pizza hut fenditton"
+      "departure = pizza hut fen ditton"
     ]
   },
   {
@@ -32263,7 +32263,7 @@
     "belief_states": [
       "leave = 21:00",
       "destination = avalon",
-      "departure = pizza hut fenditton"
+      "departure = pizza hut fen ditton"
     ]
   },
   {
@@ -32279,7 +32279,7 @@
     ],
     "belief_states": [
       "destination = avalon",
-      "departure = pizza hut fenditton",
+      "departure = pizza hut fen ditton",
       "arrive = 21:00"
     ]
   },
@@ -32298,7 +32298,7 @@
     ],
     "belief_states": [
       "destination = avalon",
-      "departure = pizza hut fenditton",
+      "departure = pizza hut fen ditton",
       "arrive = 21:00"
     ]
   },
@@ -41119,7 +41119,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "name = pizza hut fenditton"
+      "name = pizza hut fen ditton"
     ]
   },
   {
@@ -41132,7 +41132,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "name = pizza hut fenditton"
+      "name = pizza hut fen ditton"
     ]
   },
   {
@@ -41147,7 +41147,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "name = pizza hut fenditton"
+      "name = pizza hut fen ditton"
     ]
   },
   {
@@ -41164,7 +41164,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "name = pizza hut fenditton"
+      "name = pizza hut fen ditton"
     ]
   },
   {
@@ -41183,7 +41183,7 @@
       "restaurant"
     ],
     "belief_states": [
-      "name = pizza hut fenditton"
+      "name = pizza hut fen ditton"
     ]
   },
   {

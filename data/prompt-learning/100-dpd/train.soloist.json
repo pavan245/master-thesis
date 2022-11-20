@@ -14000,7 +14000,7 @@
     ],
     "belief_states": [
       "leave = 17:15",
-      "destination = pizza hut fenditton",
+      "destination = pizza hut fen ditton",
       "departure = kings college"
     ]
   },
@@ -14015,7 +14015,7 @@
     ],
     "belief_states": [
       "leave = 17:15",
-      "destination = pizza hut fenditton",
+      "destination = pizza hut fen ditton",
       "departure = kings college"
     ]
   },
@@ -18996,7 +18996,7 @@
     "belief_states": [
       "food = british",
       "price = moderate",
-      "name = oak bistro",
+      "name = the oak bistro",
       "area = dont care",
       "day = thursday",
       "people = 2",
@@ -30407,7 +30407,7 @@
       "taxi"
     ],
     "belief_states": [
-      "destination = saint johns chop house",
+      "destination = saint johns chop shop house",
       "departure = holy trinity church"
     ]
   },
@@ -30423,7 +30423,7 @@
       "taxi"
     ],
     "belief_states": [
-      "destination = saint johns chop house",
+      "destination = saint johns chop shop house",
       "departure = holy trinity church",
       "arrive = 22:30"
     ]
@@ -30442,7 +30442,7 @@
       "taxi"
     ],
     "belief_states": [
-      "destination = saint johns chop house",
+      "destination = saint johns chop shop house",
       "departure = holy trinity church",
       "arrive = 22:30"
     ]
@@ -30463,7 +30463,7 @@
       "taxi"
     ],
     "belief_states": [
-      "destination = saint johns chop house",
+      "destination = saint johns chop shop house",
       "departure = holy trinity church",
       "arrive = 22:30"
     ]

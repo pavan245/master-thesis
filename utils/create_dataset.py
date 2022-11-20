@@ -38,7 +38,8 @@ CORRECTIONS = {
     "nightclub": "night club",
     "christs college": "christ college",
     "museums": "museum",
-    "alexander": "alexander bed and breakfast"
+    "alexander": "alexander bed and breakfast",
+    "ian hong house": "lan hong house"
 }
 
 

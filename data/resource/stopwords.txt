@@ -437,6 +437,8 @@ properly
 provides
 q
 que
+quick
+quickly
 quite
 qv
 r

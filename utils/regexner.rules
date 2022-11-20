@@ -18,6 +18,7 @@ stansted airport	PLACE
 stansted airport train station	PLACE
 bournemouth	PLACE
 norwich	PLACE
+ballare	PLACE
 gourmet burger kitchen	PLACE
 aylesbray lodge guest	PLACE
 stratford	PLACE
@@ -27,6 +28,7 @@ kettles yard	PLACE
 kings lynn	PLACE
 liverpool	PLACE
 leicester	PLACE
+leicester train station	PLACE
 cafe uno	PLACE
 curry prince	PLACE
 london	PLACE
@@ -154,6 +156,7 @@ pizza hut city centre	PLACE
 binh	PLACE
 hotel du vin and bistro	PLACE
 lan hong house	PLACE
+ian hong house	PLACE
 tandoori palace	PLACE
 meghna	PLACE
 alimentum	PLACE
@@ -307,6 +310,7 @@ caribbean	FOOD_TYPE
 catalan	FOOD_TYPE
 chinese	FOOD_TYPE
 corsica	FOOD_TYPE
+creative	FOOD_TYPE
 crossover	FOOD_TYPE
 cuban	FOOD_TYPE
 danish	FOOD_TYPE

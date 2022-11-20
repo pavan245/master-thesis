@@ -2704,7 +2704,7 @@
       "taxi"
     ],
     "belief_states": [
-      "destination = saint johns chop house",
+      "destination = saint johns chop shop house",
       "departure = holy trinity church"
     ]
   },
@@ -2720,7 +2720,7 @@
       "taxi"
     ],
     "belief_states": [
-      "destination = saint johns chop house",
+      "destination = saint johns chop shop house",
       "departure = holy trinity church",
       "arrive = 22:30"
     ]
@@ -2739,7 +2739,7 @@
       "taxi"
     ],
     "belief_states": [
-      "destination = saint johns chop house",
+      "destination = saint johns chop shop house",
       "departure = holy trinity church",
       "arrive = 22:30"
     ]
@@ -2760,7 +2760,7 @@
       "taxi"
     ],
     "belief_states": [
-      "destination = saint johns chop house",
+      "destination = saint johns chop shop house",
       "departure = holy trinity church",
       "arrive = 22:30"
     ]

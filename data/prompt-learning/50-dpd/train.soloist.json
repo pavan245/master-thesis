@@ -3031,7 +3031,7 @@
       "taxi"
     ],
     "belief_states": [
-      "destination = saint johns chop house",
+      "destination = saint johns chop shop house",
       "departure = lan hong house"
     ]
   },
@@ -3047,7 +3047,7 @@
       "taxi"
     ],
     "belief_states": [
-      "destination = saint johns chop house",
+      "destination = saint johns chop shop house",
       "departure = lan hong house",
       "arrive = 09:00"
     ]
@@ -6320,7 +6320,7 @@
     "belief_states": [
       "food = british",
       "price = moderate",
-      "name = saint johns chop house",
+      "name = saint johns chop shop house",
       "area = west",
       "day = sunday",
       "people = 5",
@@ -6345,7 +6345,7 @@
     "belief_states": [
       "food = british",
       "price = moderate",
-      "name = saint johns chop house",
+      "name = saint johns chop shop house",
       "area = west",
       "day = sunday",
       "people = 5",
