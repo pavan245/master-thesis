@@ -11,7 +11,9 @@ PROMPT_TEMPLATES = {
         "training": "belief states: value = $value, slot = $slot",
         "generate": "belief states: value = $value, slot ="
     },
-    "inverse-prompt": "belief states: slot = $slot, value = $value",
+    "inverse-prompt": {
+        "training": "belief states: $slot = $value",
+    },
     "prompt-ensemble": {
         "training": {
             "p1": "belief states: value = $value, slot = $slot",
@@ -30,20 +32,16 @@ PROMPT_TEMPLATES = {
 
 
 def get_prompt_for_training(typ, slot_value):
-    if typ == TYPE_INVERSE_PROMPT:
-        template = Template(PROMPT_TEMPLATES[typ])
-        return template.substitute(slot=slot_value[0], value=slot_value[1])
-    else:
-        template = PROMPT_TEMPLATES[typ]['training']
-        if isinstance(template, str):
-            return Template(template).substitute(slot=slot_value[0], value=slot_value[1])
-        elif isinstance(template, dict):
-            template_list = template.values()
-            prompt_list = []
-            for template_str in template_list:
-                template = Template(template_str)
-                prompt_list.append(template.substitute(slot=slot_value[0], value=slot_value[1]))
-            return prompt_list
+    template = PROMPT_TEMPLATES[typ]['training']
+    if isinstance(template, str):
+        return Template(template).substitute(slot=slot_value[0], value=slot_value[1])
+    elif isinstance(template, dict):
+        template_list = template.values()
+        prompt_list = []
+        for template_str in template_list:
+            prompt = Template(template_str).substitute(slot=slot_value[0], value=slot_value[1])
+            prompt_list.append(prompt)
+        return prompt_list
 
 
 def get_value_based_prompt(value):
