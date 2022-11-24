@@ -46,15 +46,22 @@ datetime_now=$(date +"%Y%m%dT%H%M%S")
 experiment_folder="${data_split}"/experiment-${datetime_now}
 SAVE_DIR="${SAVED_MODELS_PROMPT}"/"${experiment_folder}"
 
-echo "Trained Models (checkpoints/epochs) are saved in ${SAVE_DIR}"
+echo "Trained Models (epochs) will be saved in ${SAVE_DIR}"
+
+# different number of epoch for different training sets
+if [ "$data_split" = "5-dpd" ] || [ "$data_split" = "10-dpd" ]; then
+  epochs=5
+else
+  epochs=8
+fi
 
 python prompt_train.py \
 --save_model_dir="${SAVE_DIR}" \
 --pretrained_model_path="${PRE_TRAINED_SOLOIST}" \
 --train_data_file="${TRAIN_DATA_FILE}"  \
 --validation_file=../data/prompt-learning/valid/valid.soloist.json \
---num_epochs 10 \
+--num_epochs $epochs \
 --learning_rate 5e-5 \
+--with_prompt_ensemble \
 --with_inverse_prompt \
---inverse_prompt_weight 0.1 \
---with_prompt_ensemble
+--inverse_prompt_weight 0.1

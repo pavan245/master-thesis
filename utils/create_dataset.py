@@ -39,7 +39,9 @@ CORRECTIONS = {
     "christs college": "christ college",
     "museums": "museum",
     "alexander": "alexander bed and breakfast",
-    "ian hong house": "lan hong house"
+    "ian hong house": "lan hong house",
+    "saint catharines college": "saint catherines college",
+    "gandhi": "the gandhi"
 }
 
 

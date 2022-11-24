@@ -12,7 +12,7 @@ PROMPT_TEMPLATES = {
         "generate": "belief states: value = $value, slot ="
     },
     "inverse-prompt": {
-        "training": "belief states: $slot = $value",
+        "training": "belief states: slot = $slot, value = $value",
     },
     "prompt-ensemble": {
         "training": {

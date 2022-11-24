@@ -43,7 +43,7 @@ stevenage train station	PLACE
 parkside police station	PLACE
 birmingham new street	PLACE
 jesus green outdoor pool	PLACE
-sheep's green and lammas land park fen causeway	PLACE
+sheeps green and lammas land park fen causeway	PLACE
 broxbourne	PLACE
 broxbourne train station	PLACE
 duxford	PLACE
@@ -57,7 +57,6 @@ huntingdon marriott hotel	PLACE
 glastonbury	PLACE
 city hall	PLACE
 hughes hall	PLACE
-city centre north	PLACE
 city centre north b and b	PLACE
 cafe jello gallery	PLACE
 the junction	PLACE
@@ -68,11 +67,11 @@ hobsons house	PLACE
 funky fun house	PLACE
 avalon	PLACE
 regency gallery	PLACE
+ruskin gallery	PLACE
 churchills college	PLACE
 christs college	PLACE
 holy trinity church	PLACE
 cineworld cinema	PLACE
-hotel	PLACE_TYPE
 guesthouse	PLACE_TYPE
 architecture	PLACE_TYPE
 boat	PLACE_TYPE
@@ -118,10 +117,13 @@ frankie and bennys	PLACE
 kymmoy	PLACE
 dojo noodle bar	PLACE
 the bedouin	PLACE
+mumford theatre	PLACE
 restaurant alimentum	PLACE
 gourmet burger kitchen	PLACE
 la margherita	PLACE
 golden house	PLACE
+kirkwood house	PLACE
+warkworth house	PLACE
 chiquito	PLACE
 darrys cookhouse and wine shop	PLACE
 scudamores punt	PLACE
@@ -149,6 +151,7 @@ rajmahal	PLACE
 ali baba	PLACE
 limehouse	PLACE
 the grafton hotel	PLACE
+lensfield hotel	PLACE
 barbakan	PLACE
 sesame restaurant and bar	PLACE
 golden wok	PLACE
@@ -179,7 +182,6 @@ european	PLACE
 saffron brasserie	PLACE
 gardenia	PLACE
 de luca cucina and bar	PLACE
-two two	PLACE
 ashley hotel	PLACE
 the hotpot	PLACE
 michaelhouse cafe	PLACE
@@ -224,6 +226,7 @@ sitar	PLACE
 alex	PLACE
 cambridge chop house	PLACE
 cambridge arts theatre	PLACE
+cambridge and county folk museum	PLACE
 the missing sock	PLACE
 primavera	PLACE
 the meze bar	PLACE
@@ -340,6 +343,7 @@ mexican	FOOD_TYPE
 middle eastern	FOOD_TYPE
 modern american	FOOD_TYPE
 modern english	FOOD_TYPE
+modern european	FOOD_TYPE
 moroccan	FOOD_TYPE
 north african	FOOD_TYPE
 north american	FOOD_TYPE

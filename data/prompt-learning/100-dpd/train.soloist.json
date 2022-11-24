@@ -14879,7 +14879,7 @@
       "taxi"
     ],
     "belief_states": [
-      "departure = saint catharines college"
+      "departure = saint catherines college"
     ]
   },
   {
@@ -14892,7 +14892,7 @@
       "taxi"
     ],
     "belief_states": [
-      "departure = saint catharines college",
+      "departure = saint catherines college",
       "arrive = 01:15"
     ]
   },
@@ -14909,7 +14909,7 @@
     ],
     "belief_states": [
       "destination = loch fyne",
-      "departure = saint catharines college",
+      "departure = saint catherines college",
       "arrive = 01:15"
     ]
   },
@@ -14928,7 +14928,7 @@
     ],
     "belief_states": [
       "destination = loch fyne",
-      "departure = saint catharines college",
+      "departure = saint catherines college",
       "arrive = 01:15"
     ]
   },

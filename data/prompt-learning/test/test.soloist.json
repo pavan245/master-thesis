@@ -193,8 +193,8 @@
       "3",
       "4",
       "2",
-      "saturday",
       "1",
+      "saturday",
       "guesthouse"
     ],
     "belief_states": [
@@ -229,8 +229,8 @@
       "3",
       "4",
       "2",
-      "saturday",
       "1",
+      "saturday",
       "guesthouse"
     ],
     "belief_states": [
@@ -251,7 +251,7 @@
       "hotel"
     ],
     "values": [
-      "city centre north"
+      "centre north"
     ],
     "belief_states": [
       "name = city centre north b and b"
@@ -270,7 +270,7 @@
       "1",
       "5",
       "friday",
-      "city centre north"
+      "centre north"
     ],
     "belief_states": [
       "name = city centre north b and b",
@@ -294,7 +294,7 @@
       "1",
       "5",
       "friday",
-      "city centre north"
+      "centre north"
     ],
     "belief_states": [
       "name = city centre north b and b",
@@ -981,7 +981,7 @@
     "values": [
       "09:00",
       "wagamama",
-      "theatre"
+      "mumford theatre"
     ],
     "belief_states": [
       "destination = mumford theatre",
@@ -1427,8 +1427,8 @@
     ],
     "values": [
       "13:30",
-      "sunday",
       "8",
+      "sunday",
       "cambridge",
       "ely"
     ],
@@ -1455,8 +1455,8 @@
     ],
     "values": [
       "13:30",
-      "sunday",
       "8",
+      "sunday",
       "cambridge",
       "ely"
     ],
@@ -1485,8 +1485,8 @@
     ],
     "values": [
       "13:30",
-      "sunday",
       "8",
+      "sunday",
       "cambridge",
       "ely"
     ],
@@ -1582,8 +1582,8 @@
       "dont care",
       "cheap",
       "4",
-      "wednesday",
       "5",
+      "wednesday",
       "guesthouse"
     ],
     "belief_states": [
@@ -1618,8 +1618,8 @@
       "dont care",
       "cheap",
       "4",
-      "wednesday",
       "5",
+      "wednesday",
       "guesthouse"
     ],
     "belief_states": [
@@ -1894,8 +1894,8 @@
     "values": [
       "expensive",
       "2",
-      "saturday",
       "11:45",
+      "saturday",
       "the peking restaurant",
       "chinese",
       "south"
@@ -1929,8 +1929,8 @@
     "values": [
       "expensive",
       "2",
-      "saturday",
       "11:45",
+      "saturday",
       "the peking restaurant",
       "chinese",
       "south"
@@ -1966,9 +1966,9 @@
     "values": [
       "expensive",
       "2",
-      "saturday",
       "11:45",
       "excellent",
+      "saturday",
       "the peking restaurant",
       "chinese",
       "south"
@@ -2091,8 +2091,8 @@
     "values": [
       "cheap",
       "1",
-      "sunday",
       "free",
+      "sunday",
       "hotel",
       "north"
     ],
@@ -2127,8 +2127,8 @@
     "values": [
       "cheap",
       "1",
-      "sunday",
       "free",
+      "sunday",
       "guesthouse",
       "north"
     ],
@@ -2165,8 +2165,8 @@
     "values": [
       "cheap",
       "1",
-      "sunday",
       "free",
+      "sunday",
       "guesthouse",
       "north"
     ],
@@ -2544,7 +2544,6 @@
       "free",
       "1",
       "4",
-      "tuesday",
       "wednesday",
       "guesthouse",
       "centre"
@@ -2578,7 +2577,6 @@
       "free",
       "1",
       "4",
-      "tuesday",
       "wednesday",
       "guesthouse",
       "centre"
@@ -2619,8 +2617,8 @@
       "train"
     ],
     "values": [
-      "friday",
       "21:15",
+      "friday",
       "kings lynn",
       "cambridge"
     ],
@@ -2643,9 +2641,9 @@
       "train"
     ],
     "values": [
-      "friday",
       "21:15",
       "2",
+      "friday",
       "kings lynn",
       "cambridge"
     ],
@@ -2671,9 +2669,9 @@
       "train"
     ],
     "values": [
-      "friday",
       "21:15",
       "2",
+      "friday",
       "kings lynn",
       "cambridge"
     ],
@@ -2733,8 +2731,8 @@
     "values": [
       "expensive",
       "4",
-      "wednesday",
       "5",
+      "wednesday",
       "centre"
     ],
     "belief_states": [
@@ -2763,8 +2761,8 @@
     "values": [
       "expensive",
       "4",
-      "wednesday",
       "5",
+      "wednesday",
       "centre"
     ],
     "belief_states": [
@@ -2795,8 +2793,8 @@
     "values": [
       "expensive",
       "4",
-      "wednesday",
       "5",
+      "wednesday",
       "centre"
     ],
     "belief_states": [
@@ -2829,8 +2827,8 @@
     "values": [
       "expensive",
       "4",
-      "wednesday",
       "5",
+      "wednesday",
       "centre"
     ],
     "belief_states": [
@@ -2966,8 +2964,8 @@
       "1",
       "5",
       "14:00",
-      "thursday",
       "13:00",
+      "thursday",
       "cambridge chop house",
       "british",
       "centre"
@@ -3003,8 +3001,8 @@
       "1",
       "5",
       "14:00",
-      "thursday",
       "13:00",
+      "thursday",
       "cambridge chop house",
       "british",
       "centre"
@@ -3042,8 +3040,8 @@
       "1",
       "5",
       "14:00",
-      "thursday",
       "13:00",
+      "thursday",
       "cambridge chop house",
       "british",
       "centre"
@@ -3844,8 +3842,8 @@
       "train"
     ],
     "values": [
-      "friday",
       "15:15",
+      "friday",
       "norwich",
       "cambridge"
     ],
@@ -3872,8 +3870,8 @@
       "train"
     ],
     "values": [
-      "friday",
       "15:15",
+      "friday",
       "norwich",
       "cambridge"
     ],
@@ -3903,8 +3901,8 @@
       "train"
     ],
     "values": [
-      "friday",
       "15:15",
+      "friday",
       "norwich",
       "cambridge"
     ],
@@ -3963,8 +3961,8 @@
     "values": [
       "favorite",
       "1",
-      "saturday",
       "12:45",
+      "saturday",
       "centre",
       "italian"
     ],
@@ -3993,9 +3991,9 @@
     "values": [
       "favorite",
       "1",
-      "saturday",
       "12:45",
       "terrific",
+      "saturday",
       "centre",
       "italian"
     ],
@@ -4026,9 +4024,9 @@
     "values": [
       "favorite",
       "1",
-      "saturday",
       "12:45",
       "terrific",
+      "saturday",
       "centre",
       "italian"
     ],
@@ -4061,9 +4059,9 @@
     "values": [
       "favorite",
       "1",
-      "saturday",
       "12:45",
       "terrific",
+      "saturday",
       "centre",
       "italian"
     ],
@@ -4152,8 +4150,8 @@
       "free",
       "cheap",
       "1",
-      "monday",
-      "5"
+      "5",
+      "monday"
     ],
     "belief_states": [
       "area = dont care",
@@ -4182,8 +4180,8 @@
       "free",
       "cheap",
       "1",
-      "monday",
-      "5"
+      "5",
+      "monday"
     ],
     "belief_states": [
       "area = dont care",
@@ -4216,9 +4214,9 @@
       "free",
       "cheap",
       "1",
-      "monday",
       "5",
-      "3"
+      "3",
+      "monday"
     ],
     "belief_states": [
       "name = alexander bed and breakfast",
@@ -4254,9 +4252,9 @@
       "free",
       "cheap",
       "1",
-      "monday",
       "5",
-      "3"
+      "3",
+      "monday"
     ],
     "belief_states": [
       "area = dont care",
@@ -4318,8 +4316,8 @@
     "values": [
       "high",
       "1",
-      "saturday",
       "19:15",
+      "saturday",
       "indian",
       "west"
     ],
@@ -4349,8 +4347,8 @@
     "values": [
       "high",
       "1",
-      "saturday",
       "19:15",
+      "saturday",
       "indian",
       "west"
     ],
@@ -4383,9 +4381,7 @@
     ],
     "values": [
       "the oak bistro",
-      "lammas land",
-      "fen causeway",
-      "park"
+      "sheeps green and lammas land park fen causeway"
     ],
     "belief_states": [
       "destination = the oak bistro",
@@ -4406,9 +4402,7 @@
     "values": [
       "16:45",
       "the oak bistro",
-      "lammas land",
-      "fen causeway",
-      "park"
+      "sheeps green and lammas land park fen causeway"
     ],
     "belief_states": [
       "destination = the oak bistro",
@@ -4432,9 +4426,7 @@
     "values": [
       "16:45",
       "the oak bistro",
-      "lammas land",
-      "fen causeway",
-      "park"
+      "sheeps green and lammas land park fen causeway"
     ],
     "belief_states": [
       "destination = the oak bistro",
@@ -4515,8 +4507,8 @@
     ],
     "values": [
       "17:00",
-      "friday",
       "7",
+      "friday",
       "norwich"
     ],
     "belief_states": [
@@ -4543,8 +4535,8 @@
     ],
     "values": [
       "17:00",
-      "friday",
       "7",
+      "friday",
       "norwich"
     ],
     "belief_states": [
@@ -4573,8 +4565,8 @@
     ],
     "values": [
       "17:00",
-      "friday",
       "7",
+      "friday",
       "norwich"
     ],
     "belief_states": [
@@ -4633,8 +4625,8 @@
     ],
     "values": [
       "09:15",
-      "thursday",
       "7",
+      "thursday",
       "stansted airport",
       "cambridge"
     ],
@@ -4661,8 +4653,8 @@
     ],
     "values": [
       "09:15",
-      "thursday",
       "7",
+      "thursday",
       "stansted airport",
       "cambridge"
     ],
@@ -4691,8 +4683,8 @@
     ],
     "values": [
       "09:15",
-      "thursday",
       "7",
+      "thursday",
       "stansted airport",
       "cambridge"
     ],
@@ -5094,8 +5086,8 @@
       "moderate",
       "6",
       "12:00",
-      "tuesday",
       "forward",
+      "tuesday",
       "the varsity restaurant",
       "centre",
       "international"
@@ -5129,8 +5121,8 @@
       "moderate",
       "6",
       "12:00",
-      "tuesday",
       "forward",
+      "tuesday",
       "the varsity restaurant",
       "centre",
       "international"
@@ -5191,8 +5183,8 @@
       "train"
     ],
     "values": [
-      "saturday",
       "15:00",
+      "saturday",
       "cambridge",
       "london liverpool street"
     ],
@@ -5217,8 +5209,8 @@
       "train"
     ],
     "values": [
-      "saturday",
       "15:00",
+      "saturday",
       "cambridge",
       "london liverpool street"
     ],
@@ -5577,9 +5569,9 @@
     ],
     "values": [
       "expensive",
-      "wednesday",
       "14:00",
       "5",
+      "wednesday",
       "east",
       "british"
     ],
@@ -5608,10 +5600,10 @@
     ],
     "values": [
       "expensive",
-      "wednesday",
       "14:00",
       "5",
       "13:00",
+      "wednesday",
       "east",
       "british"
     ],
@@ -5642,10 +5634,10 @@
     ],
     "values": [
       "expensive",
-      "wednesday",
       "14:00",
       "5",
       "13:00",
+      "wednesday",
       "east",
       "british"
     ],
@@ -5667,8 +5659,8 @@
       "train"
     ],
     "values": [
-      "sunday",
-      "18:00"
+      "18:00",
+      "sunday"
     ],
     "belief_states": [
       "day = sunday",
@@ -5685,8 +5677,8 @@
       "train"
     ],
     "values": [
-      "sunday",
       "18:00",
+      "sunday",
       "cambridge",
       "leicester"
     ],
@@ -5709,9 +5701,9 @@
       "train"
     ],
     "values": [
-      "sunday",
       "18:00",
       "7",
+      "sunday",
       "cambridge",
       "leicester"
     ],
@@ -5737,9 +5729,9 @@
       "train"
     ],
     "values": [
-      "sunday",
       "18:00",
       "7",
+      "sunday",
       "cambridge",
       "leicester"
     ],
@@ -5767,9 +5759,9 @@
       "train"
     ],
     "values": [
-      "sunday",
       "18:00",
       "7",
+      "sunday",
       "cambridge",
       "leicester"
     ],
@@ -5799,9 +5791,9 @@
       "train"
     ],
     "values": [
-      "sunday",
       "18:00",
       "7",
+      "sunday",
       "cambridge",
       "leicester"
     ],
@@ -5918,9 +5910,9 @@
     "values": [
       "expensive",
       "4",
-      "sunday",
       "3",
       "2",
+      "sunday",
       "gonville",
       "hotel",
       "centre"
@@ -5955,9 +5947,9 @@
     "values": [
       "expensive",
       "4",
-      "sunday",
       "3",
       "2",
+      "sunday",
       "gonville",
       "hotel",
       "centre"
@@ -5998,8 +5990,8 @@
       "train"
     ],
     "values": [
-      "friday",
       "14:45",
+      "friday",
       "ely",
       "cambridge"
     ],
@@ -6022,10 +6014,10 @@
       "train"
     ],
     "values": [
-      "friday",
       "14:45",
       "1",
       "3",
+      "friday",
       "ely",
       "cambridge"
     ],
@@ -6052,10 +6044,10 @@
       "train"
     ],
     "values": [
-      "friday",
       "14:45",
       "1",
       "3",
+      "friday",
       "ely",
       "cambridge"
     ],
@@ -6105,8 +6097,7 @@
     ],
     "values": [
       "12:45",
-      "cambridge",
-      "museum"
+      "cambridge and county folk museum"
     ],
     "belief_states": [
       "departure = cambridge and county folk museum",
@@ -6128,9 +6119,8 @@
     ],
     "values": [
       "12:45",
-      "cambridge",
-      "trinity college",
-      "museum"
+      "cambridge and county folk museum",
+      "trinity college"
     ],
     "belief_states": [
       "destination = trinity college",
@@ -6346,8 +6336,8 @@
     "values": [
       "expensive",
       "8",
-      "friday",
       "12:00",
+      "friday",
       "fitzbillies restaurant",
       "british",
       "centre"
@@ -6378,9 +6368,9 @@
     "values": [
       "expensive",
       "8",
-      "friday",
       "12:00",
       "11:00",
+      "friday",
       "fitzbillies restaurant",
       "british",
       "centre"
@@ -6413,9 +6403,9 @@
     "values": [
       "expensive",
       "8",
-      "friday",
       "12:00",
       "11:00",
+      "friday",
       "fitzbillies restaurant",
       "british",
       "centre"
@@ -6504,8 +6494,8 @@
     "values": [
       "expensive",
       "4",
-      "monday",
       "15:15",
+      "monday",
       "centre",
       "turkish"
     ],
@@ -6536,7 +6526,6 @@
     "values": [
       "expensive",
       "4",
-      "monday",
       "15:15",
       "saturday",
       "centre",
@@ -6571,9 +6560,8 @@
     "values": [
       "expensive",
       "4",
-      "monday",
       "15:15",
-      "saturday",
+      "monday",
       "centre",
       "turkish"
     ],
@@ -6608,7 +6596,6 @@
     "values": [
       "expensive",
       "4",
-      "monday",
       "15:15",
       "saturday",
       "centre",
@@ -6647,7 +6634,6 @@
     "values": [
       "expensive",
       "4",
-      "monday",
       "15:15",
       "saturday",
       "the meze bar",
@@ -6689,7 +6675,6 @@
     "values": [
       "expensive",
       "4",
-      "monday",
       "15:15",
       "saturday",
       "the meze bar",
@@ -7015,7 +7000,7 @@
       "hotel"
     ],
     "values": [
-      "hotel"
+      "lensfield hotel"
     ],
     "belief_states": [
       "name = lensfield hotel"
@@ -7034,7 +7019,7 @@
       "7",
       "3",
       "sunday",
-      "hotel"
+      "lensfield hotel"
     ],
     "belief_states": [
       "name = lensfield hotel",
@@ -7058,7 +7043,7 @@
       "7",
       "3",
       "sunday",
-      "hotel"
+      "lensfield hotel"
     ],
     "belief_states": [
       "name = lensfield hotel",
@@ -7114,8 +7099,8 @@
     ],
     "values": [
       "2",
-      "sunday",
       "13:30",
+      "sunday",
       "centre",
       "chinese"
     ],
@@ -7142,8 +7127,8 @@
     ],
     "values": [
       "2",
-      "sunday",
       "13:30",
+      "sunday",
       "centre",
       "chinese"
     ],
@@ -7173,8 +7158,8 @@
     ],
     "values": [
       "2",
-      "sunday",
       "13:30",
+      "sunday",
       "centre",
       "chinese"
     ],
@@ -7207,9 +7192,9 @@
     ],
     "values": [
       "2",
-      "sunday",
       "13:30",
       "12:30",
+      "sunday",
       "centre",
       "chinese"
     ],
@@ -7244,9 +7229,9 @@
     ],
     "values": [
       "2",
-      "sunday",
       "13:30",
       "12:30",
+      "sunday",
       "centre",
       "chinese"
     ],
@@ -7371,9 +7356,9 @@
     "values": [
       "free",
       "4",
-      "wednesday",
       "1",
       "5",
+      "wednesday",
       "hotel",
       "east"
     ],
@@ -7404,9 +7389,9 @@
     "values": [
       "free",
       "4",
-      "wednesday",
       "1",
       "5",
+      "wednesday",
       "hotel",
       "east"
     ],
@@ -7429,8 +7414,7 @@
       "taxi"
     ],
     "values": [
-      "ruskin",
-      "gallery"
+      "ruskin gallery"
     ],
     "belief_states": [
       "destination = ruskin gallery"
@@ -7447,9 +7431,8 @@
     ],
     "values": [
       "07:15",
-      "ruskin",
-      "saffron brasserie",
-      "gallery"
+      "ruskin gallery",
+      "saffron brasserie"
     ],
     "belief_states": [
       "leave = 07:15",
@@ -7470,9 +7453,8 @@
     ],
     "values": [
       "07:15",
-      "ruskin",
-      "saffron brasserie",
-      "gallery"
+      "ruskin gallery",
+      "saffron brasserie"
     ],
     "belief_states": [
       "leave = 07:15",
@@ -7539,8 +7521,8 @@
       "1",
       "4",
       "20:00",
-      "wednesday",
       "19:00",
+      "wednesday",
       "centre"
     ],
     "belief_states": [
@@ -7570,8 +7552,8 @@
       "1",
       "4",
       "20:00",
-      "wednesday",
       "19:00",
+      "wednesday",
       "centre"
     ],
     "belief_states": [
@@ -7603,8 +7585,8 @@
       "1",
       "4",
       "20:00",
-      "wednesday",
       "19:00",
+      "wednesday",
       "centre"
     ],
     "belief_states": [
@@ -8893,8 +8875,8 @@
     ],
     "values": [
       "03:00",
-      "wednesday",
       "14:00",
+      "wednesday",
       "cambridge",
       "london kings cross"
     ],
@@ -8922,9 +8904,9 @@
     ],
     "values": [
       "03:00",
-      "wednesday",
       "14:00",
       "1",
+      "wednesday",
       "cambridge",
       "london kings cross"
     ],
@@ -8956,9 +8938,9 @@
     ],
     "values": [
       "03:00",
-      "wednesday",
       "14:00",
       "1",
+      "wednesday",
       "cambridge",
       "london kings cross"
     ],
@@ -9027,8 +9009,8 @@
       "expensive",
       "3",
       "14:00",
-      "saturday",
       "13:00",
+      "saturday",
       "chinese"
     ],
     "belief_states": [
@@ -9057,8 +9039,8 @@
       "expensive",
       "3",
       "14:00",
-      "saturday",
       "13:00",
+      "saturday",
       "chinese"
     ],
     "belief_states": [
@@ -9089,8 +9071,8 @@
       "expensive",
       "3",
       "14:00",
-      "saturday",
       "13:00",
+      "saturday",
       "chinese"
     ],
     "belief_states": [
@@ -9151,8 +9133,8 @@
     "values": [
       "expensive",
       "8",
-      "wednesday",
       "15:30",
+      "wednesday",
       "centre"
     ],
     "belief_states": [
@@ -9181,8 +9163,8 @@
     "values": [
       "expensive",
       "8",
-      "wednesday",
       "15:30",
+      "wednesday",
       "centre"
     ],
     "belief_states": [
@@ -9213,8 +9195,8 @@
     "values": [
       "expensive",
       "8",
-      "wednesday",
       "15:30",
+      "wednesday",
       "centre"
     ],
     "belief_states": [
@@ -9247,8 +9229,8 @@
     "values": [
       "expensive",
       "8",
-      "wednesday",
       "15:30",
+      "wednesday",
       "centre"
     ],
     "belief_states": [
@@ -9269,6 +9251,7 @@
       "hotel"
     ],
     "values": [
+      "warkworth house",
       "hotel"
     ],
     "belief_states": [
@@ -9286,6 +9269,7 @@
     ],
     "values": [
       "tuesday",
+      "warkworth house",
       "hotel"
     ],
     "belief_states": [
@@ -9305,8 +9289,9 @@
       "hotel"
     ],
     "values": [
-      "tuesday",
       "3",
+      "tuesday",
+      "warkworth house",
       "hotel"
     ],
     "belief_states": [
@@ -9329,9 +9314,10 @@
       "hotel"
     ],
     "values": [
-      "tuesday",
       "3",
       "1",
+      "tuesday",
+      "warkworth house",
       "hotel"
     ],
     "belief_states": [
@@ -9357,9 +9343,10 @@
       "hotel"
     ],
     "values": [
-      "tuesday",
       "3",
       "1",
+      "tuesday",
+      "warkworth house",
       "hotel"
     ],
     "belief_states": [
@@ -9498,8 +9485,8 @@
       "train"
     ],
     "values": [
-      "friday",
-      "18:30"
+      "18:30",
+      "friday"
     ],
     "belief_states": [
       "leave = 18:30",
@@ -9516,8 +9503,8 @@
       "train"
     ],
     "values": [
-      "friday",
       "18:30",
+      "friday",
       "stevenage",
       "cambridge"
     ],
@@ -9540,9 +9527,9 @@
       "train"
     ],
     "values": [
-      "friday",
       "18:30",
       "8",
+      "friday",
       "stevenage",
       "cambridge"
     ],
@@ -9568,9 +9555,9 @@
       "train"
     ],
     "values": [
-      "friday",
       "18:30",
       "8",
+      "friday",
       "stevenage",
       "cambridge"
     ],
@@ -9698,8 +9685,8 @@
       "train"
     ],
     "values": [
-      "saturday",
       "12:30",
+      "saturday",
       "cambridge",
       "stevenage"
     ],
@@ -9724,8 +9711,8 @@
       "train"
     ],
     "values": [
-      "saturday",
       "12:30",
+      "saturday",
       "cambridge",
       "stevenage"
     ],
@@ -9752,8 +9739,8 @@
       "train"
     ],
     "values": [
-      "saturday",
       "12:30",
+      "saturday",
       "cambridge",
       "stevenage"
     ],
@@ -9783,8 +9770,8 @@
       "train"
     ],
     "values": [
-      "saturday",
       "12:30",
+      "saturday",
       "cambridge",
       "stevenage"
     ],
@@ -10048,8 +10035,8 @@
       "confused",
       "ahead",
       "4",
-      "tuesday",
       "3",
+      "tuesday",
       "guesthouse"
     ],
     "belief_states": [
@@ -10088,8 +10075,8 @@
       "confused",
       "ahead",
       "4",
-      "tuesday",
       "3",
+      "tuesday",
       "guesthouse"
     ],
     "belief_states": [
@@ -10130,8 +10117,8 @@
       "confused",
       "ahead",
       "4",
-      "tuesday",
       "3",
+      "tuesday",
       "guesthouse"
     ],
     "belief_states": [
@@ -10174,8 +10161,8 @@
       "confused",
       "ahead",
       "4",
-      "tuesday",
       "3",
+      "tuesday",
       "guesthouse"
     ],
     "belief_states": [
@@ -10220,8 +10207,8 @@
       "confused",
       "ahead",
       "4",
-      "tuesday",
       "3",
+      "tuesday",
       "guesthouse"
     ],
     "belief_states": [
@@ -10322,7 +10309,6 @@
       "moderate",
       "1",
       "4",
-      "friday",
       "wednesday",
       "hotel"
     ],
@@ -10358,7 +10344,6 @@
       "moderate",
       "1",
       "4",
-      "friday",
       "wednesday",
       "hotel"
     ],
@@ -10396,7 +10381,6 @@
       "moderate",
       "1",
       "4",
-      "friday",
       "wednesday",
       "hotel"
     ],
@@ -10819,8 +10803,8 @@
     "values": [
       "free",
       "2",
-      "thursday",
       "picky",
+      "thursday",
       "guesthouse",
       "north"
     ],
@@ -10854,7 +10838,6 @@
     "values": [
       "free",
       "2",
-      "thursday",
       "picky",
       "wednesday",
       "guesthouse",
@@ -10893,7 +10876,6 @@
     "values": [
       "free",
       "2",
-      "thursday",
       "picky",
       "wednesday",
       "guesthouse",
@@ -10934,7 +10916,6 @@
     "values": [
       "free",
       "2",
-      "thursday",
       "picky",
       "wednesday",
       "guesthouse",
@@ -10977,7 +10958,6 @@
     "values": [
       "free",
       "2",
-      "thursday",
       "picky",
       "wednesday",
       "guesthouse",
@@ -11022,8 +11002,8 @@
       "train"
     ],
     "values": [
-      "friday",
       "12:15",
+      "friday",
       "leicester"
     ],
     "belief_states": [
@@ -11044,8 +11024,8 @@
       "train"
     ],
     "values": [
-      "friday",
       "12:15",
+      "friday",
       "leicester",
       "cambridge"
     ],
@@ -11070,9 +11050,9 @@
       "train"
     ],
     "values": [
-      "friday",
       "12:15",
       "7",
+      "friday",
       "leicester",
       "cambridge"
     ],
@@ -11100,9 +11080,9 @@
       "train"
     ],
     "values": [
-      "friday",
       "12:15",
       "7",
+      "friday",
       "leicester",
       "cambridge"
     ],
@@ -11402,7 +11382,8 @@
     ],
     "values": [
       "13:45",
-      "royal spice"
+      "royal spice",
+      "kirkwood house"
     ],
     "belief_states": [
       "leave = 13:45",
@@ -11423,7 +11404,8 @@
     ],
     "values": [
       "13:45",
-      "royal spice"
+      "royal spice",
+      "kirkwood house"
     ],
     "belief_states": [
       "leave = 13:45",
@@ -11508,8 +11490,8 @@
     "values": [
       "moderate",
       "4",
-      "saturday",
       "16:30",
+      "saturday",
       "asian oriental",
       "centre"
     ],
@@ -11541,8 +11523,8 @@
     "values": [
       "moderate",
       "4",
-      "saturday",
       "16:30",
+      "saturday",
       "asian oriental",
       "centre"
     ],
@@ -11722,8 +11704,8 @@
     "values": [
       "free",
       "3",
-      "saturday",
       "2",
+      "saturday",
       "hotel"
     ],
     "belief_states": [
@@ -11758,9 +11740,9 @@
     "values": [
       "free",
       "3",
-      "saturday",
       "2",
       "1",
+      "saturday",
       "hotel"
     ],
     "belief_states": [
@@ -11797,9 +11779,9 @@
     "values": [
       "free",
       "3",
-      "saturday",
       "2",
       "1",
+      "saturday",
       "hotel"
     ],
     "belief_states": [
@@ -12265,8 +12247,8 @@
     ],
     "values": [
       "5",
-      "wednesday",
       "19:45",
+      "wednesday",
       "saigon city"
     ],
     "belief_states": [
@@ -12289,8 +12271,8 @@
     ],
     "values": [
       "5",
-      "wednesday",
       "19:45",
+      "wednesday",
       "saigon city"
     ],
     "belief_states": [
@@ -12395,6 +12377,7 @@
       "hotel"
     ],
     "values": [
+      "warkworth house",
       "hotel"
     ],
     "belief_states": [
@@ -12414,6 +12397,7 @@
       "3",
       "5",
       "thursday",
+      "warkworth house",
       "hotel"
     ],
     "belief_states": [
@@ -12437,8 +12421,8 @@
     "values": [
       "3",
       "5",
-      "thursday",
       "friday",
+      "warkworth house",
       "hotel"
     ],
     "belief_states": [
@@ -12464,8 +12448,8 @@
     "values": [
       "3",
       "5",
-      "thursday",
       "friday",
+      "warkworth house",
       "hotel"
     ],
     "belief_states": [
@@ -12525,8 +12509,8 @@
     "values": [
       "cheap",
       "7",
-      "tuesday",
       "11:45",
+      "tuesday",
       "spanish",
       "centre"
     ],
@@ -12556,8 +12540,8 @@
     "values": [
       "cheap",
       "7",
-      "tuesday",
       "11:45",
+      "tuesday",
       "spanish",
       "centre"
     ],
@@ -12589,8 +12573,8 @@
     "values": [
       "cheap",
       "7",
-      "tuesday",
       "11:45",
+      "tuesday",
       "spanish",
       "centre"
     ],
@@ -12800,8 +12784,8 @@
       "train"
     ],
     "values": [
-      "friday",
-      "19:00"
+      "19:00",
+      "friday"
     ],
     "belief_states": [
       "day = friday",
@@ -12818,8 +12802,8 @@
       "train"
     ],
     "values": [
-      "friday",
       "19:00",
+      "friday",
       "cambridge"
     ],
     "belief_states": [
@@ -12840,8 +12824,8 @@
       "train"
     ],
     "values": [
-      "friday",
       "19:00",
+      "friday",
       "cambridge",
       "stansted airport"
     ],
@@ -12866,8 +12850,8 @@
       "train"
     ],
     "values": [
-      "friday",
       "19:00",
+      "friday",
       "cambridge",
       "stansted airport"
     ],
@@ -12894,9 +12878,9 @@
       "train"
     ],
     "values": [
-      "friday",
       "19:00",
       "5",
+      "friday",
       "cambridge",
       "stansted airport"
     ],
@@ -12926,9 +12910,9 @@
       "train"
     ],
     "values": [
-      "friday",
       "19:00",
       "5",
+      "friday",
       "cambridge",
       "stansted airport"
     ],
@@ -13327,9 +13311,9 @@
       "train"
     ],
     "values": [
-      "saturday",
       "20:20",
       "close",
+      "saturday",
       "london kings cross",
       "cambridge"
     ],
@@ -13352,10 +13336,10 @@
       "train"
     ],
     "values": [
-      "saturday",
       "20:20",
       "close",
       "7",
+      "saturday",
       "london kings cross",
       "cambridge"
     ],
@@ -13382,10 +13366,10 @@
       "train"
     ],
     "values": [
-      "saturday",
       "20:20",
       "close",
       "7",
+      "saturday",
       "london kings cross",
       "cambridge"
     ],
@@ -13596,8 +13580,8 @@
       "train"
     ],
     "values": [
-      "sunday",
       "20:30",
+      "sunday",
       "cambridge",
       "broxbourne"
     ],
@@ -13620,8 +13604,8 @@
       "train"
     ],
     "values": [
-      "sunday",
       "20:30",
+      "sunday",
       "cambridge",
       "broxbourne"
     ],
@@ -13647,8 +13631,8 @@
       "train"
     ],
     "values": [
-      "sunday",
       "20:30",
+      "sunday",
       "cambridge",
       "broxbourne"
     ],
@@ -13688,9 +13672,9 @@
     "values": [
       "moderate",
       "fabulous",
-      "sunday",
       "18:30",
       "6",
+      "sunday",
       "the oak bistro",
       "british"
     ],
@@ -13718,9 +13702,9 @@
     "values": [
       "moderate",
       "fabulous",
-      "sunday",
       "18:30",
       "6",
+      "sunday",
       "the oak bistro",
       "british"
     ],
@@ -13856,8 +13840,8 @@
       "1",
       "8",
       "3",
-      "thursday",
       "forward",
+      "thursday",
       "cambridge",
       "guesthouse"
     ],
@@ -13894,8 +13878,8 @@
       "1",
       "8",
       "3",
-      "thursday",
       "forward",
+      "thursday",
       "cambridge",
       "guesthouse"
     ],
@@ -14038,8 +14022,8 @@
     ],
     "values": [
       "13:30",
-      "tuesday",
       "8",
+      "tuesday",
       "cambridge",
       "london liverpool street"
     ],
@@ -14066,8 +14050,8 @@
     ],
     "values": [
       "13:30",
-      "tuesday",
       "8",
+      "tuesday",
       "cambridge",
       "london liverpool street"
     ],
@@ -14174,8 +14158,8 @@
       "traditional",
       "2",
       "12:00",
-      "wednesday",
       "11:00",
+      "wednesday",
       "centre",
       "lebanese"
     ],
@@ -14208,8 +14192,8 @@
       "traditional",
       "2",
       "12:00",
-      "wednesday",
       "11:00",
+      "wednesday",
       "centre",
       "lebanese"
     ],
@@ -14475,8 +14459,8 @@
     ],
     "values": [
       "4",
-      "saturday",
       "3",
+      "saturday",
       "centre",
       "guesthouse"
     ],
@@ -14508,8 +14492,8 @@
     ],
     "values": [
       "4",
-      "saturday",
       "3",
+      "saturday",
       "centre",
       "guesthouse"
     ],
@@ -14543,9 +14527,9 @@
     ],
     "values": [
       "4",
-      "saturday",
       "3",
       "1",
+      "saturday",
       "centre",
       "guesthouse"
     ],
@@ -14581,9 +14565,9 @@
     ],
     "values": [
       "4",
-      "saturday",
       "3",
       "1",
+      "saturday",
       "centre",
       "hotel"
     ],
@@ -14621,9 +14605,9 @@
     ],
     "values": [
       "4",
-      "saturday",
       "3",
       "1",
+      "saturday",
       "centre",
       "hotel"
     ],
@@ -14663,10 +14647,10 @@
     ],
     "values": [
       "4",
-      "saturday",
       "3",
       "1",
       "5",
+      "saturday",
       "centre",
       "hotel"
     ],
@@ -14708,10 +14692,10 @@
     ],
     "values": [
       "4",
-      "saturday",
       "3",
       "1",
       "5",
+      "saturday",
       "centre",
       "hotel"
     ],
@@ -14898,8 +14882,8 @@
       "moderate",
       "free",
       "3",
-      "friday",
       "1",
+      "friday",
       "guesthouse",
       "north"
     ],
@@ -14936,8 +14920,8 @@
       "moderate",
       "free",
       "3",
-      "friday",
       "1",
+      "friday",
       "guesthouse",
       "north"
     ],
@@ -15054,9 +15038,9 @@
     ],
     "values": [
       "moderate",
-      "monday",
       "5",
       "12:15",
+      "monday",
       "east",
       "italian"
     ],
@@ -15088,9 +15072,9 @@
     ],
     "values": [
       "moderate",
-      "monday",
       "5",
       "12:15",
+      "monday",
       "east",
       "italian"
     ],
@@ -15157,9 +15141,8 @@
       "1",
       "cheap",
       "2",
-      "tuesday",
-      "wed",
       "5",
+      "wed",
       "centre"
     ],
     "belief_states": [
@@ -15190,9 +15173,8 @@
       "1",
       "cheap",
       "2",
-      "tuesday",
-      "wed",
       "5",
+      "wed",
       "centre"
     ],
     "belief_states": [
@@ -15431,8 +15413,8 @@
     ],
     "values": [
       "08:15",
-      "monday",
       "ready",
+      "monday",
       "cambridge",
       "broxbourne"
     ],
@@ -15565,7 +15547,6 @@
       "free",
       "1",
       "5",
-      "friday",
       "thursday",
       "hotel",
       "centre"
@@ -15601,8 +15582,6 @@
       "free",
       "1",
       "5",
-      "friday",
-      "thursday",
       "saturday",
       "hotel",
       "centre"
@@ -15640,8 +15619,6 @@
       "free",
       "1",
       "5",
-      "friday",
-      "thursday",
       "saturday",
       "hotel",
       "centre"
@@ -15681,8 +15658,6 @@
       "free",
       "1",
       "5",
-      "friday",
-      "thursday",
       "saturday",
       "hotel",
       "centre"
@@ -15816,8 +15791,8 @@
     "values": [
       "expensive",
       "2",
-      "sunday",
       "11:15",
+      "sunday",
       "italian",
       "south"
     ],
@@ -15847,8 +15822,8 @@
     "values": [
       "expensive",
       "2",
-      "sunday",
       "11:15",
+      "sunday",
       "italian",
       "south"
     ],
@@ -16087,9 +16062,8 @@
       "moderate",
       "free",
       "3",
-      "thursday",
-      "wed",
       "4",
+      "wed",
       "alpha-milton guest house",
       "guesthouse",
       "north"
@@ -16130,9 +16104,8 @@
       "moderate",
       "free",
       "3",
-      "thursday",
-      "wed",
       "4",
+      "wed",
       "alpha-milton guest house",
       "guesthouse",
       "north"
@@ -16283,8 +16256,8 @@
       "free",
       "4",
       "1",
-      "tuesday",
       "6",
+      "tuesday",
       "guesthouse"
     ],
     "belief_states": [
@@ -16315,8 +16288,8 @@
       "free",
       "4",
       "1",
-      "tuesday",
       "6",
+      "tuesday",
       "guesthouse"
     ],
     "belief_states": [
@@ -16349,8 +16322,8 @@
       "free",
       "4",
       "1",
-      "tuesday",
       "6",
+      "tuesday",
       "guesthouse"
     ],
     "belief_states": [
@@ -16493,8 +16466,8 @@
       "train"
     ],
     "values": [
-      "saturday",
       "19:30",
+      "saturday",
       "cambridge"
     ],
     "belief_states": [
@@ -16515,9 +16488,9 @@
       "train"
     ],
     "values": [
-      "saturday",
       "19:30",
       "6",
+      "saturday",
       "cambridge",
       "broxbourne"
     ],
@@ -16543,9 +16516,9 @@
       "train"
     ],
     "values": [
-      "saturday",
       "19:30",
       "6",
+      "saturday",
       "cambridge",
       "broxbourne"
     ],
@@ -16583,8 +16556,8 @@
       "train"
     ],
     "values": [
-      "thursday",
       "20:15",
+      "thursday",
       "cambridge",
       "bishops stortford"
     ],
@@ -16607,8 +16580,8 @@
       "train"
     ],
     "values": [
-      "thursday",
       "20:15",
+      "thursday",
       "cambridge",
       "bishops stortford"
     ],
@@ -16633,9 +16606,9 @@
       "train"
     ],
     "values": [
-      "thursday",
       "20:15",
       "7",
+      "thursday",
       "cambridge",
       "bishops stortford"
     ],
@@ -16663,9 +16636,9 @@
       "train"
     ],
     "values": [
-      "thursday",
       "20:15",
       "7",
+      "thursday",
       "cambridge",
       "bishops stortford"
     ],
@@ -16809,8 +16782,8 @@
       "cheap",
       "1",
       "4",
-      "wednesday",
       "18:30",
+      "wednesday",
       "the kohinoor",
       "centre",
       "indian"
@@ -16844,9 +16817,9 @@
       "cheap",
       "1",
       "4",
-      "wednesday",
       "18:30",
       "17:30",
+      "wednesday",
       "the kohinoor",
       "centre",
       "indian"
@@ -17397,8 +17370,8 @@
     "values": [
       "6",
       "16:15",
-      "saturday",
       "15:15",
+      "saturday",
       "italian",
       "east"
     ],
@@ -17431,8 +17404,8 @@
     "values": [
       "6",
       "16:15",
-      "saturday",
       "15:15",
+      "saturday",
       "italian",
       "east"
     ],
@@ -17472,8 +17445,8 @@
       "train"
     ],
     "values": [
-      "saturday",
       "11:30",
+      "saturday",
       "cambridge",
       "birmingham new street"
     ],
@@ -17611,8 +17584,8 @@
       "train"
     ],
     "values": [
-      "saturday",
       "13:45",
+      "saturday",
       "cambridge",
       "leicester"
     ],
@@ -17637,8 +17610,8 @@
       "train"
     ],
     "values": [
-      "saturday",
       "13:45",
+      "saturday",
       "cambridge",
       "leicester"
     ],
@@ -17665,8 +17638,8 @@
       "train"
     ],
     "values": [
-      "saturday",
       "13:45",
+      "saturday",
       "cambridge",
       "leicester"
     ],
@@ -17695,8 +17668,8 @@
       "train"
     ],
     "values": [
-      "saturday",
       "13:45",
+      "saturday",
       "cambridge",
       "leicester"
     ],
@@ -17939,9 +17912,8 @@
       "restaurant"
     ],
     "values": [
-      "modern",
       "moderate",
-      "european"
+      "modern european"
     ],
     "belief_states": [
       "food = modern european",
@@ -17958,11 +17930,10 @@
       "restaurant"
     ],
     "values": [
-      "modern",
       "moderate",
       "matter",
       "1",
-      "european",
+      "modern european",
       "centre"
     ],
     "belief_states": [
@@ -17983,15 +17954,14 @@
       "restaurant"
     ],
     "values": [
-      "modern",
       "moderate",
       "matter",
       "1",
       "6",
       "19:15",
       "saturday",
-      "european",
       "de luca cucina and bar",
+      "modern european",
       "centre"
     ],
     "belief_states": [
@@ -18018,15 +17988,14 @@
       "restaurant"
     ],
     "values": [
-      "modern",
       "moderate",
       "matter",
       "1",
       "6",
       "19:15",
       "saturday",
-      "european",
       "de luca cucina and bar",
+      "modern european",
       "centre"
     ],
     "belief_states": [
@@ -18212,8 +18181,8 @@
     ],
     "values": [
       "3",
-      "monday",
       "7",
+      "monday",
       "hotel"
     ],
     "belief_states": [
@@ -18242,9 +18211,9 @@
     ],
     "values": [
       "3",
-      "monday",
       "7",
       "1",
+      "monday",
       "hotel"
     ],
     "belief_states": [
@@ -18275,9 +18244,9 @@
     ],
     "values": [
       "3",
-      "monday",
       "7",
       "1",
+      "monday",
       "hotel"
     ],
     "belief_states": [
@@ -18378,7 +18347,6 @@
       "free",
       "1",
       "5",
-      "thursday",
       "friday",
       "east"
     ],
@@ -18413,7 +18381,6 @@
       "free",
       "1",
       "5",
-      "thursday",
       "friday",
       "east"
     ],
@@ -18436,8 +18403,8 @@
       "train"
     ],
     "values": [
-      "wednesday",
-      "12:30"
+      "12:30",
+      "wednesday"
     ],
     "belief_states": [
       "day = wednesday",
@@ -18454,8 +18421,8 @@
       "train"
     ],
     "values": [
-      "wednesday",
       "12:30",
+      "wednesday",
       "cambridge",
       "london liverpool street"
     ],
@@ -18478,9 +18445,9 @@
       "train"
     ],
     "values": [
-      "wednesday",
       "12:30",
       "7",
+      "wednesday",
       "cambridge",
       "london liverpool street"
     ],
@@ -18506,9 +18473,9 @@
       "train"
     ],
     "values": [
-      "wednesday",
       "12:30",
       "7",
+      "wednesday",
       "cambridge",
       "london liverpool street"
     ],
@@ -18697,8 +18664,8 @@
       "free",
       "cheap",
       "3",
-      "sunday",
       "nearby",
+      "sunday",
       "hotel"
     ],
     "belief_states": [
@@ -18736,9 +18703,9 @@
       "free",
       "cheap",
       "3",
-      "sunday",
       "nearby",
       "4",
+      "sunday",
       "hotel"
     ],
     "belief_states": [
@@ -18779,9 +18746,9 @@
       "free",
       "cheap",
       "3",
-      "sunday",
       "nearby",
       "4",
+      "sunday",
       "hotel"
     ],
     "belief_states": [
@@ -18824,9 +18791,9 @@
       "free",
       "cheap",
       "3",
-      "sunday",
       "nearby",
       "4",
+      "sunday",
       "hotel"
     ],
     "belief_states": [
@@ -19111,7 +19078,7 @@
       "saint catherines college"
     ],
     "belief_states": [
-      "destination = saint catharines college",
+      "destination = saint catherines college",
       "departure = a and b guest house"
     ]
   },
@@ -19130,7 +19097,7 @@
       "saint catherines college"
     ],
     "belief_states": [
-      "destination = saint catharines college",
+      "destination = saint catherines college",
       "departure = a and b guest house",
       "arrive = 06:00"
     ]
@@ -19152,7 +19119,7 @@
       "saint catherines college"
     ],
     "belief_states": [
-      "destination = saint catharines college",
+      "destination = saint catherines college",
       "departure = a and b guest house",
       "arrive = 06:00"
     ]
@@ -20008,8 +19975,8 @@
     "values": [
       "4",
       "3",
-      "friday",
       "8",
+      "friday",
       "guesthouse",
       "south"
     ],
@@ -20040,8 +20007,8 @@
     "values": [
       "4",
       "3",
-      "friday",
       "8",
+      "friday",
       "guesthouse",
       "south"
     ],
@@ -20177,8 +20144,8 @@
     ],
     "values": [
       "expensive",
-      "saturday",
       "15:00",
+      "saturday",
       "centre",
       "mediterranean"
     ],
@@ -20212,8 +20179,8 @@
     ],
     "values": [
       "expensive",
-      "saturday",
       "15:00",
+      "saturday",
       "centre",
       "mediterranean"
     ],
@@ -20249,8 +20216,8 @@
     ],
     "values": [
       "expensive",
-      "saturday",
       "15:00",
+      "saturday",
       "centre",
       "mediterranean"
     ],
@@ -20516,8 +20483,8 @@
       "train"
     ],
     "values": [
-      "sunday",
       "15:00",
+      "sunday",
       "cambridge",
       "birmingham new street"
     ],
@@ -20542,8 +20509,8 @@
       "train"
     ],
     "values": [
-      "sunday",
       "15:00",
+      "sunday",
       "cambridge",
       "birmingham new street"
     ],
@@ -20570,8 +20537,8 @@
       "train"
     ],
     "values": [
-      "sunday",
       "15:00",
+      "sunday",
       "cambridge",
       "birmingham new street"
     ],
@@ -20809,7 +20776,7 @@
       "taxi"
     ],
     "values": [
-      "gandhi"
+      "the gandhi"
     ],
     "belief_states": [
       "departure = the gandhi"
@@ -20826,7 +20793,7 @@
     ],
     "values": [
       "02:00",
-      "gandhi",
+      "the gandhi",
       "broxbourne train station"
     ],
     "belief_states": [
@@ -20848,7 +20815,7 @@
     ],
     "values": [
       "02:00",
-      "gandhi",
+      "the gandhi",
       "broxbourne train station"
     ],
     "belief_states": [
@@ -20872,7 +20839,7 @@
     ],
     "values": [
       "02:00",
-      "gandhi",
+      "the gandhi",
       "broxbourne train station"
     ],
     "belief_states": [

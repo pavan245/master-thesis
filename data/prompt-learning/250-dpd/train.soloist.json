@@ -16037,7 +16037,7 @@
     ],
     "belief_states": [
       "destination = pizza hut fen ditton",
-      "departure = saint catharines college"
+      "departure = saint catherines college"
     ]
   },
   {
@@ -16056,7 +16056,7 @@
     "belief_states": [
       "leave = 11:45",
       "destination = pizza hut fen ditton",
-      "departure = saint catharines college"
+      "departure = saint catherines college"
     ]
   },
   {
@@ -16077,7 +16077,7 @@
     "belief_states": [
       "leave = 11:45",
       "destination = pizza hut fen ditton",
-      "departure = saint catharines college"
+      "departure = saint catherines college"
     ]
   },
   {
@@ -32656,7 +32656,7 @@
       "taxi"
     ],
     "belief_states": [
-      "departure = saint catharines college"
+      "departure = saint catherines college"
     ]
   },
   {
@@ -32669,7 +32669,7 @@
       "taxi"
     ],
     "belief_states": [
-      "departure = saint catharines college",
+      "departure = saint catherines college",
       "arrive = 01:15"
     ]
   },
@@ -32686,7 +32686,7 @@
     ],
     "belief_states": [
       "destination = loch fyne",
-      "departure = saint catharines college",
+      "departure = saint catherines college",
       "arrive = 01:15"
     ]
   },
@@ -32705,7 +32705,7 @@
     ],
     "belief_states": [
       "destination = loch fyne",
-      "departure = saint catharines college",
+      "departure = saint catherines college",
       "arrive = 01:15"
     ]
   },
@@ -38563,7 +38563,7 @@
       "taxi"
     ],
     "belief_states": [
-      "departure = saint catharines college"
+      "departure = saint catherines college"
     ]
   },
   {
@@ -38577,7 +38577,7 @@
     ],
     "belief_states": [
       "destination = rosas bed and breakfast",
-      "departure = saint catharines college"
+      "departure = saint catherines college"
     ]
   },
   {
@@ -38594,7 +38594,7 @@
     "belief_states": [
       "leave = 13:00",
       "destination = rosas bed and breakfast",
-      "departure = saint catharines college"
+      "departure = saint catherines college"
     ]
   },
   {
@@ -38613,7 +38613,7 @@
     "belief_states": [
       "leave = 13:00",
       "destination = rosas bed and breakfast",
-      "departure = saint catharines college"
+      "departure = saint catherines college"
     ]
   },
   {
