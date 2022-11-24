@@ -1570,7 +1570,6 @@
     ],
     "values": [
       "european",
-      "afghan",
       "north"
     ],
     "belief_states": [
@@ -1591,7 +1590,6 @@
     ],
     "values": [
       "european",
-      "afghan",
       "north"
     ],
     "belief_states": [
@@ -1614,7 +1612,6 @@
     ],
     "values": [
       "european",
-      "afghan",
       "north"
     ],
     "belief_states": [
@@ -4135,7 +4132,7 @@
       "taxi"
     ],
     "values": [
-      "night club"
+      "soul tree nightclub"
     ],
     "belief_states": [
       "destination = soul tree nightclub"
@@ -4152,7 +4149,7 @@
     ],
     "values": [
       "15:30",
-      "night club"
+      "soul tree nightclub"
     ],
     "belief_states": [
       "leave = 15:30",
@@ -4172,7 +4169,7 @@
     ],
     "values": [
       "15:30",
-      "night club"
+      "soul tree nightclub"
     ],
     "belief_states": [
       "leave = 15:30",
@@ -4195,7 +4192,7 @@
     "values": [
       "15:30",
       "tenpin",
-      "night club"
+      "soul tree nightclub"
     ],
     "belief_states": [
       "leave = 15:30",
@@ -4221,7 +4218,7 @@
     "values": [
       "15:30",
       "tenpin",
-      "night club"
+      "soul tree nightclub"
     ],
     "belief_states": [
       "leave = 15:30",
@@ -4249,7 +4246,7 @@
     "values": [
       "15:30",
       "tenpin",
-      "night club"
+      "soul tree nightclub"
     ],
     "belief_states": [
       "leave = 15:30",
@@ -16345,8 +16342,7 @@
     "values": [
       "expensive",
       "1",
-      "european",
-      "german"
+      "european"
     ],
     "belief_states": [
       "food = european",
@@ -16370,8 +16366,7 @@
       "5",
       "15:00",
       "saturday",
-      "european",
-      "german"
+      "european"
     ],
     "belief_states": [
       "food = european",
@@ -16401,8 +16396,7 @@
       "5",
       "15:00",
       "saturday",
-      "european",
-      "german"
+      "european"
     ],
     "belief_states": [
       "food = european",

@@ -219,6 +219,7 @@ fore
 former
 formerly
 forth
+forward
 four
 from
 fun

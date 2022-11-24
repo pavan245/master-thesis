@@ -5086,7 +5086,6 @@
       "moderate",
       "6",
       "12:00",
-      "forward",
       "tuesday",
       "the varsity restaurant",
       "centre",
@@ -5121,7 +5120,6 @@
       "moderate",
       "6",
       "12:00",
-      "forward",
       "tuesday",
       "the varsity restaurant",
       "centre",
@@ -13840,7 +13838,6 @@
       "1",
       "8",
       "3",
-      "forward",
       "thursday",
       "cambridge",
       "guesthouse"
@@ -13878,7 +13875,6 @@
       "1",
       "8",
       "3",
-      "forward",
       "thursday",
       "cambridge",
       "guesthouse"
@@ -16784,7 +16780,7 @@
       "4",
       "18:30",
       "wednesday",
-      "the kohinoor",
+      "kohinoor",
       "centre",
       "indian"
     ],
@@ -16820,7 +16816,7 @@
       "18:30",
       "17:30",
       "wednesday",
-      "the kohinoor",
+      "kohinoor",
       "centre",
       "indian"
     ],
@@ -18932,7 +18928,7 @@
     "values": [
       "12:15",
       "golden house",
-      "night club"
+      "soul tree nightclub"
     ],
     "belief_states": [
       "leave = 12:15",
@@ -18954,7 +18950,7 @@
     "values": [
       "12:15",
       "golden house",
-      "night club"
+      "soul tree nightclub"
     ],
     "belief_states": [
       "leave = 12:15",
@@ -19027,7 +19023,6 @@
     ],
     "values": [
       "05:15",
-      "forward",
       "restaurant",
       "two two",
       "williams art and antiques"
@@ -19055,7 +19050,6 @@
     ],
     "values": [
       "05:15",
-      "forward",
       "restaurant",
       "two two",
       "williams art and antiques"
