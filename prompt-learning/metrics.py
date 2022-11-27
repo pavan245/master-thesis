@@ -27,7 +27,7 @@ class PromptDSTEvaluator:
             raise ValueError('Length mismatch!')
 
         # keep a count for computing JGA
-        correctly_predicted, total_turns = 0, 0
+        correctly_generated, total_turns = 0, 0
 
         for truth, generated in zip(self.true_states_list, self.gen_states_list):
             total_turns += 1
@@ -41,9 +41,46 @@ class PromptDSTEvaluator:
                     has_wrong_slot_value = True
                     break
             if not has_wrong_slot_value:
-                correctly_predicted += 1
+                correctly_generated += 1
 
-        jga_score = (correctly_predicted / total_turns) * 100
+        jga_score = round((correctly_generated / total_turns) * 100, 2)
         if not no_print:
-            print('Joint Goal Accuracy = ', jga_score)
+            print('Joint Goal Accuracy (JGA) = ', jga_score)
         return jga_score
+
+    def compute_jga_for_correct_values(self, no_print=False):
+        if not no_print:
+            print('Computing Joint Goal Accuracy metric only where values are extracted correctly!')
+
+        if len(self.true_states_list) != len(self.gen_states_list):
+            raise ValueError('Length mismatch!')
+
+        # keep a count for computing JGA
+        correctly_generated, total_turns = 0, 0
+
+        for truth, generated in zip(self.true_states_list, self.gen_states_list):
+            total_turns += 1
+
+            # compare the extracted values with true state values
+            # use only the correctly extracted values while computing JGA*
+            extracted_values = list(generated.values())
+            true_values = list(truth.values())
+
+            correct_values = list(set(true_values).intersection(extracted_values))
+            # if no extracted correct values, then continue
+            if len(correct_values) <= 0:
+                continue
+
+            has_wrong_slot_value = False
+            for slot, value in truth.items():
+                if value in correct_values:
+                    if slot not in generated or truth[slot] != generated[slot]:
+                        has_wrong_slot_value = True
+                        break
+            if not has_wrong_slot_value:
+                correctly_generated += 1
+
+        jga_star = round((correctly_generated / total_turns) * 100, 2)
+        if not no_print:
+            print('Joint Goal Accuracy* (JGA*) = ', jga_star)
+        return jga_star

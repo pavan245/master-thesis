@@ -169,14 +169,18 @@ def main():
 
         # add true belief states & generated belief states to outputs
         outputs.append({"history": history,
+                        "extracted_values": item['values'],
                         "true_states": true_states,
                         "gen_states": gen_states})
 
         # add true & generated belief states to evaluator for computing JGA
         evaluator.add_data_item(true_states.copy(), gen_states.copy())
 
+    progress.close()
     # compute JGA & print results
     evaluator.compute_joint_goal_accuracy()
+    # compute JGA* & print results (JGA* -> consider values that are extracted correctly)
+    evaluator.compute_jga_for_correct_values()
 
     # output file extension (for prompt ensemble & answered prompts)
     out_ext = "_pe" if args.with_prompt_ensemble else ""

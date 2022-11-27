@@ -110,7 +110,7 @@ def main():
     # set the model in training mode
     model.train()
 
-    tqdm.write(str('Training starts now... [with_prompt_ensemble = '+str(args.with_prompt_ensemble)+']'))
+    tqdm.write(str('Training starts now... [with_prompt_ensemble = ' + str(args.with_prompt_ensemble) + ']'))
 
     validation_summary = {
         'validation_with_true_values': True
@@ -178,8 +178,8 @@ def main():
                 loss_count = 0
 
         # Save the model after finishing an epoch
-        epoch_str = "{:02d}".format(epoch + 1)
-        output_dir = os.path.join(args.save_model_dir, '{}-{}'.format("epoch", epoch_str))
+        epoch_str = "epoch-{:02d}".format(epoch + 1)
+        output_dir = os.path.join(args.save_model_dir, epoch_str)
         if not os.path.exists(output_dir):
             os.makedirs(output_dir)
         # save training args for each epoch (useful when testing/generating)
@@ -196,7 +196,7 @@ def main():
         # if validation file is provided, run evaluation here (after each epoch)
         if args.validation_file and validation_data is not None:
 
-            tqdm.write(str('Validation In Progress...[with_prompt_ensemble = '+str(args.with_prompt_ensemble)+']'))
+            tqdm.write(str('Validation In Progress...[with_prompt_ensemble = ' + str(args.with_prompt_ensemble) + ']'))
 
             # set tqdm progress bars for testing progress
             validation_progress = tqdm(total=validation_data.len(), desc="Validation", leave=False)
@@ -280,7 +280,15 @@ def save_args(save_dir, args):
         os.makedirs(save_dir)
     args_file = os.path.join(save_dir, 'args.json')
     args_dict = vars(args)
-    args_dict['prompt_templates'] = PROMPT_TEMPLATES
+    # save prompt templates used for training & inference
+    prompt_templates = PROMPT_TEMPLATES.copy()
+    if not args.with_inverse_prompt:
+        prompt_templates.pop(TYPE_INVERSE_PROMPT)
+    if args.with_prompt_ensemble:
+        prompt_templates.pop(TYPE_VALUE_BASED_PROMPT)
+    else:
+        prompt_templates.pop(TYPE_PROMPT_ENSEMBLE)
+    args_dict['prompt_templates'] = prompt_templates
     json.dump(args_dict, open(args_file, "w"), indent=2)
 
 
@@ -314,25 +322,52 @@ def train_prompting(args, history, slot_value_pair, prompt_type, tokenizer, mode
     # model outputs
     outputs = model(**encoded_prompt)
 
-    # get last token logits [-2 -> for last but one item]
-    logits = outputs.logits[:, -2, :]
+    if prompt_type == TYPE_INVERSE_PROMPT:
+        # value ids
+        value_ids = tokenizer.encode(slot_value_pair[1], return_tensors="pt", add_prefix_space=True)
+        flipped_value_ids = torch.flip(value_ids, dims=[1])
+        flipped_logits = torch.flip(outputs.logits, dims=[1])
 
-    # softmax probabilities
-    probs = torch.nn.functional.softmax(logits, dim=-1)
+        index = 1
+        # iterate through the value ids and compute loss (combined probability)
+        total_prob = None
+        for item in flipped_value_ids[0]:
+            token_logits = flipped_logits[:, index, :]
+            index += 1
 
-    # last token generation probability
-    last_token_prob = torch.gather(probs, 1, last_token).squeeze(-1)
-    loss = torch.negative(torch.log(last_token_prob))
+            # softmax probabilities
+            probs = torch.nn.functional.softmax(token_logits, dim=-1)
 
-    # generated word -> the one with the highest probability
-    generated_word = None
+            # this token generation probability
+            token_prob = torch.gather(probs, 1, torch.tensor([[item]], device=device)).squeeze(-1)
+            # multiply the probabilities for each word in belief state value
+            if total_prob is None:
+                total_prob = token_prob
+            else:
+                total_prob *= token_prob
+
+        loss = torch.negative(torch.log(total_prob))
+        # return loss and 'None' for generated values
+        return loss, None
+
+    # loss for slot generation using value-based prompt & the generated slot
     if prompt_type == TYPE_VALUE_BASED_PROMPT:
-        # find the token with the highest probability, this will be the generated word
+        # get last token logits [-2 -> for last but one item]
+        logits = outputs.logits[:, -2, :]
+
+        # softmax probabilities
+        probs = torch.nn.functional.softmax(logits, dim=-1)
+
+        # last token generation probability
+        last_token_prob = torch.gather(probs, 1, last_token).squeeze(-1)
+        loss = torch.negative(torch.log(last_token_prob))
+
+        # generated word -> the one with the highest probability
         gen_word_token = torch.argmax(logits, dim=-1)
         generated_word = tokenizer.decode(gen_word_token, skip_special_tokens=True).strip()
 
-    # loss is the log of probability
-    return loss, generated_word
+        # loss is the log of probability
+        return loss, generated_word
 
 
 def train_prompt_ensemble(history, slot_value_pair, prompt_type, tokenizer, model, device):
