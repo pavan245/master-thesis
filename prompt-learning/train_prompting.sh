@@ -50,9 +50,9 @@ echo "Trained Models (epochs) will be saved in ${SAVE_DIR}"
 
 # different number of epoch for different training sets
 if [ "$data_split" = "5-dpd" ] || [ "$data_split" = "10-dpd" ]; then
-  epochs=5
+  epochs=7
 else
-  epochs=8
+  epochs=10
 fi
 
 python prompt_train.py \
