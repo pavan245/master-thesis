@@ -6,13 +6,18 @@ TYPE_PROMPT_ENSEMBLE = "prompt-ensemble"
 
 PROMPT_WEIGHT = 0.25
 
+INVERSE_PROMPTS = {
+    "i1": "belief states: $slot = $value",
+    "i2": "belief states: slot = $slot, value = $value",
+}
+
 PROMPT_TEMPLATES = {
     "value-based": {
         "training": "belief states: value = $value, slot = $slot",
         "generate": "belief states: value = $value, slot ="
     },
     "inverse-prompt": {
-        "training": "belief states: $slot = $value",
+        "training": INVERSE_PROMPTS["i2"],
     },
     "prompt-ensemble": {
         "training": {

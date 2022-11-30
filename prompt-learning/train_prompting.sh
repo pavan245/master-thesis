@@ -49,10 +49,11 @@ SAVE_DIR="${SAVED_MODELS_PROMPT}"/"${experiment_folder}"
 echo "Trained Models (epochs) will be saved in ${SAVE_DIR}"
 
 # different number of epoch for different training sets
+# when using prompt ensemble for training, preferably use more number of epochs.
 if [ "$data_split" = "5-dpd" ] || [ "$data_split" = "10-dpd" ]; then
-  epochs=7
+  epochs=5
 else
-  epochs=10
+  epochs=8
 fi
 
 python prompt_train.py \
