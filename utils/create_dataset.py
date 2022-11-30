@@ -41,7 +41,8 @@ CORRECTIONS = {
     "alexander": "alexander bed and breakfast",
     "ian hong house": "lan hong house",
     "saint catharines college": "saint catherines college",
-    "gandhi": "the gandhi"
+    "gandhi": "the gandhi",
+    "cambridge punte": "cambridge punter"
 }
 
 

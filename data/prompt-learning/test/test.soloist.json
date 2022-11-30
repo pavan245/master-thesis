@@ -8159,7 +8159,7 @@
     ],
     "values": [
       "17:30",
-      "cambridge"
+      "cambridge punter"
     ],
     "belief_states": [
       "destination = cambridge punter",
@@ -8177,7 +8177,7 @@
     ],
     "values": [
       "17:30",
-      "cambridge",
+      "cambridge punter",
       "cambridge punter",
       "city stop restaurant"
     ],
@@ -8199,7 +8199,7 @@
     ],
     "values": [
       "17:30",
-      "cambridge",
+      "cambridge punter",
       "cambridge punter",
       "city stop restaurant"
     ],
@@ -8224,7 +8224,7 @@
     ],
     "values": [
       "17:30",
-      "cambridge",
+      "cambridge punter",
       "cambridge punter",
       "city stop restaurant"
     ],
@@ -8251,7 +8251,7 @@
     ],
     "values": [
       "17:30",
-      "cambridge",
+      "cambridge punter",
       "cambridge punter",
       "city stop restaurant"
     ],
@@ -12288,9 +12288,8 @@
       "taxi"
     ],
     "values": [
-      "arbury lodge",
-      "whale of a time",
-      "guesthouse"
+      "arbury lodge guesthouse",
+      "whale of a time"
     ],
     "belief_states": [
       "destination = whale of a time",
@@ -12308,9 +12307,8 @@
     ],
     "values": [
       "13:00",
-      "arbury lodge",
-      "whale of a time",
-      "guesthouse"
+      "arbury lodge guesthouse",
+      "whale of a time"
     ],
     "belief_states": [
       "leave = 13:00",
@@ -12331,9 +12329,8 @@
     ],
     "values": [
       "13:00",
-      "arbury lodge",
-      "whale of a time",
-      "guesthouse"
+      "arbury lodge guesthouse",
+      "whale of a time"
     ],
     "belief_states": [
       "leave = 13:00",
@@ -12357,9 +12354,8 @@
     "values": [
       "13:00",
       "fantastic",
-      "arbury lodge",
-      "whale of a time",
-      "guesthouse"
+      "arbury lodge guesthouse",
+      "whale of a time"
     ],
     "belief_states": [
       "leave = 13:00",
