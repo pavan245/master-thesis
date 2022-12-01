@@ -50,10 +50,10 @@ class PromptDSTEvaluator:
 
     def compute_jga_for_correct_values(self, no_print=False):
         if not no_print:
-            print('Computing Joint Goal Accuracy metric only where values are extracted correctly!')
+            print('Computing Joint Goal Accuracy metric for the values that are extracted correctly! (turn-level)')
 
         if len(self.true_states_list) != len(self.gen_states_list):
-            raise ValueError('Length mismatch!')
+            raise ValueError('Unable to compute the metric. Length mismatch in the outputs!')
 
         # keep a count for computing JGA
         correctly_generated, total_turns = 0, 0

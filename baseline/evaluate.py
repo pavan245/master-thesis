@@ -119,7 +119,7 @@ class BaselineDSTEvaluator:
         print('Evaluation :: Joint Goal Accuracy = ', (correctly_predicted / total_turns) * 100)
 
 
-evaluator = BaselineDSTEvaluator('../outputs/baseline/50-dpd/checkpoint-55000/output_test.json',
+evaluator = BaselineDSTEvaluator('../outputs/baseline/50-dpd/output_test.json',
                                  '../data/baseline/test/test.soloist.json')
 predicted_belief_states = evaluator.parse_prediction_belief_states()
 true_belief_states = evaluator.parse_true_belief_states()

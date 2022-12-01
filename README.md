@@ -231,24 +231,25 @@ Example: `sh test_prompting.sh -m 50-dpd/experiment-20221003T172424/epoch-09`
 The generated belief states (outputs) are saved under `OUTPUTS_DIR_PROMPT` folder. Some of the best outputs are uploaded to this repository and can be found under [outputs](outputs) folder. 
 
 ### Prompting Evaluation  
-The standard Joint Goal Accuracy (JGA) is used to evaluate the belief predictions. 
+The standard Joint Goal Accuracy (**JGA**) is used to evaluate the belief state predictions. In order to exclude the influence of wrongly extracted values, **JGA*** is computed only for values that are extracted correctly at each turn.
   
-Edit the [evaluate.py](prompt-learning/evaluate.py) to set the predictions output file before running the evaluation 
+The [evaluate.py](prompt-learning/evaluate.py) file can be used to verify the below JGA scores.
 ```shell  
-python evaluate.py
+cd prompt-learning
+python evaluate.py -o path/to/outputs/file
 ```  
 
 ### Results from prompt-based belief state generations
-|data-split| JGA* |  
-|--|:--:|  
-| 5-dpd | //TODO |  
-| 10-dpd | //TODO |  
-| 50-dpd | //TODO |  
-| 100-dpd | //TODO |  
-| 125-dpd | //TODO |  
-| 250-dpd | //TODO |
+|data-split| JGA | JGA* |  
+|--|:--:|:--:|  
+| 5-dpd | 30.66 | 71.04 |  
+| 10-dpd | 42.65 | 86.43 |  
+| 50-dpd | 47.06 | 91.63 |  
+| 100-dpd | 47.74 | 92.31 |  
+| 125-dpd | 46.49 | 91.86 |  
+| 250-dpd | 47.06 | 92.08 |  
 
-// TODO :: Add prompt-based outputs and results in the above table
+> **Note:** All the generated output files for the above reported results are available in the repository. Check [outputs/prompt-learning](outputs/prompt-learning) directory to see the output JSON files for each data-split.
 
 ## Multi-prompt Learning Experiments
 
