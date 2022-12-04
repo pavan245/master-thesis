@@ -10,6 +10,7 @@ from dataset import PromptDstDataset
 from tqdm.auto import tqdm
 from prompt_utils import get_value_based_prompt
 from prompt_utils import get_ensemble_prompts
+from prompt_utils import get_answered_prompts
 from metrics import PromptDSTEvaluator
 from datetime import datetime
 
@@ -54,9 +55,13 @@ def generate_slot_with_prompt_ensemble(args, history, value, tokenizer, model, d
 
     gen_probs, gen_words = [], []
 
+    answered_prompts = ''
+    if args.with_answered_prompts:
+        answered_prompts = get_answered_prompts()
+
     for prompt in prompts:
         # combine history and prompt
-        prompt = history + prompt
+        prompt = answered_prompts + history + prompt
 
         # encode the history & prompt
         encoded_prompt = tokenizer(prompt, return_tensors="pt")

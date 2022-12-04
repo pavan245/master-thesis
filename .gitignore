@@ -188,3 +188,5 @@ corenlp-dir
 *.props
 prompt-learning/testing.py
 testing.py
+analysis
+analysis.py

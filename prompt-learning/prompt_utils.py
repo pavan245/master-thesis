@@ -35,6 +35,27 @@ PROMPT_TEMPLATES = {
     }
 }
 
+ANSWERED_PROMPTS = """
+history: 
+user : i need to be picked up from city centre after 16:30.\n 
+belief states: 
+value = city centre, slot = departure 
+value = 16:30, slot = leave 
+
+history: 
+user : hi, i need to leave from frankfurt airport. can you find me a train after 20:15 ?\n
+belief states: 
+value = frankfurt airport, slot = departure 
+value = 20:15, slot = leave 
+
+history: 
+user : i need a taxi at 8:30 to go from city centre to university.\n 
+belief states: 
+value = city centre, slot = departure 
+value = university, slot = destination
+value = 8:30, slot = leave 
+"""
+
 
 def get_prompt_for_training(typ, slot_value):
     template = PROMPT_TEMPLATES[typ]['training']
@@ -62,3 +83,7 @@ def get_ensemble_prompts(value):
         template = Template(template_str)
         prompt_list.append(template.substitute(value=value))
     return prompt_list
+
+
+def get_answered_prompts():
+    return ANSWERED_PROMPTS
