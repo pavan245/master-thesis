@@ -1,16 +1,23 @@
-\documentclass[a4paper, leqno, 12pt]{article}
+\documentclass[a4paper, 12pt]{article}
 \usepackage[paper=a4paper,left=3cm, right=3cm]{geometry}
 \usepackage[utf8]{inputenc}
 \usepackage{color}
 \usepackage[english]{babel}
+\usepackage{csquotes}
 \usepackage{caption}
 \usepackage{subcaption}
 \usepackage{array}
 \usepackage{graphicx}
+\usepackage{makecell}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue, allcolors=blue]{hyperref}
 \usepackage{natbib}
 %% You can change the Bibliographic styles here
 \bibliographystyle{plainnat}
+
+%% TODO :: remove DRAFT watermark
+\usepackage[firstpageonly]{draftwatermark}
+\SetWatermarkText{DRAFT}
+\SetWatermarkScale{4}
 
 \renewcommand{\baselinestretch}{1.3}
 \parskip = \medskipamount
@@ -95,14 +102,15 @@
 %% You can add/modify/delete the below sections according to your needs
 %% If the below sections are modified, the files should match exactly
 \input{sections/00_statement}
-
 \newpage
+
+%% abstract
+\input{sections/01_abstract}
 
 %% add table of contents here
 \tableofcontents
 \newpage
 
-\input{sections/01_abstract}
 \input{sections/02_intro}
 \input{sections/03_background}
 \input{sections/04_methods}

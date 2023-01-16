@@ -86,10 +86,10 @@ class PromptDstDataset:
             true_values = collections.Counter([value for _, value in item['belief_states']])
             if extracted_values == true_values:
                 correct_turns += 1
-            else:
-                print('Extracted: ', extracted_values.keys())
-                print('True Values: ', true_values.keys())
-                print("")
+            # else:
+            #     print('Extracted: ', extracted_values.keys())
+            #     print('True Values: ', true_values.keys())
+            #     print("")
             for key in true_values:
                 if key in extracted_values \
                         and true_values[key] == extracted_values[key]:

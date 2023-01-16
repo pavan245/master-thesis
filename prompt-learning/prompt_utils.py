@@ -35,25 +35,9 @@ PROMPT_TEMPLATES = {
     }
 }
 
+# TODO add the final set of answered prompts
 ANSWERED_PROMPTS = """
-history: 
-user : i need to be picked up from city centre after 16:30.\n 
-belief states: 
-value = city centre, slot = departure 
-value = 16:30, slot = leave 
 
-history: 
-user : hi, i need to leave from frankfurt airport. can you find me a train after 20:15 ?\n
-belief states: 
-value = frankfurt airport, slot = departure 
-value = 20:15, slot = leave 
-
-history: 
-user : i need a taxi at 8:30 to go from city centre to university.\n 
-belief states: 
-value = city centre, slot = departure 
-value = university, slot = destination
-value = 8:30, slot = leave 
 """
 
 
