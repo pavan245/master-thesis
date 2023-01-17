@@ -111,17 +111,17 @@ Table \ref{table:11} shows the results of prompt augmentation under few-shot set
 \hline
 \textbf{\makecell{Data split (\# dialogs)}} & \textbf{JGA}  & \textbf{JGA*}\\
 \hline
-\textsl{5-dpd} (25) & --- & --- \\
+\textsl{5-dpd} (25) & 27.8 & 68.1 \\
 \hline
-\textsl{10-dpd} (50) & --- & ---  \\
+\textsl{10-dpd} (50) & 38.91 & 74.43  \\
 \hline
-\textsl{50-dpd} (250) & --- & --- \\
+\textsl{50-dpd} (250) & 39.52 & 82.81 \\
 \hline
-\textsl{100-dpd} (500) & --- & --- \\
+\textsl{100-dpd} (500) & \textbf{42.42} & \textbf{83.71} \\
 \hline
-\textsl{125-dpd} (625) & --- & --- \\
+\textsl{125-dpd} (625) & 40.16 & 82.92 \\
 \hline
-\textsl{250-dpd} (1125) & --- & --- \\
+\textsl{250-dpd} (1125) & 41.52 & 85.07 \\
 \hline
 \end{tabular}
 \endgroup
@@ -129,4 +129,6 @@ Table \ref{table:11} shows the results of prompt augmentation under few-shot set
 \label{table:11}
 \end{table}
 
-\newpage
+Prompt augmentation (also called \textit{demonstration learning}) provides additional context to the language models in the form of \textquote{\textsl{answered prompts}} at inference time. The hand-crafted answered prompts are supposed to help the language model understand the DST task better and generate accurate responses. Table \ref{table:11} shows the experimental results from the prompt augmentation method. Results show that the demonstration learning struggled to generate the belief states accurately. The performance is inadequate across all data splits when compared to other prompt-based methods. Only a limited number of answered prompts can be provided to the GPT-2 LM due to the max input sequence length of 1024, which led to bias during the slot generation process.
+
+\paragraph{} Overall, the multi-prompt methods (prompt ensembling and prompt augmentation) struggled to improve the performance of the DST task. However, the prompt ensembling approach with multiple value-based prompts showed minor improvements over a single value-based prompt. 
