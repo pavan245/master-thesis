@@ -50,12 +50,9 @@
 
 % Thesis Supervisor
 \newcommand{\supervisor}{Prof. Dr. Thang Vu}
-\newcommand{\supervisorEmail}{thang.vu@ims.uni-stuttgart.de}
 
-%% 2nd supervisor/examiner details here
-%%
-%%
-
+%% 2nd examiner details here
+\newcommand{\examiner}{Dr. Antje Schweitzer}
 
 % Start document
 \begin{document}
@@ -86,9 +83,20 @@
 
 \vspace{0.5cm}
 
-\large{\textbf{Supervisor}}\\
-\supervisor\\ [1pt]
-\normalsize{\supervisorEmail}\\
+\vfill
+
+\begin{table}[h!]
+\centering
+\begingroup
+\setlength{\tabcolsep}{14pt} % Default value: 6pt
+\renewcommand{\arraystretch}{1.25} % Default value: 1
+\begin{tabular}{lr}
+\large{\textbf{Supervisor/Examiner}} & \supervisor\\
+\large{\textbf{Examiner}} & \examiner\\
+\end{tabular}
+\endgroup
+\end{table}
+
 
 \end{center}
 \end{titlepage}
