@@ -31,11 +31,16 @@ def generate_slot_from_prompt(args, history, value, tokenizer, model, device):
     if args.with_prompt_ensemble:
         return generate_slot_with_prompt_ensemble(args, history, value, tokenizer, model, device)
 
+    # append prompt demonstrations here
+    answered_prompts = ''
+    if args.with_answered_prompts:
+        answered_prompts = get_answered_prompts()
+
     # get value-based prompt for generating slots
     prompt = get_value_based_prompt(value)
 
     # combine history and prompt
-    prompt = history + prompt
+    prompt = answered_prompts + history + prompt
     # encode the history & prompt
     encoded_prompt = tokenizer(prompt, return_tensors="pt")
     encoded_prompt.to(device)
