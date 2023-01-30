@@ -70,13 +70,14 @@ where $P\left(v^{\prime}_{t} \mid c_{t}, I\left(s_{t}\right)\right)$ is the prob
 \end{equation}
 where $w$ is a decimal value (0,1) which is used to adjust the influence of inverse prompt.
 
-\paragraph{Training} For training the prompt-based methods, the pre-trained Soloist (GPT-2 117M) is fine-tuned on value-based prompt and inverse prompt. All the MultiWOZ 2.1 data splits (Table 2) are used in the fine-tuning process in order to evaluate the performance under few-shot settings. The training strategy fixed-prompt LM tuning is adapted for tuning the prompt-based methods, where the fixed discrete prompts are used to fine-tune the parameters of the LM. Table \ref{table:4} shows the prompt templates used in the fine-tuning process. The prompts are appended to the dialog history before providing them as input to the PLM and probabilistically generate the missing slots. The inverse prompt is only used during the training phase. Experiments are also performed to evaluate the influence of inverse prompt by omitting it during the training process. \\
+\paragraph{Training} For training the prompt-based methods, the pre-trained Soloist (GPT-2 117M) is fine-tuned on value-based prompt and inverse prompt. All the MultiWOZ 2.1 data splits (Table 2) are used in the fine-tuning process in order to evaluate the performance under few-shot settings. The training strategy fixed-prompt LM tuning is adapted for tuning the prompt-based methods, where the fixed discrete prompts are used to fine-tune the parameters of the LM. Table \ref{table:4} shows the prompt templates used in the fine-tuning process. The prompts are appended to the dialog history before providing them as input to the PLM and probabilistically generate the missing slots. The inverse prompt is only used during the training phase. Experiments are performed to evaluate the influence of inverse prompt by setting multiple values to the inverse prompt weight $w$ in equation \ref{eq:3} and also by completely omitting it during the training phase.
+\vspace{0.3cm}
 
 \begin{table}[h!]
 \centering
 \begingroup
 \setlength{\tabcolsep}{10pt} % Default value: 6pt
-\renewcommand{\arraystretch}{1.35} % Default value: 1
+\renewcommand{\arraystretch}{1.25} % Default value: 1
 \begin{tabular}{ll}
 \hline
 \multicolumn{1}{c}{\textbf{Type}} & \multicolumn{1}{c}{\textbf{Prompt templates}} \\
@@ -166,7 +167,7 @@ where $|K|$ represents the number of prompt functions, $f_{k}$ is the $k$-th pro
 \label{table:6}
 \end{table}
 
-\paragraph{Prompt Augmentation} \textit{Prompt Augmentation}, sometimes also called \textit{demonstration learning} \citep{gao2021lmbff}, provides a few additional \textit{answered prompts} that can demonstrate to the PLM, how the actual value-based prompt can be answered. These demonstrations take advantage of the language models' ability to learn repetitive patterns. The sample selection of answered prompts is hand-crafted from the training data. At inference time, the answered prompts are appended to the input before asking the PLM to generate the slot. Table \ref{table:7} below provides an example of demonstration learning. 
+\paragraph{Prompt Augmentation} \textit{Prompt Augmentation}, also known as \textit{demonstration learning} \citep{gao2021lmbff}, provides a few additional answered prompts that can demonstrate to the PLM how the actual task can be performed. These demonstrations take advantage of the language models’ ability to learn repetitive patterns. \citet{brown2020gpt3} also explored this idea by specifying few-shot demonstrations for multiple language tasks and achieved strong performance. This work considered the demonstration samples as additional context, concatenated them to the input, and let GPT-3 model generate outputs without any gradient updates or fine-tuning. Table \ref{table:7} below provides an example of demonstration learning. 
 
 \begin{table}[h!]
 \centering
@@ -180,9 +181,11 @@ where $|K|$ represents the number of prompt functions, $f_{k}$ is the $k$-th pro
  Book a train to Stuttgart. & \textit{Stuttgart} is of slot [s]\\
  \hline
 \end{tabular}
-\caption{Example prompt augmentation with answered prompts}
+\caption{An example of demonstration learning for DST task}
 \label{table:7}
 \end{table}
+
+\paragraph{} Experiments are performed on two \textit{sets} of demonstration samples to understand the importance of sample selection. The \textit{sample selection} of the demonstrations is manually hand-picked and hand-crafted from the training data. Each demonstration sample contains multiple answered prompts (\textit{dialog history + belief states}) covering all the domains and slots. These demonstration examples are specifically chosen after gaining insights from the initial error analysis of the prompt-based methods. The first sample set contains 8 examples, and the second sample contains 5 examples. The number of demonstration examples that can be picked in a single sample set is bounded by the GPT-2 input length of 1024. The demonstrations from each sample set are concatenated to the input and given to the fine-tuned prompt model for generating the slots.
 
 \subsection{Evaluation Metrics}
 The standard evaluation metric joint goal accuracy (JGA) is adopted to evaluate the belief state predictions of baseline and prompt-based methods. This metric compares all the predicted belief states to the ground-truth states at each turn. The prediction is correct only if all the predicted belief states match the ground-truth states. Both slots and values must exactly match for the belief state prediction to be correct. The rule-based methods used in value extraction can lead to many false positives in the value candidates. In order to exclude the influence of wrongly extracted values, \citet{yang2022prompt} proposed JGA*, the joint goal accuracy is computed only for the belief states where the values are extracted correctly. These evaluation metrics answer the following questions: \textsf{Q1:} How do the prompt-based methods perform overall compared to the Soloist baseline? \textsf{Q2:} Can the prompt-based methods perform better under low-resource settings? \textsf{Q3:} For prompt-based methods, does JGA* metric hold a better score than JGA? \textsf{Q4:} Can multi-prompt techniques together perform better than a single-prompt?
@@ -190,5 +193,5 @@ The standard evaluation metric joint goal accuracy (JGA) is adopted to evaluate 
 \paragraph{Analysis}The belief state predictions from the \textsc{Soloist} baseline and prompt-based methods are analyzed to identify the potential improvements and drawbacks. A detailed qualitative analysis is performed on the wrong belief state predictions. Additionally, error analysis is also performed on the rule-based value extraction methods to identify the impact on the slot generation process. 
 
 \subsection{Implementation Details}
-For the \textsc{Soloist} baseline, the existing implementation by \citet{peng2021soloist} is adapted to the few-shot experiments conducted in this thesis. There's no publicly available implementation of the prompt-based methods for DST. Huggingface Transformers \citep{wolf2020transformers} library is used to implement the prompt-based DST methods from scratch. Adam \citep{kingma2015adam} optimization algorithm is used during the fine-tuning process of both baseline and prompt-based methods. The rule-based value extraction methods are implemented using Stanford CoreNLP client stanza \citep{qi2020stanza}. The inverse prompt weight $w$ in Eq. \ref{eq:3} is set to 0.1. The prompt weight $\alpha_{k}$ in Eq. \ref{eq:4} is set to the same value (1/4) for all the prompts used in prompt ensembling.
+For the \textsc{Soloist} baseline, the existing implementation by \citet{peng2021soloist} is adapted to the few-shot experiments conducted in this thesis. There's no publicly available implementation of the prompt-based methods for DST. Huggingface Transformers \citep{wolf2020transformers} library is used to implement the prompt-based DST methods from scratch. Adam \citep{kingma2015adam} optimization algorithm is used during the fine-tuning process of both baseline and prompt-based methods. The rule-based value extraction methods are implemented using Stanford CoreNLP client stanza \citep{qi2020stanza}. Experiments are performed with multiple inverse prompt weights $w$ (\textit{0.1, 0.3, 0.5, 0.7}) in Eq. \ref{eq:3}. The prompt weight $\alpha_{k}$ in Eq. \ref{eq:4} is set to the same value (1/4) for all the prompts used in prompt ensembling.
 

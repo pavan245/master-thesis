@@ -14,11 +14,6 @@
 %% You can change the Bibliographic styles here
 \bibliographystyle{plainnat}
 
-%% TODO :: remove DRAFT watermark
-\usepackage[firstpageonly]{draftwatermark}
-\SetWatermarkText{DRAFT}
-\SetWatermarkScale{4}
-
 \renewcommand{\baselinestretch}{1.3}
 \parskip = \medskipamount
 \frenchspacing
@@ -41,7 +36,6 @@
 % Full Name & other details
 \newcommand{\name}{Mandava, Sai Pavan}
 \newcommand{\matrikNummer}{3461015}
-\newcommand{\myEmail}{st169661@stud.uni-stuttgart.de}
 
 
 % start date and end date of the Thesis
@@ -58,11 +52,14 @@
 \begin{document}
 
 \begin{titlepage}
+
+\newgeometry{left=3.5cm,right=2cm}
+
 \begin{center}
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[width=.2\linewidth]{images/ims_logo.jpeg}
+    \includegraphics[width=.2\linewidth]{images/ims_logo}
 \end{figure}
 
 \large{Institut f{\"u}r Maschinelle Sprachverarbeitung\\Universit{\"a}t Stuttgart\\Pfaffenwaldring 5b\\70569 Stuttgart}\\
@@ -74,25 +71,25 @@
 \large{\startDate} \\ 
 \large{\finishDate} \\
 
-\vspace{0.5cm} 
+\vspace{1cm} 
 
 \Large{\textbf{\name}} \\ [2pt]
 \large{M.Sc. Computational Linguistics} \\ [1pt]
 \large{Mat.Nr.: \matrikNummer} \\ [1pt]
-\normalsize{\myEmail}
 
-\vspace{0.5cm}
+
+\vspace{1cm}
 
 \vfill
 
 \begin{table}[h!]
 \centering
 \begingroup
-\setlength{\tabcolsep}{14pt} % Default value: 6pt
-\renewcommand{\arraystretch}{1.25} % Default value: 1
+\setlength{\tabcolsep}{16pt} % Default value: 6pt
+\renewcommand{\arraystretch}{1.3} % Default value: 1
 \begin{tabular}{lr}
-\large{\textbf{Supervisor/Examiner}} & \supervisor\\
-\large{\textbf{Examiner}} & \examiner\\
+\large{\textbf{Supervisor/Examiner}} & \large{\supervisor}\\
+\large{\textbf{Examiner}} & \large{\examiner}\\
 \end{tabular}
 \endgroup
 \end{table}
@@ -100,6 +97,11 @@
 
 \end{center}
 \end{titlepage}
+
+% back to original geometry
+\newgeometry{left=3cm,right=3cm}
+
+\pagestyle{empty} % remove page numbers for first few pages
 
 %% Thesis Main Content Starts here
 %% Create separate files for each section for better organization
@@ -110,6 +112,8 @@
 
 %% abstract
 \input{sections/01_abstract}
+
+\pagestyle{plain} % change page style back to plain
 
 %% add table of contents here
 \tableofcontents
