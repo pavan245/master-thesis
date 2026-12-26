@@ -1,6 +1,6 @@
 numpy==1.17.4
 torch==1.6.0
 tqdm==4.38.0
-transformers==2.2.2
+transformers==5.25.0
 tensorboard==2.1.1
 tensorboardx==2.0
